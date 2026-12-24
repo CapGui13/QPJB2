@@ -1,0 +1,856 @@
+/* Navigation intégrée à l'app QPJB */
+.qpjb-embedded .top,.qpjb-embedded .skip-main{display:none!important}
+
+.qpjb-embedded body{min-height:100dvh}
+
+/* QPJB : main de QCM d'enchères en une ligne sur iPhone.
+   Limité au parcours intégré, sans toucher aux diagrammes de jeu de la carte. */
+@media(max-width:600px){
+ .qpjb-embedded .quizgrid .suits{
+  display:flex!important;flex-wrap:nowrap!important;align-items:baseline;
+  justify-content:space-between;gap:3px!important;
+  width:100%;min-width:0;margin:9px 0 6px!important;
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:clamp(10px,2.95vw,13px)!important;
+  font-weight:750;line-height:1.45;letter-spacing:-.035em;
+ }
+ .qpjb-embedded .quizgrid .suits .suit{
+  display:flex!important;align-items:baseline;flex:0 1 auto;
+  min-width:0;gap:2px!important;white-space:nowrap;
+ }
+ .qpjb-embedded .quizgrid .suits .suit .sym{
+  min-width:0!important;width:auto!important;flex:none;
+  font-size:1.15em!important;line-height:1;
+ }
+ .qpjb-embedded .quizgrid .suits .suit > span:last-child{
+  white-space:nowrap;letter-spacing:-.055em;
+ }
+}
+/* Ergonomie QCM : navigation réduite en mode exercice intégré. */
+.qpjb-embedded.qpjb-quiz-active .top{display:none!important}
+.qpjb-embedded.qpjb-quiz-active main{padding-top:8px!important}
+.qpjb-quiz-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 10px}
+.qpjb-quiz-nav .back{margin:0;min-width:0}
+.qpjb-quiz-nav .badge{white-space:nowrap;flex:none}
+/* QCM iPhone : démarrer en haut et supprimer les hauteurs perdues. */
+@media(max-width:600px){
+ 
+ 
+ 
+ 
+ .qpjb-embedded.qpjb-quiz-active .quizgrid{gap:7px!important;margin-top:0!important}
+ 
+ .qpjb-embedded.qpjb-quiz-active .quizgrid .panel h2{font-size:17px;margin:2px 0 5px!important}
+ .qpjb-embedded.qpjb-quiz-active .quizgrid .panel h3{margin:8px 0 4px!important}
+ .qpjb-embedded.qpjb-quiz-active .quizgrid .panel p.muted{font-size:12px;line-height:1.3;margin:3px 0 6px!important}
+ 
+ 
+ 
+ 
+ 
+ 
+}
+/* QPJB — Entraînement intégré. Les règles suivantes ne concernent pas les séances ou documents. */
+html.qpjb-embedded{background:var(--qpjb-page-dark,#211d27)!important;scroll-behavior:auto}
+.qpjb-embedded body{background:var(--qpjb-page-dark,#211d27)!important;color:var(--qpjb-text-dark,#f6f0fc)!important;box-shadow:none;max-width:520px;font:15px/1.5 var(--qpjb-font-text,'Source Serif 4',Georgia,serif)}
+.qpjb-embedded main{width:100%;max-width:520px;padding:14px 13px 52px}
+.qpjb-embedded :is(h1,h2,h3,.topic-title,.exercise-title,.item strong,.q){color:#f6f0fc!important;-webkit-text-fill-color:#f6f0fc!important}
+.qpjb-embedded :is(.muted,.topic-description,.item small,.panel p.muted,.hero p){color:#c9bed4!important;-webkit-text-fill-color:#c9bed4!important}
+.qpjb-embedded .back{display:inline-flex;align-items:center;min-height:44px;padding:8px 10px;margin:0 0 12px;border:1px solid #635273;border-radius:9px;color:#ead4ff!important;background:#342a40;font:700 12px/1.35 'Exo 2',Arial,sans-serif;text-align:left}
+.qpjb-embedded .back:hover{background:#493656;border-color:#a282c4}
+.qpjb-embedded .training-overview{padding:9px 16px 14px;margin:0 0 20px;background:linear-gradient(135deg,#352b43,#2b283b);border:1px solid #574466;border-radius:12px}
+.qpjb-embedded .training-overview .training-overview-kicker{font:800 11px/1.4 'Exo 2',Arial,sans-serif;letter-spacing:1.1px;text-transform:uppercase;color:#ceb1ef}
+.qpjb-embedded .training-overview h1{font:800 23px/1.18 'Exo 2',Arial,sans-serif;letter-spacing:-.025em;margin:6px 0 8px}
+.qpjb-embedded .training-overview p{font-size:13px;line-height:1.55;margin:0;color:#d4c6df}
+.qpjb-embedded .training-overview .training-overview-stats{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.qpjb-embedded .training-overview-stats span{font:700 11px/1.4 'Exo 2',Arial,sans-serif;color:#ecdfff;padding:5px 9px;background:#493956;border:1px solid #68527a;border-radius:20px}
+.qpjb-embedded .topic-group{margin:0 0 23px}
+.qpjb-embedded .topic-group h2{font:800 14px/1.38 'Exo 2',Arial,sans-serif;letter-spacing:-.012em;padding:0 0 0 12px;margin:0 0 11px;border-left:3px solid #b38bdd}
+.qpjb-embedded .topic-group>.grid2{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}
+.qpjb-embedded .topic-group .tile{position:relative;width:100%;min-height:104px;display:block;text-align:left;padding:13px 16px 14px;background:#2e2637!important;border:1px solid #544561!important;border-radius:11px;box-shadow:none!important;transition:border-color .13s,background .13s}
+.qpjb-embedded .topic-group .tile:hover{background:#382d44!important;border-color:#9874c0!important}
+.qpjb-embedded .topic-group .tile:focus-visible{outline:3px solid #b38bdd;outline-offset:2px}
+.qpjb-embedded .topic-meta{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0 0 8px}
+.qpjb-embedded .topic-meta .badge{font:700 11px/1.3 'Exo 2',Arial,sans-serif;border:1px solid #635076!important;border-radius:20px;padding:5px 8px;background:#43364f!important;color:#dfc7f3!important;-webkit-text-fill-color:#dfc7f3!important}
+.qpjb-embedded .topic-meta .topic-validated{background:#514068!important;border-color:#8262a4!important;color:#f2e7ff!important;-webkit-text-fill-color:#f2e7ff!important}
+.qpjb-embedded .topic-title{font:800 15px/1.3 'Exo 2',Arial,sans-serif!important;letter-spacing:-.01em;display:block;margin:0 18px 4px 0}
+.qpjb-embedded .topic-description{display:block;font:400 12.5px/1.4 'Source Serif 4',Georgia,serif!important;margin:0!important;min-height:0!important}
+.qpjb-embedded .topic-group .tile::after{content:'›';position:absolute;right:13px;top:48%;font:500 24px/1 'Exo 2',Arial,sans-serif;color:#c0a8dc;transform:translateY(-50%)}
+.qpjb-embedded .topic-progress-track{height:4px;overflow:hidden;border-radius:9px;margin-top:10px;margin-right:4px;background:#473a53}
+.qpjb-embedded .topic-progress-track div{height:100%;border-radius:9px;background:#b995e3}
+html.qpjb-embedded.qpjb-parent-scroll{overflow:hidden!important;scrollbar-gutter:auto!important}
+.qpjb-embedded.qpjb-parent-scroll body{height:auto!important;min-height:0!important;overflow:hidden!important}
+.qpjb-embedded .training-random-action{margin:0 0 19px}
+.qpjb-embedded .training-random-action .training-all-button{margin:0}
+.qpjb-embedded .training-all-button{width:100%;min-height:46px;margin-top:1px;background:#47325e!important;color:#f7ebff!important;border-color:#775995!important}
+.qpjb-embedded .training-all-button:hover{background:#594072!important}
+.qpjb-embedded .hero{padding:17px 15px;margin-bottom:12px;background:#30283b!important;border:1px solid #574766;border-radius:12px;box-shadow:none!important}
+.qpjb-embedded .hero h1{font-size:22px;margin:8px 0}
+.qpjb-embedded .hero p{font-size:13px;margin:6px 0}
+.qpjb-embedded .hero .badge{background:#493858!important;color:#f1e3ff!important;border:1px solid #72558b!important}
+.qpjb-embedded .list-progress{font:700 12px/1.5 'Exo 2',Arial,sans-serif;color:#d8c1eb;margin-top:8px}
+.qpjb-embedded .tools{margin:12px 0 9px}
+.qpjb-embedded .tools select,.qpjb-embedded .field{width:100%;min-height:46px;color:#f7ecff!important;-webkit-text-fill-color:#f7ecff!important;background:#3c3048!important;border:1px solid #635273!important;border-radius:10px}
+.qpjb-embedded .tools select option{background:#30263c;color:#fff}
+.qpjb-embedded .list{gap:8px}
+.qpjb-embedded .item{min-height:62px;background:#2e2637!important;color:#f7efff;border:1px solid #51425e!important;border-radius:11px;box-shadow:none!important;padding:11px 12px}
+.qpjb-embedded .item:hover{background:#382d44!important;border-color:#9572bb!important}
+.qpjb-embedded .num{min-width:54px;background:#483955;border:1px solid #6d537e;border-radius:8px;color:#f2dfff;font:800 12px/1.35 'Exo 2',Arial,sans-serif}
+.qpjb-embedded .item .desc{min-width:0}
+.qpjb-embedded .item .exercise-title{font-size:14px!important;line-height:1.38!important}
+.qpjb-embedded .state{font:800 19px 'Exo 2',Arial,sans-serif;color:#b8a6c5}
+.qpjb-embedded .state.ok{color:#76d5ac}.qpjb-embedded .state.no{color:#f4a1b2}
+.qpjb-embedded .quizhead{margin:4px 0 11px}
+.qpjb-embedded .quizhead .badge{margin-bottom:4px;background:#483755!important;border-color:#745a89!important;color:#eadaf6!important}
+.qpjb-embedded .quizgrid{gap:11px;margin-top:9px;grid-template-columns:minmax(0,1fr)}
+.qpjb-embedded .panel{background:var(--qpjb-card-dark,#2e2637)!important;border:1px solid #51415d!important;border-radius:var(--qpjb-radius);box-shadow:none!important;padding:16px}
+.qpjb-embedded .panel h2{font-size:18px;line-height:1.3;margin:8px 0 12px}
+.qpjb-embedded .panel h3{font-size:14px}
+.qpjb-embedded .panel p{font-size:13.5px;line-height:1.55}
+.qpjb-embedded .suits,.qpjb-embedded .candidate-hand{background:#f8f5fd!important;color:#241b32!important;border:1px solid #e6dded!important;border-radius:10px}
+.qpjb-embedded .auc th{color:#c9b6db!important}
+.qpjb-embedded .auc td{background:#3d324a!important;color:#f6f0fc!important;border:1px solid #675473!important}
+.qpjb-embedded .auc td.ask{background:#684b7f!important;color:#fff!important;border-color:#9871bf!important}
+.qpjb-embedded .choice,.qpjb-embedded .cq-option{background:#fff!important;color:#261b33!important;border:1.5px solid #dcd0ec!important;border-radius:9px;min-height:54px;box-shadow:none!important}
+.qpjb-embedded .choice:hover,.qpjb-embedded .cq-option:hover{background:#faf6ff!important;border-color:#9165bf!important}
+.qpjb-embedded .choice.selected,.qpjb-embedded .cq-option.selected{background:#eee4f9!important;border:2px solid #784eaa!important}
+.qpjb-embedded .choice.correct,.qpjb-embedded .cq-option.correct{background:#e4f8ee!important;color:#124e3d!important;border:2px solid #4f9e79!important}
+.qpjb-embedded .choice.wrong,.qpjb-embedded .cq-option.wrong{background:#fff0f3!important;color:#7c2134!important;border:2px solid #c36c83!important}
+.qpjb-embedded .feedback{background:#352b42!important;color:#f6edfc!important;border:1px solid #6b537e!important;border-radius:10px}
+.qpjb-embedded .feedback p{color:#eee2f4}
+.qpjb-embedded .footnav{display:flex;gap:8px;margin-top:14px}
+.qpjb-embedded .footnav .btn{min-height:46px}
+.qpjb-embedded .btn{background:#3b2f47;color:#eee0fa;border:1px solid #725d83;border-radius:9px;min-height:42px}
+.qpjb-embedded .btn.primary{background:#6b3c9f!important;border-color:#8e61bb!important;color:white!important}
+.qpjb-embedded .btn:hover{background:#51405e}
+.qpjb-embedded .gamecheck .btn{min-height:46px}
+.qpjb-embedded .pbar{background:#463954}
+.qpjb-embedded .pbar div{background:#b58bdb}
+.qpjb-embedded :is(.choice,.cq-option) .symbol-suit.suit-black{color:#16191d!important;-webkit-text-fill-color:#16191d!important;background:transparent!important;padding:0!important;border:0!important}
+.qpjb-embedded :is(.choice,.cq-option) .symbol-suit.suit-red{color:#b32138!important;-webkit-text-fill-color:#b32138!important;background:transparent!important}
+@media(max-width:360px){.qpjb-embedded main{padding:12px 10px 44px}.qpjb-embedded .topic-group .tile{padding:12px}.qpjb-embedded .panel{padding:13px}.qpjb-embedded .topic-title{font-size:14px!important}}
+
+
+/* Ancien pré-réglage mobile retiré : les règles ci-dessous font autorité. */
+/* QCM intégré iPhone — réglages finaux centralisés, uniquement en mode exercice.
+   Conserver une hauteur utile maximale sans masquer l'énoncé ou les réponses. */
+@media(max-width:600px){
+ html.qpjb-embedded.qpjb-quiz-active,html.qpjb-embedded.qpjb-quiz-active body{scroll-padding-top:0!important}
+ html.qpjb-embedded.qpjb-quiz-active{scroll-behavior:auto!important}
+ .qpjb-embedded.qpjb-quiz-active main{padding:3px 9px 14px!important;margin:0 auto!important}
+ 
+ 
+ 
+ .qpjb-embedded.qpjb-quiz-active .quizgrid{margin:0!important;gap:5px!important}
+ .qpjb-embedded.qpjb-quiz-active .quizgrid>.panel{padding:8px 10px!important;border-radius:13px}
+ .qpjb-embedded.qpjb-quiz-active .quizgrid>.panel h2{font-size:14px!important;line-height:1.24!important;margin:0 0 4px!important}
+ .qpjb-embedded.qpjb-quiz-active .quizgrid>.panel h3{font-size:12px!important;line-height:1.2!important;margin:5px 0 2px!important}
+ .qpjb-embedded.qpjb-quiz-active .quizgrid .suits{margin:3px 0!important;padding:5px!important}
+ .qpjb-embedded.qpjb-quiz-active .quizgrid .auc{margin:2px 0 0!important;border-spacing:2px 2px!important}
+ .qpjb-embedded.qpjb-quiz-active .quizgrid .auc td{padding:3px 2px!important}
+ .qpjb-embedded.qpjb-quiz-active .quizgrid .choices{gap:5px!important}
+ .qpjb-embedded.qpjb-quiz-active .quizgrid .choice{min-height:43px!important;padding:5px 7px!important;line-height:1.2!important}
+ .qpjb-embedded.qpjb-quiz-active .quizgrid>.panel>p.muted{margin:2px 0 4px!important;line-height:1.2!important}
+ .qpjb-embedded.qpjb-quiz-active .footnav{margin-top:6px!important}
+}
+/* Très petits écrans : privilégier les quatre réponses lisibles. */
+@media(max-width:380px){
+ .qpjb-embedded.qpjb-quiz-active .quizgrid>.panel{padding:7px 8px!important}
+ .qpjb-embedded.qpjb-quiz-active .quizgrid .choice{min-height:41px!important}
+}
+
+/* QCM d'enchères intégré — configuration responsive de référence.
+   La main et les quatre choix restent lisibles. Un zoom iOS éventuel
+   ne fait défiler que la rangée des cartes.
+   Les règles de hauteur réduite suivent dans le même groupe. */
+@media (max-width:600px){
+  .qpjb-embedded.qpjb-quiz-active main:has(>.qpjb-bid-quiz){
+    display:flex!important;
+    flex-direction:column!important;
+    min-height:100dvh!important;
+    width:100%!important;
+    padding:4px 9px calc(12px + env(safe-area-inset-bottom,0px))!important;
+    margin:0 auto!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-quiz-nav{
+    display:flex!important;align-items:center!important;
+    flex:none!important;min-height:44px!important;
+    padding:0!important;margin:0 0 7px!important;gap:8px!important;
+    filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-quiz-nav .back{
+    flex:0 1 auto!important;max-width:calc(100% - 104px)!important;min-width:0!important;
+    white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;
+    min-height:44px!important;padding:7px 10px!important;margin:0!important;
+    font-size:14px!important;line-height:1.25!important;font-weight:750!important;
+    filter:none!important;opacity:1!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-quiz-nav .badge{
+    flex:none!important;margin-left:auto!important;white-space:nowrap!important;
+    font-size:12px!important;padding:7px 9px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz{
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;
+    flex:1 0 auto!important;min-width:0!important;width:100%!important;max-width:100%!important;
+    min-height:0!important;gap:0!important;
+    padding:clamp(10px,1.65dvh,14px) 11px!important;margin:0!important;
+    background:#2e2637!important;border:1px solid #51415d!important;
+    border-radius:12px!important;box-shadow:none!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz>.panel{
+    display:flex!important;flex-direction:column!important;
+    justify-content:space-evenly!important;align-self:stretch!important;
+    flex:1 1 auto!important;min-height:min-content!important;
+    width:100%!important;max-width:100%!important;min-width:0!important;
+    margin:0!important;padding:0!important;
+    border:0!important;background:transparent!important;
+    border-radius:0!important;box-shadow:none!important;
+  }
+  /* La zone des cartes conserve la même hauteur lorsque le corrigé s'ouvre :
+     l'énoncé ne remonte plus et la question reste près du séparateur. */
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz>.panel:first-child{
+    flex:0 0 auto!important;min-height:clamp(188px,29dvh,238px)!important;
+    justify-content:space-evenly!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz>.panel:nth-child(2){
+    flex:1 0 auto!important;justify-content:flex-start!important;
+    min-height:0!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz>.panel+.panel{
+    margin-top:clamp(7px,1.3dvh,11px)!important;
+    padding-top:clamp(7px,1.3dvh,11px)!important;
+    border-top:1px solid #635273!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz>.panel>p.muted,
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz>.panel>h3{
+    display:none!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz>.panel:first-child>h2{
+    font-size:clamp(16px,4.2vw,19px)!important;line-height:1.24!important;
+    margin:0 0 5px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz>.panel:nth-child(2)>h2{
+    font-size:clamp(17px,4.4vw,20px)!important;line-height:1.27!important;
+    margin:0 0 8px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .suits{
+    display:flex!important;flex-wrap:nowrap!important;align-items:center!important;
+    justify-content:space-between!important;
+    max-width:100%;min-width:0;
+    overflow-x:auto!important;overflow-y:hidden!important;
+    overscroll-behavior-x:contain;scrollbar-width:none!important;
+    min-height:clamp(44px,6.2dvh,52px)!important;
+    width:100%!important;margin:5px 0 7px!important;padding:8px 7px!important;
+    gap:3px!important;
+    font-size:clamp(18px,5.45vw,21px)!important;
+    font-weight:800!important;line-height:1.22!important;letter-spacing:-.035em!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .suits .suit{
+    display:flex!important;min-width:max-content!important;flex:0 0 auto!important;
+    gap:2px!important;white-space:nowrap!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .suits .suit .sym{
+    min-width:0!important;width:auto!important;font-size:1.18em!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .suits .suit>span:last-child{
+    letter-spacing:-.045em!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .auc{
+    width:100%!important;max-width:none!important;table-layout:fixed!important;
+    margin:6px 0 2px!important;border-spacing:3px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .auc th{
+    font-size:12px!important;line-height:1.2!important;padding:3px 0!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .auc td{
+    font-size:14px!important;line-height:1.22!important;
+    padding:clamp(5px,.85dvh,7px) 2px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .choices{
+    display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    width:100%!important;max-width:none!important;min-width:0!important;
+    gap:clamp(8px,1.5dvh,12px)!important;margin:0!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .choices>.choice{
+    width:100%!important;min-width:0!important;
+    min-height:clamp(58px,8.3dvh,73px)!important;
+    padding:9px 7px!important;font-size:clamp(20px,5.5vw,22px)!important;
+    line-height:1.18!important;overflow-wrap:anywhere!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .feedback{
+    margin-top:10px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active main:has(>.qpjb-bid-quiz)>.footnav{
+    flex:none!important;margin-top:clamp(8px,1.4dvh,12px)!important;
+    gap:8px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active main:has(>.qpjb-bid-quiz)>.footnav .btn{
+    min-height:clamp(47px,6.8dvh,55px)!important;
+    padding:9px 7px!important;font-size:14px!important;
+  }
+}
+/* Une séquence à trois rangées ne doit pas repousser les quatre choix sous l'écran. */
+@media (max-width:600px) and (max-height:750px){
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz{
+    padding:9px 10px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz>.panel+.panel{
+    margin-top:7px!important;padding-top:7px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .suits{
+    margin:3px 0 4px!important;min-height:42px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .auc{
+    margin:3px 0 1px!important;border-spacing:2px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .auc td{
+    padding:4px 2px!important;font-size:13px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .choices>.choice{
+    min-height:54px!important;
+  }
+}
+/* Écrans très courts : conserver les contenus, pas de clipping des enchères. */
+@media (max-width:600px) and (max-height:620px){
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz>.panel{
+    justify-content:space-around!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .suits{
+    font-size:17px!important;padding:5px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .auc th{
+    font-size:11px!important;
+  }
+  .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .choices>.choice{
+    min-height:50px!important;padding:6px!important;
+  }
+}
+
+/* Révéler progressivement le corrigé sans reconstruire le QCM.
+   Seul le bloc situé sous les réponses s'agrandit. */
+.qpjb-answer-area{
+ display:grid;
+ grid-template-rows:0fr;
+ transition:grid-template-rows 280ms ease;
+}
+.qpjb-answer-area.is-open{grid-template-rows:1fr}
+.qpjb-answer-area .qpjb-answer-content{min-height:0;overflow:hidden}
+@media (prefers-reduced-motion:reduce){
+ .qpjb-answer-area{transition:none}
+}
+
+/* QCM iPhone : toutes les propositions conservent le même corps,
+   y compris les signes ♠ ♥ ♦ ♣ colorisés après l'affichage. */
+@media(max-width:600px){
+ .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .choices>.choice,
+ .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .choices>.choice.selected,
+ .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .choices>.choice.correct,
+ .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .choices>.choice.wrong{
+   font-size:clamp(20px,5.5vw,22px)!important;
+   font-weight:760!important;
+   line-height:1.2!important;
+ }
+ .qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz .choices>.choice .symbol-suit{
+   font-size:1em!important;
+   line-height:inherit!important;
+ }
+}
+/* Le bouton « Pourquoi les autres... » ouvre un panneau comme la correction.
+   Pas de <details> natif, qui apparaît immédiatement et décale la page. */
+.postsolution-notes>.postsolution-trigger{
+ appearance:none;display:flex;align-items:center;gap:8px;
+ width:100%;border:0;background:transparent;color:inherit;
+ font:inherit;font-weight:800;line-height:1.4;
+ text-align:left;padding:11px 13px;cursor:pointer;
+ border-radius:12px;
+}
+.postsolution-notes>.postsolution-trigger::before{
+ content:'▸';font-size:1.15em;line-height:1;flex:none;
+ transition:transform 280ms ease;
+}
+.postsolution-notes.is-open>.postsolution-trigger::before{transform:rotate(90deg)}
+.postsolution-notes>.postsolution-trigger:hover{background:rgba(122,75,179,.08)}
+.postsolution-notes>.postsolution-trigger:focus-visible{
+ outline:3px solid #9b79d9;outline-offset:3px;
+}
+.postsolution-notes>.postsolution-body{
+ display:grid;grid-template-rows:0fr;
+ transition:grid-template-rows 280ms ease;
+}
+.postsolution-notes.is-open>.postsolution-body{grid-template-rows:1fr}
+.postsolution-notes .postsolution-body-inner{min-height:0;overflow:hidden}
+@media(prefers-reduced-motion:reduce){
+ .postsolution-notes>.postsolution-body,
+ .postsolution-notes>.postsolution-trigger::before{transition:none}
+}
+
+/* Un langage visuel avec QPJB : boutons, titres et zones tactiles.
+   Le format compact des QCM et la grille 2 × 2 ne changent pas. */
+.qpjb-embedded .topic-group .tile,
+.qpjb-embedded .item,
+.qpjb-embedded .panel,
+.qpjb-embedded .back,
+.qpjb-embedded .btn,
+.qpjb-embedded .choice,
+.qpjb-embedded .cq-option{
+ border-radius:var(--qpjb-radius);
+}
+.qpjb-embedded .topic-group .tile,
+.qpjb-embedded .item{
+ transition:border-color .15s,background .15s,transform .1s;
+}
+.qpjb-embedded .topic-group .tile:active,
+.qpjb-embedded .item:active{transform:scale(.985)}
+.qpjb-embedded :is(.back,.btn,.choice,.cq-option,.item,.tile):focus-visible{
+ outline:3px solid #c8a6ff;outline-offset:2px;
+}
+@media(prefers-reduced-motion:reduce){
+ .qpjb-embedded .topic-group .tile,.qpjb-embedded .item{transition:none}
+}
+
+/* V7.44 — QCM de jeu de la carte : densité raisonnable sur iPhone.
+   Ne jamais comprimer les explications longues dans deux colonnes. */
+@media(max-width:600px){
+ .qpjb-embedded.qpjb-quiz-active main:has(>.cq-stage){
+   padding:4px 9px calc(18px + env(safe-area-inset-bottom,0px))!important;
+   width:100%!important;max-width:100%!important;
+ }
+ .qpjb-embedded.qpjb-quiz-active .qpjb-quiz-nav{margin-bottom:6px!important}
+ .qpjb-embedded.qpjb-quiz-active .cq-stage{
+   margin-top:3px!important;padding:11px 10px!important;
+   min-width:0;
+ }
+ .qpjb-embedded.qpjb-quiz-active .cq-stage>h2{font-size:17px!important;margin:0 0 6px!important}
+ .qpjb-embedded.qpjb-quiz-active .cq-stage>.cq-head{
+   margin:0 0 7px!important;gap:5px!important;
+ }
+ .qpjb-embedded.qpjb-quiz-active .cq-stage>.q{
+   font-size:clamp(14px,3.9vw,16px)!important;line-height:1.4!important;
+   margin:6px 0 9px!important;
+ }
+ .qpjb-embedded.qpjb-quiz-active .cq-stage .auction-box{margin:6px 0!important}
+ .qpjb-embedded.qpjb-quiz-active .cq-stage .deal-viewer-wrap{
+   margin:8px 0 9px!important;
+ }
+ .qpjb-embedded.qpjb-quiz-active .cq-stage .deal-viewer-shell{
+   padding:clamp(7px,2.1vw,12px)!important;border-radius:18px;
+ }
+ .qpjb-embedded.qpjb-quiz-active .cq-stage>p.muted{display:none}
+ .qpjb-embedded.qpjb-quiz-active .cq-stage .cq-options{
+   gap:8px!important;margin:8px 0!important;min-width:0;
+ }
+ .qpjb-embedded.qpjb-quiz-active .cq-stage.cq-compact .cq-options{
+   grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ }
+ .qpjb-embedded.qpjb-quiz-active .cq-stage .cq-option{
+   min-width:0;min-height:48px;padding:9px 10px;
+   font-size:clamp(13px,3.6vw,15px)!important;
+   line-height:1.35;overflow-wrap:break-word;
+ }
+ .qpjb-embedded.qpjb-quiz-active .cq-stage .cq-option.selected,
+ .qpjb-embedded.qpjb-quiz-active .cq-stage .cq-option.correct,
+ .qpjb-embedded.qpjb-quiz-active .cq-stage .cq-option.wrong{
+   padding:8px 9px;
+ }
+ .qpjb-embedded.qpjb-quiz-active main:has(>.cq-stage)>.footnav{
+   margin-top:9px!important;gap:8px!important;
+ }
+}
+@media(max-width:360px){
+ .qpjb-embedded.qpjb-quiz-active .cq-stage .cq-option{font-size:13px!important;padding:8px 6px}
+}
+
+/* WCAG AA : la note contextuelle se trouve sur la carte d'enchères blanche.
+   Ne pas hériter du violet pâle prévu pour le fond sombre de l'application. */
+.qpjb-embedded .auction-box .auction-context{
+ color:#584366!important;
+ -webkit-text-fill-color:#584366!important;
+ font-size:12px;
+}
+
+/* Empêcher la largeur de l'exercice de sauter à l'ouverture du détail.
+   L'iframe réutilise son défilement uniquement en mode exercice. */
+html.qpjb-embedded:not(.qpjb-parent-scroll){overflow-y:scroll;scrollbar-gutter:stable}
+.qpjb-embedded .postsolution-notes,.qpjb-embedded .postsolution-body,
+.qpjb-embedded .postsolution-body-inner,.qpjb-embedded .postsolution-item{min-width:0;max-width:100%}
+.qpjb-embedded .postsolution-grid{grid-template-columns:minmax(0,1fr)}
+.qpjb-embedded .postsolution-item{overflow-wrap:anywhere}
+
+/* Desktop : le scroll des QCM appartient à QPJB (fenêtre principale).
+   L'iframe devient haute comme son contenu, mais 100dvh dans son CSS ne doit
+   PAS suivre cette hauteur : c'était la cause de l'étirement en boucle. */
+html.qpjb-embedded.qpjb-parent-scroll.qpjb-quiz-active main:has(>.qpjb-bid-quiz){
+ min-height:var(--qpjb-training-viewport-height,800px)!important;
+}
+
+/* Quatre couleurs distinctes sur les fonds violets de Training. */
+.qpjb-embedded #root .symbol-suit.suit-club,
+.qpjb-embedded #root .suit .sym.suit-club,
+.qpjb-embedded #root .candidate-suits b.suit-club,
+.qpjb-embedded #root .deal-suit.suit-club,
+.qpjb-embedded #root .deal-playing-card.suit-club{
+ color:#56AFFF!important;-webkit-text-fill-color:#56AFFF!important;
+}
+.qpjb-embedded #root .symbol-suit.suit-diamond,
+.qpjb-embedded #root .suit .sym.suit-diamond,
+.qpjb-embedded #root .candidate-suits b.suit-diamond,
+.qpjb-embedded #root .deal-suit.suit-diamond,
+.qpjb-embedded #root .deal-playing-card.suit-diamond{
+ color:#FFAF4D!important;-webkit-text-fill-color:#FFAF4D!important;
+}
+/* Contraste renforcé des signes seuls à l'intérieur des cartes blanches. */
+.qpjb-embedded #root :is(.choice,.cq-option,.deal-seat,.candidate-hand) :is(.symbol-suit.suit-club,.sym.suit-club,b.suit-club,.deal-suit.suit-club){
+ color:#1765B6!important;-webkit-text-fill-color:#1765B6!important;
+}
+.qpjb-embedded #root :is(.choice,.cq-option,.deal-seat,.candidate-hand) :is(.symbol-suit.suit-diamond,.sym.suit-diamond,b.suit-diamond,.deal-suit.suit-diamond){
+ color:#B35B08!important;-webkit-text-fill-color:#B35B08!important;
+}
+
+/* V7.45 — Dans la main blanche, mêmes teintes que les choix de réponse.
+   Ne pas assombrir les glyphes sur les panneaux violets. */
+.qpjb-embedded #root .qpjb-bid-quiz .suits .suit .sym.suit-club{
+ color:#1765B6!important;-webkit-text-fill-color:#1765B6!important;
+}
+.qpjb-embedded #root .qpjb-bid-quiz .suits .suit .sym.suit-diamond{
+ color:#B35B08!important;-webkit-text-fill-color:#B35B08!important;
+}
+/* Une seule ligne de base visuelle pour les quatre signes et leurs valeurs.
+   Un alignement par le centre des boîtes de texte corrige le décalage de
+   métriques des fontes sans déplacer ou redimensionner la carte elle-même. */
+.qpjb-embedded #root .qpjb-bid-quiz .suits .suit{
+ align-items:center!important;
+}
+.qpjb-embedded #root .qpjb-bid-quiz .suits .suit .sym{
+ display:inline-flex!important;
+ align-items:center!important;
+ justify-content:center!important;
+ font-size:1.05em!important;
+ line-height:1!important;
+ vertical-align:middle!important;
+}
+.qpjb-embedded #root .qpjb-bid-quiz .suits .suit>span:last-child{
+ line-height:1!important;
+}
+
+/* Enchères unifiées : les quatre lignes sont invariantes, y compris dans
+   l'iframe mobile qui utilisait auparavant une rangée horizontale. */
+.qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz.bidding-unified{
+  display:block!important;max-width:560px!important;margin:0 auto!important;
+  flex:0 0 auto!important;padding:14px 12px!important;
+}
+.qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz.bidding-unified>.bidding-panel{
+  display:block!important;min-height:0!important;justify-content:initial!important;
+  padding:0!important;min-width:0!important;
+}
+.qpjb-embedded.qpjb-quiz-active .qpjb-bid-quiz.bidding-unified .suits{
+  display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:4px!important;
+  min-height:0!important;overflow:visible!important;margin:12px 0!important;
+  padding:12px!important;font:400 15px/1.5 var(--qpjb-font-text,'Source Serif 4',Georgia,serif)!important;letter-spacing:normal!important;
+  background:transparent!important;color:#f6f0fc!important;border:1px solid #e4d7ed!important;
+}
+.qpjb-embedded.qpjb-quiz-active #root .qpjb-bid-quiz.bidding-unified .suits .suit{
+  display:grid!important;grid-template-columns:24px minmax(0,1fr)!important;gap:0!important;
+  min-width:0!important;white-space:normal!important;align-items:center!important;
+}
+.qpjb-embedded.qpjb-quiz-active #root .qpjb-bid-quiz.bidding-unified .suits .suit .sym{width:24px!important;min-width:24px!important;font:700 15px/1.5 var(--qpjb-font-text,'Source Serif 4',Georgia,serif)!important;justify-content:flex-start!important}
+.qpjb-embedded.qpjb-quiz-active #root .qpjb-bid-quiz.bidding-unified .suits .suit>span:last-child{white-space:normal!important;overflow-wrap:normal!important;letter-spacing:normal!important;font:700 15px/1.5 var(--qpjb-font-text,'Source Serif 4',Georgia,serif)!important}
+.qpjb-embedded.qpjb-quiz-active #root .qpjb-bid-quiz.bidding-unified .suits .sym.suit-club{color:#56AFFF!important;-webkit-text-fill-color:#56AFFF!important}
+.qpjb-embedded.qpjb-quiz-active #root .qpjb-bid-quiz.bidding-unified .suits .sym.suit-diamond{color:#FFAF4D!important;-webkit-text-fill-color:#FFAF4D!important}
+.qpjb-embedded.qpjb-quiz-active .bidding-unified .bidding-key{min-height:44px;background:#42384c;color:#f6f0fc;border-color:#635273}
+.qpjb-embedded.qpjb-quiz-active .bidding-unified .bidding-free-input{background:#302638;color:#fff;border-color:#a48ab8}
+
+/* Retour des enchères : ne pas écraser la couleur du verdict avec celle des titres. */
+.qpjb-embedded .bidding-unified .feedback h3.feedok{color:#86e2b2!important;-webkit-text-fill-color:#86e2b2!important}
+.qpjb-embedded .bidding-unified .feedback h3.feedno{color:#ff9ea9!important;-webkit-text-fill-color:#ff9ea9!important}
+
+/* Piques : noir plein, fin liseré gris-lilas uniquement sur les surfaces sombres.
+   Le fond intégré est sombre indépendamment du thème du système.
+   Le plus proche conteneur clair désactive le contour, sans pastille. */
+.qpjb-embedded #root{
+  --qpjb-spade-outline:1.6px;
+}
+.qpjb-embedded #root :is(.choice,.cq-option,.suits,.candidate-hand,.deal-seat,.deal-playing-card,.deal-contract,.auction-box){
+  --qpjb-spade-outline:0px;
+}
+.qpjb-embedded #root .bidding-unified .suits{
+  --qpjb-spade-outline:1.6px;
+}
+@media(prefers-color-scheme:light){
+  .qpjb-embedded #root .pill{--qpjb-spade-outline:0px}
+}
+.qpjb-embedded #root :is(.symbol-suit.suit-black,.sym.black,.candidate-suits b.black,.deal-suit.black):not(.suit-club){
+  color:#16191d!important;-webkit-text-fill-color:#16191d!important;
+  -webkit-text-stroke:var(--qpjb-spade-outline) #c4b8ce!important;
+  paint-order:stroke fill!important;text-shadow:none!important;
+}
+/* Les encadrés intégrés doivent rester lisibles même avec le thème système clair,
+   car le reste de l'application conserve son fond violet. */
+.qpjb-embedded #root .source-context{
+  background:#3d324a!important;color:#f6f0fc!important;
+  -webkit-text-fill-color:#f6f0fc!important;border-left-color:#b198d8!important;
+}
+.qpjb-embedded #root :is(.postsolution-item,.distractor-why,.learning-point){
+  background:#382c48!important;color:#f6f0fc!important;border-color:#685681!important;
+  --qpjb-spade-outline:1.6px;
+}
+.qpjb-embedded #root :is(.postsolution-item,.distractor-why,.learning-point) p{
+  color:#f6f0fc!important;-webkit-text-fill-color:#f6f0fc!important;
+}
+.qpjb-embedded #root :is(.distractor-why,.learning-point) strong{
+  color:#e1ccf4!important;-webkit-text-fill-color:#e1ccf4!important;
+}
+
+/* Enchères mobile : même position de navigation sur écran court ou long.
+   Le pied reste dans le flux (aucun contenu inaccessible sous les boutons). */
+@media (max-width:767px), (pointer:coarse){
+ html.qpjb-embedded:not(.qpjb-parent-scroll).qpjb-quiz-active:has(.bidding-unified){
+  scroll-padding-bottom:calc(76px + env(safe-area-inset-bottom,0px));
+ }
+ html.qpjb-embedded:not(.qpjb-parent-scroll).qpjb-quiz-active main:has(>.bidding-unified){
+  display:flex!important;flex-direction:column!important;
+  min-height:100dvh!important;padding-bottom:0!important;
+ }
+ html.qpjb-embedded:not(.qpjb-parent-scroll).qpjb-quiz-active main:has(>.bidding-unified)>.footnav{
+  flex:0 0 auto!important;position:sticky;bottom:0;z-index:5;
+  margin-top:auto!important;padding:8px 0 calc(12px + env(safe-area-inset-bottom,0px));
+  background:var(--qpjb-page-dark,#211d27);
+ }
+}
+
+/* When both lateral hands are visible, give their real labels/ranks the
+   available width rather than reserving it for the empty center cell. */
+@media(max-width:420px){
+ .qpjb-embedded .deal-viewer:has(>.deal-seat.west):has(>.deal-seat.east){
+  grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr)!important;
+ }
+ .qpjb-embedded .deal-viewer:has(>.deal-seat.west):has(>.deal-seat.east) :is(.deal-seat.west,.deal-seat.east) .deal-seat-head{
+  gap:4px;
+ }
+ .qpjb-embedded .deal-viewer:has(>.deal-seat.west):has(>.deal-seat.east) :is(.deal-seat.west,.deal-seat.east) .deal-seat-name{
+  min-width:0;overflow-wrap:anywhere;
+ }
+ .qpjb-embedded .deal-viewer:has(>.deal-seat.west):has(>.deal-seat.east) :is(.deal-seat.west,.deal-seat.east) .deal-seat-pos{
+  flex:none;
+ }
+}
+
+/* Jeu de la carte — table compacte, données réelles et espaces utiles.
+   La place physique reste portée par data-seat et les classes sont visuelles. */
+.qpjb-embedded.qpjb-card-play-active body{max-width:100%}
+.qpjb-embedded.qpjb-card-play-active main{max-width:900px;margin-inline:auto;padding-bottom:12px}
+.qpjb-embedded.qpjb-card-play-active .cq-stage,
+.qpjb-embedded.qpjb-card-play-active .play-free-panel{padding:14px!important;margin-top:3px!important;min-width:0}
+.qpjb-embedded.qpjb-card-play-active .cq-stage>h2,
+.qpjb-embedded.qpjb-card-play-active .play-free-panel>h2{margin:0 0 6px!important}
+.qpjb-embedded.qpjb-card-play-active .cq-stage>.q,
+.qpjb-embedded.qpjb-card-play-active .play-free-panel>.q{margin:6px 0 10px!important}
+.qpjb-embedded.qpjb-card-play-active .cq-head{margin:0 0 6px!important}
+.qpjb-embedded.qpjb-card-play-active .card-task-columns{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:center}
+.qpjb-embedded.qpjb-card-play-active .card-task-options{min-width:0}
+.qpjb-embedded.qpjb-card-play-active .card-task-options>.muted{margin:0 0 8px}
+.qpjb-embedded.qpjb-card-play-active .cq-options{margin:0!important;gap:8px!important}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer-wrap{margin:8px 0!important;min-width:0}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer-shell{
+ max-width:860px;background:linear-gradient(145deg,#2c706d,#245654);
+ border:1px solid #679d98;border-radius:17px;padding:12px!important;
+ box-shadow:inset 0 1px 0 #ffffff20;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer-shell:before{display:none}
+.qpjb-embedded.qpjb-card-play-active .deal-heading{margin:0 0 6px}
+.qpjb-embedded.qpjb-card-play-active .deal-heading>.deal-contract{
+ min-height:0;padding:4px 11px;font-size:12px;border-color:#d6c8ef;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer{gap:7px!important;max-width:100%}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer:not(.deal-side-hands){
+ grid-template-columns:38px minmax(0,1fr) 38px!important;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-marker{
+ min-height:30px!important;width:auto!important;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-marker span{
+ min-width:28px;width:28px;height:28px;font-size:11px;
+ background:#d8ece6;color:#203d40;border:1px solid #b2d2c8;box-shadow:none;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-seat{
+ padding:8px 12px;border-radius:11px;box-shadow:0 3px 8px #18312a44;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-seat-head{margin-bottom:5px}
+.qpjb-embedded.qpjb-card-play-active .deal-cards{row-gap:2px!important}
+.qpjb-embedded.qpjb-card-play-active .deal-player-group{gap:3px}
+.qpjb-embedded.qpjb-card-play-active .deal-center:not(.has-auction){height:1px;visibility:hidden}
+.qpjb-embedded.qpjb-card-play-active .deal-center.has-auction{
+ visibility:visible;height:auto!important;min-width:0;width:100%;max-width:350px;
+ align-self:center;
+}
+.qpjb-embedded.qpjb-card-play-active .auction-box{
+ margin:0 auto!important;padding:8px 10px!important;max-width:420px;
+ border-radius:11px;background:#faf7fd!important;box-shadow:none;min-width:0;
+}
+.qpjb-embedded.qpjb-card-play-active .auction-title{margin:0 0 5px;text-align:center;font-size:12px}
+.qpjb-embedded.qpjb-card-play-active .auction-flow{font-size:13px;line-height:1.35;text-align:center;overflow-wrap:anywhere}
+.qpjb-embedded.qpjb-card-play-active .auction-context{margin-top:4px;text-align:center}
+.qpjb-embedded.qpjb-card-play-active .auction-box .auction-table{border-spacing:2px;font-size:12px}
+.qpjb-embedded.qpjb-card-play-active .auction-box .auction-table td,
+.qpjb-embedded.qpjb-card-play-active .auction-box .auction-table th{padding:4px 1px;font-size:11px;overflow-wrap:anywhere}
+.qpjb-embedded.qpjb-card-play-active .auction-box .auc{margin:3px 0;border-spacing:2px;font-size:12px}
+.qpjb-embedded.qpjb-card-play-active .auction-box .auc td{padding:4px 1px}
+.qpjb-embedded.qpjb-card-play-active .deal-side-context{margin-bottom:7px}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer.partial-deal :is(.deal-seat,.deal-player-group>.deal-seat){
+ min-height:0!important;padding:7px 9px;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer.partial-deal:is(.player-side-east,.player-side-west) :is(.deal-seat,.deal-player-group>.deal-seat){
+ min-height:58px!important;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer.partial-deal .deal-seat.north,
+.qpjb-embedded.qpjb-card-play-active .deal-viewer.partial-deal .deal-seat.south{max-width:210px}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer.partial-deal.player-oriented:is(.player-side-east,.player-side-west){
+ --deal-equal-hand-width:clamp(125px,calc(100vw - 184px),165px);
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer.partial-deal.player-oriented:is(.player-side-east,.player-side-west) .deal-seat{
+ max-width:100%;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer .deal-played{
+ position:relative;grid-area:lead;top:auto;left:auto;right:auto;bottom:auto;
+ justify-self:center;display:flex;flex-direction:row;gap:6px;transform:none;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer.has-lead{
+ grid-template-areas:'north north north' 'west center east' 'south south south' 'lead lead lead'!important;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer.has-lead:is(.lead-at-top,.lead-at-side){
+ grid-template-areas:'north north north' 'west center east' 'south south south'!important;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer.has-lateral-hand{
+ grid-template-areas:'north north north' 'west center east' 'south south south' 'hand hand hand'!important;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer.has-lateral-hand.has-lead:not(.lead-at-top,.lead-at-side){
+ grid-template-areas:'north north north' 'west center east' 'south south south' 'hand hand hand' 'lead lead lead'!important;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-side-leader{
+ display:flex;flex-direction:column;justify-self:center;align-items:center;gap:4px;min-width:0;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-side-leader.west{grid-area:west}
+.qpjb-embedded.qpjb-card-play-active .deal-side-leader.east{grid-area:east}
+.qpjb-embedded.qpjb-card-play-active .deal-side-leader .deal-played,
+.qpjb-embedded.qpjb-card-play-active .deal-leader-group .deal-played{
+ grid-area:auto;flex-direction:column;gap:3px;margin:0;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-playing-card{
+ width:42px;height:58px;border-radius:6px;transform:none!important;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-card-big{font-size:24px}
+.qpjb-embedded.qpjb-card-play-active .deal-card-corner,
+.qpjb-embedded.qpjb-card-play-active .deal-card-corner small{font-size:9px}
+.qpjb-embedded.qpjb-card-play-active .deal-played-label{
+ font-size:10px;white-space:normal;line-height:1.2;text-align:center;padding:3px 5px;max-width:100%;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer.deal-center-auction{grid-template-columns:52px minmax(0,1fr) 52px!important}
+@media(min-width:900px) and (pointer:fine){
+ .qpjb-embedded.qpjb-card-play-active main{max-width:1040px!important;padding:12px 20px 14px!important}
+ .qpjb-embedded.qpjb-card-play-active .card-task-columns{
+   grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;
+ }
+ .qpjb-embedded.qpjb-card-play-active .card-task-options .cq-options{grid-template-columns:minmax(0,1fr)}
+ .qpjb-embedded.qpjb-card-play-active .cq-compact .cq-options{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer-shell{padding:13px!important}
+ .qpjb-embedded.qpjb-card-play-active .play-free-panel>.deal-viewer-wrap{max-width:800px;margin-inline:auto!important}
+ .qpjb-embedded.qpjb-card-play-active .play-free-panel .play-original-statement,
+ .qpjb-embedded.qpjb-card-play-active .play-free-panel>p{max-width:80ch;margin-inline:auto}
+}
+@media(min-width:768px) and (pointer:fine){
+ html.qpjb-embedded.qpjb-parent-scroll.qpjb-card-play-active main{
+  min-height:calc(var(--qpjb-training-viewport-height,800px) - 25px)!important;
+  display:flex;flex-direction:column;
+ }
+ html.qpjb-embedded.qpjb-parent-scroll.qpjb-card-play-active main>.footnav{
+  margin-top:auto!important;padding-top:10px;
+ }
+}
+@media(max-width:600px){
+ .qpjb-embedded.qpjb-card-play-active main{width:100%!important;max-width:100%!important;padding:4px 9px 12px!important}
+ .qpjb-embedded.qpjb-card-play-active .cq-stage,
+ .qpjb-embedded.qpjb-card-play-active .play-free-panel{padding:9px 9px!important}
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer-shell{padding:7px!important}
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer{gap:4px!important}
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer.deal-center-auction{grid-template-columns:32px minmax(0,1fr) 32px!important}
+ .qpjb-embedded.qpjb-card-play-active .deal-seat{padding:7px 9px}
+ .qpjb-embedded.qpjb-card-play-active .card-task-options>.muted{display:none}
+ .qpjb-embedded.qpjb-card-play-active .cq-stage .cq-option{min-height:44px}
+ .qpjb-embedded.qpjb-card-play-active .card-task-columns{gap:5px}
+}
+@media(max-width:767px),(pointer:coarse){
+ html.qpjb-embedded:not(.qpjb-parent-scroll).qpjb-card-play-active main{
+  display:flex!important;flex-direction:column!important;min-height:100dvh!important;padding-bottom:0!important;
+ }
+ html.qpjb-embedded:not(.qpjb-parent-scroll).qpjb-card-play-active main>.footnav{
+  position:sticky;bottom:0;z-index:5;flex:0 0 auto;margin-top:auto!important;
+  padding:8px 0 calc(10px + env(safe-area-inset-bottom,0px));
+  background:var(--qpjb-page-dark,#211d27);
+ }
+}
+.qpjb-embedded.qpjb-card-play-active .auction-named-calls{
+ display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;
+}
+.qpjb-embedded.qpjb-card-play-active .auction-named-call{
+ display:flex;align-items:center;gap:6px;border:1px solid #d5c6e5;border-radius:7px;
+ background:#eee6f6;padding:4px 7px;font:700 12px/1.2 'Exo 2',sans-serif;color:#312540;
+}
+.qpjb-embedded.qpjb-card-play-active .auction-named-call strong{font-size:14px;color:#271c34}
+.qpjb-embedded.qpjb-card-play-active .auction-arrow{font:800 13px/1 'Exo 2',sans-serif;color:#705486}
+.qpjb-embedded.qpjb-card-play-active .deal-side-leader{width:100%;min-width:0}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer.deal-center-auction.lead-at-side{
+ grid-template-columns:58px minmax(0,1fr) 58px!important;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer:has(>.deal-seat.west):has(>.deal-seat.east){
+ grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr)!important;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer:has(>.deal-seat.west):has(>.deal-seat.east) :is(.deal-seat.west,.deal-seat.east) .deal-seat-name{
+ min-width:0;overflow-wrap:anywhere;
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer:has(>.deal-seat.west):has(>.deal-seat.east) :is(.deal-seat.west,.deal-seat.east) .deal-seat-pos{flex:none}
+@media(max-width:600px){
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer.deal-center-auction.lead-at-side{
+  grid-template-columns:49px minmax(0,1fr) 33px!important;
+ }
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer.deal-center-auction.lead-at-side:has(.deal-side-leader.east){
+  grid-template-columns:33px minmax(0,1fr) 49px!important;
+ }
+ .qpjb-embedded.qpjb-card-play-active .deal-side-leader .deal-playing-card{width:36px;height:53px}
+ .qpjb-embedded.qpjb-card-play-active .deal-side-leader .deal-played-label{font-size:9px;padding:2px 3px}
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer.partial-deal .deal-leader-group>.deal-played{flex-direction:row}
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer.partial-deal .deal-leader-group .deal-playing-card{width:37px;height:50px}
+}
+.qpjb-embedded.qpjb-card-play-active .deal-viewer-shell:has(.partial-deal){max-width:460px}
+.qpjb-embedded.qpjb-card-play-active .cq-token-options .cq-option{text-align:center;font-size:16px!important}
+@media(min-width:900px) and (pointer:fine){
+ .qpjb-embedded.qpjb-card-play-active .play-free-panel:has(.partial-deal){
+  max-width:760px;width:100%;margin-inline:auto!important;
+ }
+ .qpjb-embedded.qpjb-card-play-active .play-free-panel:has(.partial-deal)>.q,
+ .qpjb-embedded.qpjb-card-play-active .play-free-panel:has(.partial-deal)>p{text-align:left}
+ .qpjb-embedded.qpjb-card-play-active .play-free-panel:has(.partial-deal)>div:has(>button.primary){text-align:center}
+}
+@media(max-width:767px),(pointer:coarse){
+ html.qpjb-embedded:not(.qpjb-parent-scroll).qpjb-card-play-active{scroll-padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+ .qpjb-embedded.qpjb-card-play-active .cq-token-options .cq-option{font-size:15px!important}
+}
+@media(min-width:900px) and (pointer:fine){
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer.partial-deal.player-side-east>.deal-seat.east{justify-self:end}
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer.partial-deal.player-side-west>.deal-seat.west{justify-self:start}
+}
+
+/* V24 local — libérer l’espace vertical sans modifier la taille des rangs,
+   le diagramme, l’ordre des informations ou les cibles de réponse. */
+@media(max-width:600px){
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer-wrap{margin:4px 0!important}
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer-shell{padding:6px!important}
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer .deal-seat,
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer .deal-player-group>.deal-seat{
+  min-height:0!important;padding:5px 9px!important;
+ }
+ .qpjb-embedded.qpjb-card-play-active .deal-seat .deal-seat-head{margin-bottom:2px!important}
+ .qpjb-embedded.qpjb-card-play-active .deal-seat .deal-cards{row-gap:0!important}
+ .qpjb-embedded.qpjb-card-play-active .deal-seat .deal-cards .deal-suit{line-height:1!important}
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer .deal-leader-group>.deal-played{flex-direction:row}
+ .qpjb-embedded.qpjb-card-play-active .deal-viewer .deal-leader-group .deal-playing-card{width:37px;height:50px}
+ .qpjb-embedded.qpjb-card-play-active .cq-options{gap:5px!important}
+}
