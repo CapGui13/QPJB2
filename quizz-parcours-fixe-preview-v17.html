@@ -1,4 +1,4 @@
-<!doctype html><html lang="fr"><head><meta name="robots" content="noindex,nofollow"><style>body:not(.session-mode):not(.qpjb-free-mode) .layout{display:none!important} body.qpjb-free-mode #parcours-card{display:none!important}</style>
+<!doctype html><html lang="fr"><head><script src="./qpjb2-cheat-mode.js"></script><meta name="robots" content="noindex,nofollow"><style>body:not(.session-mode):not(.qpjb-free-mode) .layout{display:none!important} body.qpjb-free-mode #parcours-card{display:none!important}</style>
 <meta name="qpjb-catalogue-revision" content="audit3000-guided-v1"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#211d27"><title>QPJB — Parcours guidé V55</title><style>
 /* Maquette autonome : identité fidèle aux tokens et panneaux de QPJB Training intégré. */
 :root{color-scheme:dark;--qpjb-violet:#5e259d;--qpjb-violet-dark:#40166d;--qpjb-violet-medium:#7139aa;--qpjb-violet-light:#9470c1;--qpjb-page-light:#f4effa;--qpjb-card-light:#ffffff;--qpjb-border-light:#dcd0ec;--qpjb-text-light:#261b33;--qpjb-page-dark:#211d27;--qpjb-card-dark:#2e2637;--qpjb-border-dark:#4b4058;--qpjb-text-dark:#f6f0fc;--qpjb-font-text:'Source Serif 4',Georgia,serif;--qpjb-font-ui:'Exo 2',system-ui,sans-serif;--qpjb-radius:11px;--bg:#211d27;--panel:#2e2637;--ink:#f6f0fc;--muted:#c9bed4;--violet:#7139aa;--border:#51425f;--violet2:#493858;--red:#c32637;--green:#16704d}
@@ -15305,7 +15305,7 @@ try{qpjbSpeculativeBoot=window.parent!==window&&window.frameElement?.dataset.qpj
 /* V51 test autonome : stockage local prioritaire, repli onglet puis mémoire.
    Ce module ne modifie aucun calcul ni aucune sélection de QCM. */
 const testStorage=(()=>{
- const key='qpjb2-preview-fallback-v1', cache=new Map(), prefix='qpjb2-preview:', candidateKey='qpjb2-fixed-interface-v17';
+ const key=QPJB2Test.key('qpjb2-preview-fallback-v1'), cache=new Map(), prefix='qpjb2-preview:', candidateKey=QPJB2Test.key('qpjb2-fixed-interface-v17');
  const activeKeys=[candidateKey];
  let native=null,tab=null,mode='local',reason='';
  try{native=window.localStorage}catch(e){reason=String(e.message||e);mode='memory'}
@@ -16663,11 +16663,12 @@ function render(){
  const prompt=!answered&&!displayChoices?`<form id="free-form" class="free-answer-form" autocomplete="off"><label for="free-answer">Ton enchère, sans propositions</label><div class="free-entry-row"><input id="free-answer" name="bid" type="text" value="${escapeHTML(stage.draft)}" placeholder="Écris ton enchère" enterkeyhint="done" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-invalid="${Boolean(stage.error)}" ${stage.error?'aria-describedby="bid-free-error"':''}/><span class="bid-entry-display" id="bid-entry-display" aria-hidden="true"></span><button type="submit" class="primary">Valider</button></div>${bidKeypadHTML()}${stage.error?`<p id="bid-free-error" class="free-entry-error" role="alert">${escapeHTML(stage.error)}</p>`:''}</form>`:!answered&&displayChoices?`<div class="quiz-bid-actions"><button type="button" class="bid-key-toggle" disabled><span class="bid-suit bid-spade">♠</span> Clavier bridge</button><button type="button" class="free-reveal" disabled>Voir les 4 propositions</button></div>`:'';
  const freeError=!answered&&stage.freeWrong?`<p class="free-retry-note" role="status">Ta première enchère (${richBid(stage.firstGuess)}) n’est pas la réponse attendue. À toi de choisir parmi ces quatre propositions.</p>`:'';
  const verdict=current?.result==='skipped'?'Question passée · Bonne réponse : '+richBid(x.answer):
-   current?.result==='correct'?(current.assisted?'✓ Bonne réponse avec les propositions !':'✓ Bonne réponse sans aide !'):'Bonne réponse : '+richBid(x.answer);
+   current?.result==='correct'?(QPJB2Test.active&&current.assisted?'Réponse correcte · mode test':current.assisted?'✓ Bonne réponse avec les propositions !':'✓ Bonne réponse sans aide !'):'Bonne réponse : '+richBid(x.answer);
  const personalised=answered&&sessionType!=='fixed'&&!freeRoute?professeurFeedbackHTML(x,current):'';
  const reviewBadge=answered&&current?.assisted?'<p class="free-retry-note">À retravailler</p>':'';
  const feedback=answered?`<section class="feedback" id="answer-feedback" role="region" tabindex="-1" aria-labelledby="answer-verdict"><strong id="answer-verdict">${verdict}</strong><h3 class="feedback-heading" id="feedback-explanation-heading">Explication</h3><p class="feedback-explanation" aria-labelledby="feedback-explanation-heading">${spadeText(x.explain)}${(()=>{const cue=supplement(x,parcoursState.active?.mode==="consolidation"?"consolidation":sessionType,current?.result);return cue?" "+spadeText(cue):""})()}</p>${personalised}${reviewBadge}</section>`:'';
  $('body').innerHTML=`<h2 class="seat-headline">Vous êtes en Sud</h2>${seq}<div class="hand" role="img" tabindex="0" aria-label="Votre main : ${x.hand.map((s,i)=>['Pique','Coeur','Carreau','Trèfle'][i]+' '+s.join(' ')).join(', ')}">${hands}</div><div class="meta">${x.h} points H · ${x.shape.join('-')} (<span class="bid-suit bid-spade">♠</span>-♥-♦-♣)</div>${conventionNote(x)}<h3 class="question" id="question-heading" tabindex="-1">${richText(v6QuestionParts(x).question)}</h3>${prompt}${freeError}${answers}${feedback}<div class="nextrow session-navigation"><button id="previous" ${position===0?'disabled':''}>← Question précédente</button><button id="pass" ${answered?'disabled':''}>Passer</button><button id="next" class="primary" ${!answered?'disabled':''}>${position===deck.length-1?'Terminer la séance':'Question suivante →'}</button></div>`;
+ if(QPJB2Test.active&&!answered){const host=document.createElement('div');$('body').querySelector('.session-navigation').before(host);QPJB2Test.button(host,()=>finalizeAnswer(x,x.answer,'qcm'));}
  if(answered){const turnCell=$('body').querySelector('.auc .ask');if(turnCell)turnCell.classList.remove('pulse')}
  if(displayChoices)$('answers').querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>choose(x,Number(btn.dataset.choice))));
  if(!answered&&!displayChoices){
@@ -16714,8 +16715,8 @@ const fixedRuntimeFor=p=>{const engine=createFixedEngine(p,fixedCardsFor(p));con
 let fixedMigration=fixedRuntimeFor(fixedProgram).migration;
 function fixedSetRuntime(r){fixedProgram=r.program;fixedEngine=r.engine;fixedMigration=r.migration;}
 function fixedRuntimeForImport(raw){if(raw?.schema!=='QPJB_FIXE_INTERFACE_1'||raw.planId!==fixedData.program.id||['migration','migrationStart','migrationPending'].some(k=>Object.hasOwn(raw,k)))throw Error('Programme de progression incompatible.');return fixedRuntimeFor(fixedData.program);}
-const fixedKey='qpjb2-fixed-interface-v17';
-const fixedRestoreEpochKey='qpjb2-progress-restore-revision',fixedRestoreMarkerKey='qpjb2-progress-restore-inflight';
+const fixedKey=QPJB2Test.key('qpjb2-fixed-interface-v17');
+const fixedRestoreEpochKey=QPJB2Test.key('qpjb2-progress-restore-revision'),fixedRestoreMarkerKey=QPJB2Test.key('qpjb2-progress-restore-inflight');
 let fixedState=fixedEngine.empty(),fixedError='',fixedBaseline=null,fixedEpoch=null,fixedEpochReadable=false,fixedBlocked=false,fixedBusy=false;
 try{fixedEpoch=window.localStorage.getItem(fixedRestoreEpochKey);fixedEpochReadable=true}catch(_){}
 try{const raw=testStorage.getItem(fixedKey);fixedBaseline=raw;if(raw){const p=JSON.parse(raw),r=fixedRuntimeForImport(p);const loaded=r.migration.load(p);fixedSetRuntime(r);fixedState=loaded}}catch(e){fixedError=String(e.message||e)}
@@ -16734,7 +16735,7 @@ const fixedDisplayById=new Map([...fixedById].map(([id,q])=>[id,{...q,...fixedHa
 // Même verrou que la restauration globale. Comparer les octets bruts, pas
 // les objets réhydratés ni la copie en cache : import, reset et suppression
 // doivent tous invalider une page ancienne. Pas de fusion de progressions.
-const fixedWriteLock='qpjb2-progress-write-v1';
+const fixedWriteLock=QPJB2Test.key('qpjb2-progress-write-v1');
 function fixedBlock(reason){
  fixedBlocked=true;
  let warning=document.getElementById('fixed-concurrency-warning');
@@ -16835,7 +16836,7 @@ if(typeof module!=='undefined'&&module.exports)module.exports=fixedDashboardMode
 function fixedHome(){
  const f=fixedEngine.facts(fixedState),a=fixedState.active,button=$('parcours-start');
  button.disabled=!!fixedError||(!a&&!f.next);button.textContent=a?'Reprendre : '+fixedActiveLabel()+' →':f.next?'Commencer : '+fixedLabel(f.next)+' →':'Parcours terminé';
- $('parcours-status').textContent=f.cursor+'/'+fixedProgram.blocks.length+' blocs · Plan V17 (aperçu V47) · '+f.remedies+' révision(s) personnalisée(s) · '+f.pending.length+' carte(s) en erreur'+(f.remaining&&f.pending.length<5?' / 5 avant la prochaine proposition':'')+(fixedError?' · Sauvegarde illisible : '+fixedError:'');
+ $('parcours-status').textContent=f.cursor+'/'+fixedProgram.blocks.length+' blocs · Plan V17 (aperçu V48) · '+f.remedies+' révision(s) personnalisée(s) · '+f.pending.length+' carte(s) en erreur'+(f.remaining&&f.pending.length<5?' / 5 avant la prochaine proposition':'')+(fixedError?' · Sauvegarde illisible : '+fixedError:'');
  $('parcours-resume-help').hidden=!a;
  $('parcours-catchup-wrap').hidden=!!fixedError||!!a||!f.allowed;
  $('parcours-catchup').disabled=!f.allowed;
@@ -16913,7 +16914,7 @@ function fixedInstall(){
 
 // QPJB2, quiz libre: isolated append-only answer events. No writes to the fixed-course journal.
 let freeCards=[],freeById=new Map(),freeReady=false,freeFailure='',freeDirect=new URLSearchParams(location.search).get('exercise');
-const freeEventPrefix='qpjb2-free-bidding-event-v1:';
+const freeEventPrefix=QPJB2Test.key('qpjb2-free-bidding-event-v1:');
 function freeReadJournal(){
  const events=[];
  for(let i=0;i<localStorage.length;i++){
