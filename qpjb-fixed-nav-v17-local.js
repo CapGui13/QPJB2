@@ -1,5 +1,6 @@
 (() => {
- document.title='QPJB — Parcours guidé V17 (aperçu local)';
+ const isFree=new URLSearchParams(location.search).get('mode')==='libre';
+ document.title=isFree?'QPJB2 — Quiz libre d’enchères':'QPJB2 — Parcours guidé (aperçu V32)';
  const importButton=document.getElementById('fixed-import');
  if(importButton)importButton.textContent='Importer un fichier de progression (JSON)';
  document.getElementById('qpjb-build-identification')?.remove();
@@ -17,7 +18,7 @@
    back.href=new URL('./',location.href).href;
    back.textContent='← Accueil QPJB';
  }
- if(nav){const a=document.createElement('a');a.id='qpjb-v55-free-return';a.href=href(false);a.textContent='Quiz libre';replaceEmbedded(a);a.className='qpjb-quiz-back';nav.append(a);}
+ if(nav){const a=document.createElement('a');a.id='qpjb-v55-free-return';a.href=isFree?new URL('quizz-parcours-fixe-preview-v17.html',location.href).href:new URL('quizz-parcours-fixe-preview-v17.html?mode=libre',location.href).href;a.textContent=isFree?'Parcours guidé':'Quiz libre';replaceEmbedded(a);a.className='qpjb-quiz-back';nav.append(a);}
  const box=document.getElementById('fixed-migration-note');
 
 })();
