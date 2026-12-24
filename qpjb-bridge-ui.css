@@ -1,0 +1,742 @@
+/* QPJB — identité bridge commune à l'Entraînement, aux originaux et au Quiz SEF.
+   Les axes désignent toujours les partenariats RÉELS, jamais l'emplacement visuel.
+   Feuille purement graphique : aucune donnée de bridge ni logique de score modifiée. */
+:root {
+  --qpjb-ns-bg: #e7f2ff;
+  --qpjb-ns-head: #cfe5ff;
+  --qpjb-ns-border: #b5d0eb;
+  --qpjb-ns-ink: #23466c;
+  --qpjb-ew-bg: #fff0e3;
+  --qpjb-ew-head: #f8dfc9;
+  --qpjb-ew-border: #e9cbae;
+  --qpjb-ew-ink: #72441f;
+  --qpjb-ui-violet: #5e259d;
+  --qpjb-ui-focus: #b699dc;
+  --qpjb-ui-round: 12px;
+}
+
+/* B — détails communs, sans remplacer l'identité violette ni les états correct/incorrect. */
+:where(.btn, .choice, .cq-option, .answers button, .filters input, .filters select) {
+  border-radius: var(--qpjb-ui-round);
+}
+:where(button, a, input, select):focus-visible {
+  outline: 3px solid var(--qpjb-ui-focus);
+  outline-offset: 2px;
+}
+:where(.btn, .choice, .cq-option, .answers button) {
+  transition: border-color .14s ease, background-color .14s ease, box-shadow .14s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(.btn, .choice, .cq-option, .answers button) { transition: none; }
+}
+
+/* A — tableaux d'enchères d'Entraînement. Ordre de colonnes : S, O, N, E. */
+.auc thead th:nth-child(odd),
+.auction-table thead th:nth-child(odd) {
+  background: var(--qpjb-ns-head);
+  border-color: var(--qpjb-ns-border);
+  color: var(--qpjb-ns-ink);
+  border-radius: 7px;
+}
+.auc thead th:nth-child(even),
+.auction-table thead th:nth-child(even) {
+  background: var(--qpjb-ew-head);
+  border-color: var(--qpjb-ew-border);
+  color: var(--qpjb-ew-ink);
+  border-radius: 7px;
+}
+.auc tbody td:not(.ask):nth-child(odd),
+.auction-table tbody td:not(.ask):nth-child(odd) {
+  background: var(--qpjb-ns-bg);
+  border-color: var(--qpjb-ns-border);
+  color: var(--qpjb-ns-ink);
+}
+.auc tbody td:not(.ask):nth-child(even),
+.auction-table tbody td:not(.ask):nth-child(even) {
+  background: var(--qpjb-ew-bg);
+  border-color: var(--qpjb-ew-border);
+  color: var(--qpjb-ew-ink);
+}
+.auc tbody td.auction-empty,
+.auction-table tbody td.auction-empty {
+  opacity: 1;  /* Une case vide doit aussi laisser voir son axe. */
+}
+/* La case interrogée reste violette : c'est une ACTION, non un partenariat. */
+.auc td.ask,
+.auction-table td.ask {
+  background: #e8dff9;
+  border-color: #9470c1;
+  color: #4d267a;
+}
+
+/* Contraste des couleurs d'enchères sur les deux fonds clairs, hors case à jouer. */
+.auc td:not(.ask) :is(.bid-spade, .symbol-suit.suit-spade) { color: #202635 !important; }
+.auc td:not(.ask) :is(.bid-heart, .symbol-suit.suit-heart) { color: #ad2339 !important; }
+.auc td:not(.ask) :is(.bid-diamond, .symbol-suit.suit-diamond) { color: #9e5700 !important; }
+.auc td:not(.ask) :is(.bid-club, .symbol-suit.suit-club) { color: #185e91 !important; }
+
+/* A — diagrammes : data-seat donne le siège réel même si la table est tournée.
+   Ne PAS cibler .north/.south/.east/.west : ce sont parfois des positions à l'écran. */
+.deal-seat:is([data-seat="north"], [data-seat="south"]) {
+  background: var(--qpjb-ns-bg) !important;
+  border-color: var(--qpjb-ns-border) !important;
+}
+.deal-seat:is([data-seat="east"], [data-seat="west"]) {
+  background: var(--qpjb-ew-bg) !important;
+  border-color: var(--qpjb-ew-border) !important;
+}
+.deal-seat:is([data-seat="north"], [data-seat="south"]) :is(.deal-seat-name, .deal-seat-pos) {
+  color: var(--qpjb-ns-ink);
+}
+.deal-seat:is([data-seat="east"], [data-seat="west"]) :is(.deal-seat-name, .deal-seat-pos) {
+  color: var(--qpjb-ew-ink);
+}
+.deal-seat:is([data-seat="north"], [data-seat="south"]) .deal-seat-pos {
+  background: var(--qpjb-ns-head);
+  border-color: var(--qpjb-ns-border);
+}
+.deal-seat:is([data-seat="east"], [data-seat="west"]) .deal-seat-pos {
+  background: var(--qpjb-ew-head);
+  border-color: var(--qpjb-ew-border);
+}
+.deal-marker:is([data-seat="north"], [data-seat="south"]) span {
+  background: var(--qpjb-ns-head);
+  border-color: var(--qpjb-ns-border);
+  color: var(--qpjb-ns-ink);
+}
+.deal-marker:is([data-seat="east"], [data-seat="west"]) span {
+  background: var(--qpjb-ew-head);
+  border-color: var(--qpjb-ew-border);
+  color: var(--qpjb-ew-ink);
+}
+/* Les rangs et symboles de cartes ne prennent jamais la couleur de leur axe. */
+
+/* A — Quiz SEF : table toujours sombre, palette NS/EO assourdie. */
+#body .auc {
+  --qpjb-ns-bg: #263f58;
+  --qpjb-ns-head: #385b7c;
+  --qpjb-ns-border: #5980a5;
+  --qpjb-ns-ink: #eaf4ff;
+  --qpjb-ew-bg: #513c30;
+  --qpjb-ew-head: #765641;
+  --qpjb-ew-border: #a67e60;
+  --qpjb-ew-ink: #ffefdf;
+}
+#body .auc thead th:nth-child(odd) {
+  color: var(--qpjb-ns-ink);
+  background: var(--qpjb-ns-head);
+}
+#body .auc thead th:nth-child(even) {
+  color: var(--qpjb-ew-ink);
+  background: var(--qpjb-ew-head);
+}
+#body .auc tbody td:not(.ask):nth-child(odd) {
+  color: var(--qpjb-ns-ink);
+  background: var(--qpjb-ns-bg);
+  border-color: var(--qpjb-ns-border);
+}
+#body .auc tbody td:not(.ask):nth-child(even) {
+  color: var(--qpjb-ew-ink);
+  background: var(--qpjb-ew-bg);
+  border-color: var(--qpjb-ew-border);
+}
+#body .auc tbody td.auction-empty:not(.ask) {
+  opacity: 1;
+}
+#body .auc tbody td.ask {
+  background: #624575;
+  border-color: #b28ad5;
+  color: #fff;
+  box-shadow: inset 0 0 0 1px #ad83cb;
+}
+/* Ne pas forcer les teintes foncées des enseignes sur le quiz sombre. */
+#body .auc td:not(.ask) :is(.bid-spade, .symbol-suit.suit-spade) { color: #f0f5ff !important; }
+#body .auc td:not(.ask) :is(.bid-heart, .symbol-suit.suit-heart) { color: #ffadb5 !important; }
+#body .auc td:not(.ask) :is(.bid-diamond, .symbol-suit.suit-diamond) { color: #ffd09e !important; }
+#body .auc td:not(.ask) :is(.bid-club, .symbol-suit.suit-club) { color: #a6d7ff !important; }
+
+/* Entraînement intégré sombre : même partenariat, mais harmonisé à son fond. */
+.qpjb-embedded :is(.auc, .auction-table) {
+  --qpjb-ns-bg: #263f58;
+  --qpjb-ns-head: #385b7c;
+  --qpjb-ns-border: #5980a5;
+  --qpjb-ns-ink: #eaf4ff;
+  --qpjb-ew-bg: #513c30;
+  --qpjb-ew-head: #765641;
+  --qpjb-ew-border: #a67e60;
+  --qpjb-ew-ink: #ffefdf;
+}
+.qpjb-embedded .auc td:not(.ask) :is(.bid-spade, .symbol-suit.suit-spade) { color: #f0f5ff !important; }
+.qpjb-embedded .auc td:not(.ask) :is(.bid-heart, .symbol-suit.suit-heart) { color: #ffadb5 !important; }
+.qpjb-embedded .auc td:not(.ask) :is(.bid-diamond, .symbol-suit.suit-diamond) { color: #ffd09e !important; }
+.qpjb-embedded .auc td:not(.ask) :is(.bid-club, .symbol-suit.suit-club) { color: #a6d7ff !important; }
+
+/* B — parcours originaux : mêmes polices et boutons, sans réécrire ses réponses. */
+body:has(#app) :is(.header-brand, .eyebrow, .stat, .btn, .status, .filters) {
+  font-family: var(--qpjb-font-ui, 'Exo 2', system-ui, sans-serif);
+}
+body:has(#app) :is(.question, .source-text, .analysis) {
+  font-family: var(--qpjb-font-text, 'Source Serif 4', Georgia, serif);
+}
+body:has(#app) .card {
+  border-radius: 16px;
+  border-color: var(--qpjb-border-light, #dcd0ec);
+}
+body:has(#app) .btn.primary {
+  background: var(--qpjb-violet, #5e259d);
+  border-color: var(--qpjb-violet, #5e259d);
+  color: #fff;
+}
+body:has(#app) :is(.btn, .filters input, .filters select) {
+  min-height: 44px;
+}
+
+/* ────────────────────────────────────────────────────────────────────────
+   QPJB B2 — cohérence des cartes, champs et actions sur tous les parcours.
+   Les règles de partenariat NS/EO ci-dessus et les couleurs des réponses
+   restent totalement indépendantes de ces ajustements de présentation.
+   ──────────────────────────────────────────────────────────────────────── */
+:root{
+  --qpjb-card-radius:16px;
+  --qpjb-control-radius:12px;
+  --qpjb-control-height:44px;
+  --qpjb-component-gap:12px;
+  --qpjb-focus-outline:#b699dc;
+  --qpjb-card-stroke-dark:#635071;
+  --qpjb-card-stroke-light:#ddd0ec;
+}
+
+/* Quiz SEF : les surfaces ont la même géométrie que l'Entraînement. */
+.app-shell :is(.card,.stage){
+  border-radius:var(--qpjb-card-radius);
+  border-color:var(--qpjb-card-stroke-dark);
+}
+.app-shell .stage{padding:18px 16px;}
+.app-shell .layout{gap:var(--qpjb-component-gap);}
+.app-shell .exercise-card{padding:17px 15px 16px;}
+.app-shell :is(.answers button,.free-entry-row input,.free-entry-row button,.free-reveal,.session-tools button,select){
+  border-radius:var(--qpjb-control-radius);
+}
+.app-shell :is(.answers button,.free-entry-row button,.free-reveal,.session-tools button){
+  min-height:var(--qpjb-control-height);
+}
+.app-shell :is(.answers button,.free-entry-row input,select):focus-visible{
+  outline:3px solid var(--qpjb-focus-outline);
+  outline-offset:2px;
+}
+.app-shell .feedback{
+  border-radius:var(--qpjb-card-radius);
+  border-left:3px solid #ab84d0;
+}
+.app-shell .answers{gap:10px;}
+
+/* Entraînement classique : mêmes cartes et contrôles ; aucune modification
+   aux tailles de mains, aux tableaux d'enchères ni aux interactions. */
+.qpjb-embedded :is(.panel,.tile,.item,.hero){
+  border-radius:var(--qpjb-card-radius);
+}
+.qpjb-embedded :is(.btn,.choice,.cq-option,.field,.tools select){
+  border-radius:var(--qpjb-control-radius);
+}
+.qpjb-embedded :is(.btn,.choice,.cq-option){
+  min-height:var(--qpjb-control-height);
+}
+.qpjb-embedded .feedback{
+  border-radius:var(--qpjb-card-radius);
+  border-left:3px solid #ab84d0;
+}
+.qpjb-embedded :is(.btn,.choice,.cq-option,.item,.tile):focus-visible{
+  outline:3px solid var(--qpjb-focus-outline);
+  outline-offset:2px;
+}
+
+/* Originaux à réponse libre : gabarits, boutons et lecture cohérents. */
+body:has(#app) :is(.card,.item){
+  border-radius:var(--qpjb-card-radius);
+  border-color:var(--qpjb-card-stroke-light);
+}
+body:has(#app) :is(.btn,.filters input,.filters select){
+  border-radius:var(--qpjb-control-radius);
+}
+body:has(#app) .item{
+  min-height:100px;
+}
+body:has(#app) .question{
+  line-height:1.55;
+}
+body:has(#app) .analysis{
+  line-height:1.65;
+}
+body:has(#app) .btn:focus-visible{
+  outline-color:var(--qpjb-focus-outline);
+}
+@media (max-width:400px){
+  .app-shell .exercise-card{padding:15px 12px;}
+  body:has(#app) .card{padding:16px;}
+}
+
+
+/* ────────────────────────────────────────────────────────────────
+   QPJB C — hiérarchie des écrans d'exercices et navigation.
+   CSS seulement : aucune donnée, saisie ni réponse modifiée.
+   ──────────────────────────────────────────────────────────────── */
+:root{
+  --qpjb-section-accent:#b995e3;
+  --qpjb-session-surface:#34293f;
+  --qpjb-session-border:#765c8c;
+  --qpjb-session-ink:#f8f2ff;
+}
+
+/* Quiz SEF : la navigation supérieure devient un repère visible.
+   Le conteneur d'exercice reçoit une délimitation plus nette. */
+.app-shell .qpjb-quiz-nav{
+  background:#2f253b;
+  border:1px solid #5b4769;
+  border-radius:14px;
+  padding:10px 12px;
+  margin-top:9px;
+  box-shadow:0 5px 18px rgba(8,5,14,.12);
+}
+.app-shell .qpjb-quiz-back{
+  min-height:44px;
+  border-radius:11px;
+  border-color:#896ba1;
+  background:#493553;
+  color:#fff;
+}
+body.session-mode .app-shell #session-card{
+  background:linear-gradient(155deg,#34293f 0%,#2e2537 100%);
+  border:1px solid var(--qpjb-session-border);
+  border-radius:18px;
+  padding:19px 17px 20px;
+  box-shadow:0 12px 30px rgba(8,4,17,.17);
+}
+.app-shell .session-tools{
+  gap:10px;
+  padding-bottom:9px;
+  margin-bottom:12px;
+  border-bottom:1px solid rgba(187,151,225,.18);
+}
+.app-shell .session-tools button{
+  min-height:44px;
+  border-radius:11px;
+}
+.app-shell .session-progress{
+  padding:3px 0 6px;
+  color:#e0d1ed;
+}
+.app-shell .session-progress .progress{
+  height:7px;
+  background:#4c3c57;
+}
+.app-shell .session-progress .progress>div{
+  background:linear-gradient(90deg,#a67cda,#d0adef);
+}
+.app-shell #body .seat-headline{
+  font-size:18px;
+  line-height:1.38;
+  padding:4px 0 4px 12px;
+  margin:14px 0 10px;
+  border-left:4px solid var(--qpjb-section-accent);
+  color:var(--qpjb-session-ink);
+}
+.app-shell #body .auction-label{
+  font-size:11.5px;
+  color:#dfc8f5;
+  letter-spacing:.075em;
+}
+.app-shell #body .question{
+  font-size:17px;
+  line-height:1.43;
+  margin:18px 0 12px;
+  color:var(--qpjb-session-ink);
+}
+.app-shell #body .hand{
+  border-radius:13px;
+  border-color:#ddd0ea;
+  box-shadow:0 3px 10px rgba(24,12,37,.08);
+}
+.app-shell #body .free-answer-form{
+  background:#382b45;
+  border:1px solid #654b7b;
+  border-radius:15px;
+  padding:13px;
+  gap:10px;
+}
+.app-shell #body .free-answer-form label{
+  color:#f3e5ff;
+  font-size:12px;
+}
+.app-shell #body .free-reveal{
+  border-color:#9879b1;
+  background:#483451;
+}
+.app-shell #body .free-reveal:hover{
+  background:#5a4068;
+}
+.app-shell .nextrow.session-navigation{
+  gap:10px;
+  padding-top:13px;
+  margin-top:18px;
+  border-top:1px solid rgba(187,151,225,.22);
+}
+.app-shell .nextrow.session-navigation button{
+  min-height:46px;
+  border-radius:11px;
+}
+
+/* Entraînement intégré : mêmes repères question/action, sans agrandir
+   les mains ni les colonnes de la table. */
+.qpjb-embedded .quizgrid .panel{
+  border-color:#745d89!important;
+  border-radius:18px;
+  box-shadow:0 10px 24px rgba(9,5,18,.12)!important;
+}
+.qpjb-embedded .quizhead{
+  padding-bottom:10px;
+  border-bottom:1px solid rgba(187,151,225,.20);
+}
+.qpjb-embedded .quizgrid .q{
+  font-size:clamp(17px,3.5vw,20px);
+  line-height:1.43;
+  margin:15px 0 12px;
+  border-left:4px solid var(--qpjb-section-accent);
+  padding-left:12px;
+}
+.qpjb-embedded .quizgrid .auction-box{
+  border-radius:15px;
+}
+.qpjb-embedded .footnav{
+  gap:10px;
+  margin-top:18px;
+  padding-top:13px;
+  border-top:1px solid rgba(187,151,225,.20);
+}
+.qpjb-embedded .footnav .btn{
+  min-height:46px;
+  border-radius:11px;
+}
+
+/* Originaux : identification nette de la question et de l'analyse. */
+body:has(#app) header{
+  border-bottom:2px solid #c8b5e4;
+  box-shadow:0 3px 14px rgba(41,25,71,.05);
+}
+body:has(#app) .header-brand{
+  color:#4a287e;
+  letter-spacing:-.02em;
+}
+body:has(#app) .question{
+  font-size:clamp(18px,2.8vw,20px);
+  line-height:1.48;
+  border-left:4px solid #9270c1;
+  padding-left:14px;
+  margin:16px 0;
+}
+body:has(#app) .analysis{
+  border-top:2px solid #d9c9ea;
+  line-height:1.7;
+}
+body:has(#app) .stack{
+  padding-top:12px;
+  border-top:1px solid #e5deef;
+}
+@media(max-width:400px){
+  body.session-mode .app-shell #session-card{padding:15px 12px 16px;}
+  .app-shell .qpjb-quiz-nav{padding:7px 9px;}
+  .app-shell #body .seat-headline{font-size:17px;}
+  .app-shell #body .question{font-size:16px;}
+  .app-shell #body .free-answer-form{padding:11px;}
+  .app-shell .nextrow.session-navigation{gap:7px;}
+  .qpjb-embedded .quizgrid .q{font-size:17px;padding-left:9px;}
+}
+@media(prefers-reduced-motion:reduce){
+  .app-shell .session-progress .progress>div{transition:none;}
+}
+
+
+/* ──────────────────────────────────────────────────────────────────
+   QPJB D — progression & corrections, Quiz + Entraînement + originaux.
+   La sémantique des états vient des modules, seule leur présentation change.
+   Ne pas teinter les cartes ni les symboles selon les états de réponse.
+   ────────────────────────────────────────────────────────────────── */
+:root{
+  --qpjb-progress-base:#4b3a59;
+  --qpjb-progress-fill:#c19be9;
+  --qpjb-verified-bg:#e8f8f0;
+  --qpjb-verified-ink:#14553d;
+  --qpjb-verified-line:#398966;
+  --qpjb-mistake-bg:#fff1f3;
+  --qpjb-mistake-ink:#7d263b;
+  --qpjb-mistake-line:#bd6277;
+}
+/* Quiz SEF — la progression devient une information de premier plan. */
+.app-shell #session-card .boxhead{
+  padding:4px 0 7px;
+  align-items:center;
+  gap:9px;
+}
+.app-shell #session-card #step{
+  padding:7px 13px;
+  background:#5a4170;
+  color:#fff;
+  border:1px solid #a184c2;
+  border-radius:999px;
+  font-size:12px;
+  letter-spacing:.015em;
+}
+.app-shell #session-card .session-progress{
+  margin:6px 0 12px;
+  padding:10px 12px 12px;
+  background:#392e46;
+  border:1px solid #59466c;
+  border-radius:12px;
+}
+.app-shell #session-card #session-progress-label{
+  display:block;
+  font-size:12px;
+  font-weight:800;
+  color:#f1e5fc;
+  font-variant-numeric:tabular-nums;
+}
+.app-shell #session-card .session-progress .progress{
+  height:9px;
+  background:var(--qpjb-progress-base);
+  border:1px solid #68527d;
+  border-radius:999px;
+  overflow:hidden;
+}
+.app-shell #session-card .session-progress .progress>div{
+  background:linear-gradient(90deg,#9266c5,var(--qpjb-progress-fill));
+  border-radius:inherit;
+  transition:width .2s ease-out;
+}
+/* La sélection se distingue du verdict vert/rouge. */
+.app-shell #body .answers button:not(:disabled):focus-visible{
+  outline:3px solid #c3a4ec;
+  outline-offset:2px;
+}
+.app-shell #body .answers button.good{
+  background:var(--qpjb-verified-bg);
+  color:var(--qpjb-verified-ink);
+  border:2px solid var(--qpjb-verified-line);
+  box-shadow:inset 0 0 0 1px rgba(57,137,102,.14);
+}
+.app-shell #body .answers button.bad{
+  background:var(--qpjb-mistake-bg);
+  color:var(--qpjb-mistake-ink);
+  border:2px solid var(--qpjb-mistake-line);
+  box-shadow:inset 0 0 0 1px rgba(189,98,119,.12);
+}
+.app-shell #body .feedback{
+  border:1px solid #81679b;
+  border-left:4px solid #c29be8;
+  background:#392e47;
+  border-radius:14px;
+  padding:15px 16px;
+  margin-top:16px;
+}
+.app-shell #body .feedback strong{
+  color:#fff;
+  font-size:14px;
+}
+.app-shell #body .feedback :is(.feedback-contrast,.feedback-lesson){
+  margin-top:12px;
+  padding-top:11px;
+  border-top:1px solid #695777;
+}
+.app-shell #body .free-retry-note{
+  border-left:4px solid #e6a4ae;
+  background:#4c3345;
+  border-radius:10px;
+  padding:12px 14px;
+}
+
+/* Entraînement : progression de rubrique et de séance plus lisible. */
+.qpjb-embedded .topic-progress-track{
+  height:8px;
+  background:#473754;
+  border:1px solid #604a70;
+  border-radius:99px;
+}
+.qpjb-embedded .topic-progress-track div{
+  border-radius:99px;
+  background:linear-gradient(90deg,#9266c5,#c29ce9);
+}
+.qpjb-embedded .pbar{
+  height:9px;
+  background:#473754;
+  border:1px solid #604a70;
+  border-radius:99px;
+}
+.qpjb-embedded .pbar div{
+  border-radius:99px;
+  background:linear-gradient(90deg,#9266c5,#c29ce9);
+}
+.qpjb-embedded :is(.choice,.cq-option).selected:not(.correct):not(.wrong){
+  border-color:#a681d7!important;
+  box-shadow:0 0 0 2px rgba(170,125,221,.22)!important;
+}
+.qpjb-embedded :is(.choice,.cq-option).correct{
+  background:var(--qpjb-verified-bg)!important;
+  color:var(--qpjb-verified-ink)!important;
+  border-color:var(--qpjb-verified-line)!important;
+  box-shadow:inset 0 0 0 1px rgba(57,137,102,.14)!important;
+}
+.qpjb-embedded :is(.choice,.cq-option).wrong{
+  background:var(--qpjb-mistake-bg)!important;
+  color:var(--qpjb-mistake-ink)!important;
+  border-color:var(--qpjb-mistake-line)!important;
+  box-shadow:inset 0 0 0 1px rgba(189,98,119,.12)!important;
+}
+.qpjb-embedded .feedback{
+  border:1px solid #81679b!important;
+  border-left:4px solid #c29be8!important;
+  background:#392e47!important;
+  border-radius:14px;
+  padding:15px 16px;
+}
+/* Les symboles ♠ ♥ ♦ ♣ gardent leurs couleurs propres dans les réponses. */
+
+/* Originaux : repérer l'avancement et la correction à réponse libre. */
+body:has(#app) .stats{gap:9px;}
+body:has(#app) .stat{
+  background:#eee6f8;
+  border:1px solid #d5c5eb;
+  border-radius:999px;
+  padding:7px 12px;
+  color:#4d3173;
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+}
+body:has(#app) .status.ok{color:#15643d;}
+body:has(#app) .status.no{color:#963448;}
+body:has(#app) .analysis{
+  background:linear-gradient(180deg,#f9f5fd,#fff);
+  border:1px solid #ddd0ef;
+  border-top:3px solid #9575bc;
+  border-radius:13px;
+  padding:17px;
+  margin-top:18px;
+}
+
+/* Mobile : éviter de tasser les réponses ou d'élargir les enchères. */
+@media(max-width:400px){
+  .app-shell #session-card .session-progress{padding:9px 10px 11px;}
+  .app-shell #body .feedback{padding:12px 13px;}
+  .app-shell #body .answers{gap:8px;}
+  .qpjb-embedded .feedback{padding:12px 13px;}
+  body:has(#app) .analysis{padding:13px;}
+}
+@media(prefers-reduced-motion:reduce){
+  .app-shell #session-card .session-progress .progress>div{transition:none;}
+}
+
+
+/* ─────────────────────────────────────────────────────────────
+   QPJB E — derniers ajustements mobile et micro-interactions.
+   Pas de changement de disposition des mains, d'enchères ni de réponses.
+   ───────────────────────────────────────────────────────────── */
+:root{
+  --qpjb-touch-target:44px;
+  --qpjb-mobile-gutter:12px;
+}
+/* Retour clavier visible et états interactifs sans dépendre de la souris. */
+:where(.app-shell,.qpjb-embedded,body:has(#app)) :is(button,a,input,select):focus-visible{
+  outline:3px solid var(--qpjb-focus-outline,#b699dc);
+  outline-offset:2px;
+}
+:where(.app-shell,.qpjb-embedded,body:has(#app)) :is(button,a){-webkit-tap-highlight-color:rgba(185,149,227,.20);}
+@media (hover:hover) and (pointer:fine){
+  .app-shell .qpjb-quiz-back:hover{border-color:#b995e3;box-shadow:0 3px 12px rgba(8,4,20,.15);}
+  .app-shell #body .answers button:hover:not(:disabled){border-color:#9165bf;box-shadow:0 4px 12px rgba(18,9,31,.10);}
+  .qpjb-embedded .footnav .btn:hover{border-color:#b995e3;}
+  body:has(#app) .item:hover{box-shadow:0 5px 15px rgba(41,25,71,.08);}
+}
+
+/* iPhone / Android : respecter les encoches, la barre du bas et les zones
+   tactiles, sans imposer de scroll horizontal ni modifier le clavier bridge. */
+@media (max-width:600px){
+  .app-shell{
+    width:100%;
+    max-width:100%;
+    min-width:0;
+    padding-left:max(var(--qpjb-mobile-gutter),env(safe-area-inset-left,0px));
+    padding-right:max(var(--qpjb-mobile-gutter),env(safe-area-inset-right,0px));
+    padding-bottom:calc(48px + env(safe-area-inset-bottom,0px));
+  }
+  .app-shell :is(.layout,.card,.exercise-card,.controls,.control-row,#body,.auction-wrap){
+    min-width:0;
+    max-width:100%;
+  }
+  .app-shell :is(.qpjb-quiz-back,.session-tools button,.nextrow button,.answers button,.free-reveal){
+    min-height:var(--qpjb-touch-target);
+    touch-action:manipulation;
+  }
+  .app-shell .session-tools button{
+    white-space:normal;
+    overflow-wrap:break-word;
+    line-height:1.35;
+  }
+  .app-shell #body .free-entry-row{grid-template-columns:minmax(0,1fr) auto;}
+  .app-shell #body .free-entry-row input{
+    min-width:0;
+    font-size:max(16px,1em); /* Évite le zoom automatique du focus iOS. */
+  }
+  .app-shell .controls select{font-size:16px;}
+  .app-shell .nextrow.session-navigation{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .app-shell .nextrow.session-navigation button{
+    min-width:0;
+    padding:10px 5px;
+    white-space:normal;
+    overflow-wrap:break-word;
+    line-height:1.25;
+  }
+  .qpjb-embedded main{
+    max-width:100%;
+    padding-bottom:calc(52px + env(safe-area-inset-bottom,0px));
+  }
+  .qpjb-embedded :is(.quizgrid,.panel,.footnav,.q,.postsolution-body){min-width:0;max-width:100%;}
+  .qpjb-embedded .footnav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:9px;
+  }
+  .qpjb-embedded .footnav .btn{
+    min-width:0;
+    min-height:var(--qpjb-touch-target);
+    flex:1 1 auto;
+    overflow-wrap:break-word;
+    white-space:normal;
+    touch-action:manipulation;
+  }
+  .qpjb-embedded :is(.choice,.cq-option){touch-action:manipulation;}
+  body:has(#app) header{
+    padding-left:max(16px,env(safe-area-inset-left,0px));
+    padding-right:max(16px,env(safe-area-inset-right,0px));
+  }
+  body:has(#app) main{
+    padding-left:max(16px,env(safe-area-inset-left,0px));
+    padding-right:max(16px,env(safe-area-inset-right,0px));
+    padding-bottom:calc(60px + env(safe-area-inset-bottom,0px));
+  }
+  body:has(#app) .filters :is(input,select){
+    min-width:0;
+    max-width:100%;
+    font-size:16px; /* Pas de zoom intempestif sur iPhone. */
+  }
+  body:has(#app) .stack .btn{min-height:var(--qpjb-touch-target);}
+}
+@media (max-width:360px){
+  .app-shell .session-tools{gap:7px;}
+  .app-shell .session-tools button{font-size:11px;padding:9px 7px;}
+  .app-shell #body .free-entry-row button{min-width:82px;padding:8px;}
+  .app-shell .nextrow.session-navigation{gap:6px;}
+  .app-shell .nextrow.session-navigation button{font-size:11px;}
+  .qpjb-embedded .footnav{gap:6px;}
+  body:has(#app) .filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+}
+@media (prefers-reduced-motion:reduce){
+  :where(.app-shell,.qpjb-embedded,body:has(#app)) :is(button,a){transition:none!important;}
+}
+/* Ajustements locaux de présentation : voie rapide routine(ui), sans changement du moteur pédagogique. */

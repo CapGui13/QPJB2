@@ -1,2 +1,5 @@
 # QPJB2
-Aperçu de test du nouveau parcours guidé QPJB — indépendant du site actuel.
+
+Aperçu de test du parcours guidé V28, indépendant de QPJB. Aucun changement de progression ou du dépôt QPJB. Les clés locales de test sont spécifiques à QPJB2.
+
+Ouvrir index.html via GitHub Pages.
