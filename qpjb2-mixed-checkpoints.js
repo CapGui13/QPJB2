@@ -1,0 +1,5 @@
+/* Optional transfer practice. No write to the fixed plan or learner history. */
+window.QPJB2MixedCheckpoints=Object.freeze({
+ list:Object.freeze([{"id":"18","after":18,"title":"Fondamentaux","bids":["SEF-044-2","SEF-039-1","SEF-004-1","SEF-027-1"],"cards":["JC-BH-007-Q05","JC-BH-014-Q04"]},{"id":"44","after":44,"title":"Premières compétitives","bids":["SEF-V3-027-2","SEF-V3-057-4","SEF-V3-091-2","SEF-V3-014-2"],"cards":["JC-BH-042-Q01","JC-BH-008-Q01"]},{"id":"79","after":79,"title":"Conventions et jugement","bids":["SEF-V4-079-3","SEF-V4-099-1","SEF-V480-003","SEF-V45-002"],"cards":["JC-BH-036-Q03","JC-BH-040-Q02"]},{"id":"102","after":102,"title":"Compétitives avancées","bids":["SEF-C2-001","SEF-V45-048","SEF-V45-032","SEF-V4-013-3"],"cards":["JC-BH-040-Q03","JC-BH-011-Q01"]},{"id":"120","after":120,"title":"Bilan de transfert","bids":["SEF-V45-050","SEF-V45-052","SEF-V45-033","SEF-C2-003"],"cards":["JC-BH-040-Q04","JC-BH-009-Q01"]}].map(row=>Object.freeze({...row,bids:Object.freeze(row.bids),cards:Object.freeze(row.cards)}))),
+ resolve(id){return this.list.find(row=>row.id===(id??'18'))||null}
+});
