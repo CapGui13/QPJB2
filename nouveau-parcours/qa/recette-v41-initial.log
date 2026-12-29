@@ -1,0 +1,6 @@
+real predecessor beta complete
+real predecessor normal complete
+assertions 85 / 86
+Error: S51 not yet launchable {}
+    at check (/workspace/scratch/bbc7d3119725/qpjb2-v36-work/candidat-v41/qa/recette-v41.cjs:5:90)
+    at /workspace/scratch/bbc7d3119725/qpjb2-v36-work/candidat-v41/qa/recette-v41.cjs:49:260

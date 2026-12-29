@@ -1,0 +1,14 @@
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'TOUS VULN.'
+- 'Tous vuln.'
+
+    at /workspace/scratch/bbc7d3119725/qpjb2-v36-work/candidat-v41/qa/recette-v41-contre.cjs:11:9 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'TOUS VULN.',
+  expected: 'Tous vuln.',
+  operator: 'strictEqual',
+  diff: 'simple'
+}

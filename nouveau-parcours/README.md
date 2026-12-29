@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V4.0
+# Nouveau parcours QPJB2 — candidat V4.1
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 50 des 95 séances du programme V3 (52,6 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun).
-- Séances 1–45 de V3.9 exactes ; séances 46–50 nouvelles.
-- 560 questions principales, 201 remédiations. Mode test par défaut, distinct de la progression élève.
+- 55 des 95 séances du programme V3 (57,9 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun ; niveau 3 : 5/20).
+- Séances 1–50 de V4.0 exactes ; séances 51–55 nouvelles.
+- 616 questions principales, 221 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -116,4 +116,17 @@ python qa/fingerprints-v40.py /path/to/checkout-QPJB2-V100
 CHROMIUM_BIN=/path/to/chromium node qa/recette-v40.cjs
 python qa/build-standalone.py /tmp/QPJB2-V4.0.html
 CHROMIUM_BIN=/path/to/chromium node qa/standalone-v40.cjs /tmp/QPJB2-V4.0.html
+```
+
+## V4.1 · S51–55, ouverture du niveau 3
+
+Voir [RAPPORT-V41.md](RAPPORT-V41.md). La recette réutilise l’état authentique créé par V4.0 puis joue réellement S46–50 avant la migration V4.1.
+
+```sh
+python qa/generate-v41.py ../candidat-v40/data.js /tmp/data-v41-reproduction.js
+python qa/inspect-v41.py ../candidat-v40/data.js
+python qa/fingerprints-v41.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v41.cjs
+python qa/build-standalone.py /tmp/QPJB2-V4.1.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v41.cjs /tmp/QPJB2-V4.1.html
 ```

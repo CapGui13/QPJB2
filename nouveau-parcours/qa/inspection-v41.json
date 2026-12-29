@@ -1,0 +1,49 @@
+{
+  "oldUnchanged": 761,
+  "totalDistinct": 837,
+  "newDecisions": 76,
+  "witnesses": 76,
+  "ruleCounts": {
+    "competitive-fit": 1,
+    "overcall-1": 19,
+    "overcall-2": 17,
+    "opening-review": 1,
+    "overcall-nt": 19,
+    "counter-status-takeout": 4,
+    "counter-status-penalty": 3,
+    "takeout-select": 8,
+    "penalty-select": 4
+  },
+  "guidedPairs": [
+    {
+      "session": 51,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "Passe",
+      "toAnswer": "1♠"
+    },
+    {
+      "session": 52,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "Passe",
+      "toAnswer": "2♦"
+    },
+    {
+      "session": 53,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "Passe",
+      "toAnswer": "1SA"
+    },
+    {
+      "session": 54,
+      "cardReplacements": 1,
+      "honorPointDelta": 0,
+      "fromAnswer": "Contre d’appel",
+      "toAnswer": "Contre punitif"
+    }
+  ],
+  "newMain": 56,
+  "newRemediation": 20
+}
