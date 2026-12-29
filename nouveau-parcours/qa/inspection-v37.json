@@ -1,0 +1,49 @@
+{
+  "oldUnchanged": 448,
+  "totalDistinct": 524,
+  "newDecisions": 76,
+  "witnesses": 76,
+  "ruleCounts": {
+    "redemand-costly": 2,
+    "redemand-jump": 17,
+    "redemand-economic": 1,
+    "second-preference": 18,
+    "redemand-nt": 1,
+    "second-nt": 18,
+    "second-fit": 17,
+    "competitive-fit": 1,
+    "redemand-single": 1
+  },
+  "guidedPairs": [
+    {
+      "session": 31,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "2♦",
+      "toAnswer": "3♦"
+    },
+    {
+      "session": 32,
+      "cardReplacements": 1,
+      "honorPointDelta": 0,
+      "fromAnswer": "2♥",
+      "toAnswer": "Passe"
+    },
+    {
+      "session": 33,
+      "cardReplacements": 1,
+      "honorPointDelta": 2,
+      "fromAnswer": "2SA",
+      "toAnswer": "3SA"
+    },
+    {
+      "session": 34,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "2♠",
+      "toAnswer": "4♠"
+    }
+  ],
+  "newMain": 56,
+  "newRemediation": 20
+}

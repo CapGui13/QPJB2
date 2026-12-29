@@ -1,0 +1,122 @@
+import json,pathlib,sys,collections,hashlib
+P=pathlib.Path(__file__).parent
+def read(p):return json.loads(pathlib.Path(p).read_text().split('=',1)[1].strip().rstrip(';'))
+old=read(sys.argv[1]);new=read(P.parent/'data.js');w=json.loads((P/'v37-witnesses.json').read_text())
+assert w['source_baseline_sha256']==hashlib.sha256(pathlib.Path(sys.argv[1]).read_bytes()).hexdigest()
+assert old['sessions']==new['sessions'][:30] and old['remediation']==new['remediation'][:116]
+R={'A','R','D','V','10','9','8','7','6','5','4','3','2'}; deck={(j,r) for j in range(4) for r in R}; S=['♠','♥','♦','♣']
+def points(h):return sum({'A':4,'R':3,'D':2,'V':1}.get(c,0) for ss in h for c in ss)
+def shape(h):return tuple(map(len,h))
+def fp(h):return tuple(tuple(sorted(s)) for s in h)
+def value(a):return int(a[0])*5+['♣','♦','♥','♠','SA'].index(a[1:])
+def world(W,h):
+ assert W['Sud']==h
+ cc=collections.Counter((j,c) for x in W.values() for j,s in enumerate(x) for c in s)
+ assert len(W)==4 and all(sum(shape(x))==13 for x in W.values()) and cc==collections.Counter(deck) and sum(points(x) for x in W.values())==40
+def legal(q):
+ a=[x.split(' : ') for x in q['auction']]; seats=['Sud','Ouest','Nord','Est']; seatno=[seats.index(x[0]) for x in a]
+ if a==[['Sud','à toi d’ouvrir']]:calls=[]
+ else:
+    assert all((v-u)%4==1 for u,v in zip(seatno,seatno[1:])) and seatno[-1]==3
+    calls=[x[1] for x in a if x[1]!='Passe']; assert all(value(u)<value(v) for u,v in zip(calls,calls[1:]))
+ assert q['answer'] in q['choices'] and len(q['choices'])==len(set(q['choices'])) and all(x=='Passe' or not calls or value(x)>value(calls[-1]) for x in q['choices'])
+ return a,calls
+allq=[q for s in new['sessions'] for q in s['questions']]+new['remediation']
+assert len(allq)==524 and len(set(q['id'] for q in allq))==524 and len(set(fp(q['hand']) for q in allq))==524
+qs=[q for s in new['sessions'][30:] for q in s['questions']]+new['remediation'][116:]
+assert len(qs)==76 and set(w['witnesses'])=={q['id'] for q in qs};categories=collections.Counter()
+for q in qs:
+ h=q['hand'];sh=shape(h);H=points(h);p=q['proof'];assert p['H']==H and p['shape']==list(sh)
+ a,calls=legal(q);W=w['witnesses'][q['id']]['witness'];world(W,h)
+ n=W['Nord'];nh=points(n);ns=shape(n);k=p['rule'];categories[k]+=1
+ if k.startswith('redemand-'):
+    o=S.index(calls[0][1:]);reply=calls[1];assert calls[0]==p['opening'] and reply==p['response'] and a[0][0]=='Sud' and a[2][0]=='Nord' and 6<=nh<=9
+    HL=H+sum(max(0,x-4) for x in sh); assert p['HL']==HL and sh[o]>=4
+    for x in (W['Est'],W['Ouest']):
+      assert points(x)<=11 and max(shape(x))<=5 and (points(x)<10 or max(shape(x))<=4) and (points(x)<11 or len(x[o])>=2)
+    if reply=='1SA':assert o<2 and ns[o]==2 and (o==0 or ns[0]<=3)
+    else:
+      m=S.index(reply[1:]);assert m<2 and ns[m]==4 and (m==1 or ns[1]<=3) and (o>=2 or ns[o]<=2)
+    if o<2:assert sh[o]>=5
+    else:assert sh[o]>=4 and all(sh[z]<=4 for z in (0,1))
+ if k.startswith('second-'):
+    o=S.index(calls[0][1:]);f=S.index(calls[1][1:]);rb=calls[2]
+    assert p['opening']==calls[0] and p['response']==calls[1] and p['rebid']==rb and a[0][0]=='Nord' and a[2][0]=='Sud' and a[4][0]=='Nord'
+    assert p['HL']==H+sum(max(0,x-4) for x in sh) and f<2 and sh[f]>=4
+    for x in (W['Est'],W['Ouest']):
+      assert points(x)<=11 and max(shape(x))<=5 and (points(x)<10 or max(shape(x))<=4) and (points(x)<11 or len(x[o])>=2)
+    if rb in ('1SA','2SA'):
+       assert o>=2 and ns[o]==4 and max(ns[:2])<=3 and sorted(ns)==[3,3,3,4]
+       assert (12<=nh<=14 if rb=='1SA' else 18<=nh<=19)
+    else:
+       m=S.index(rb[1:]);assert ns[o]==5 and ns[m]==4 and ns[f]<=3 and 12<=nh<=14
+       assert m>o if rb[0]=='2' else rb=='1♠' and o>=2 and calls[1]=='1♥'
+ if k=='redemand-jump':
+    m=sh.index(4);assert o<2 and m>o and sh[o]==5 and sorted(sh)==[1,3,4,5] and HL in (14,15,16,17,20,21,22)
+    expected=('3' if HL>=20 else '2')+S[m]
+ elif k=='second-preference':
+    m=S.index(rb[1:]);assert rb[0]=='2' and m>o and H in (6,7,8,9) and sh[o]<=2
+    if sh[f]>=6:
+      assert sh[o]<=1 and sh[m]<=2 and H+sum(max(0,x-4) for x in sh)<=10
+      expected='2'+S[f]
+    elif sh[m]>=4:
+      assert sh[o]==1 and sh[f]==4;expected='Passe'
+    else:
+      assert sh[o]==2 and sh[m] in (2,3) and sh[f]==4;expected='2'+S[o]
+ elif k=='second-nt':
+    assert sorted(sh)==[3,3,3,4] and sh[f]==4
+    if rb=='1SA':
+      assert H in (7,8,11,13,14);expected='Passe' if H<=8 else '2SA' if H==11 else '3SA'
+    else:assert rb=='2SA' and H in (7,8,9);expected='3SA'
+ elif k=='second-fit':
+    assert max(sh)<=4
+    if rb=='1♠':
+      assert sh[0]==sh[1]==4 and f==1 and sorted(sh)==[2,3,4,4]
+      m=0
+    else:
+      assert o==1 and f==0 and rb in ('2♣','2♦') and sh[1]==3 and sh[0]==4
+      m=1
+    HLD=H+sum(max(0,3-sh[j]) for j in range(4) if j!=m);assert p['HLD']==HLD
+    assert HLD in (8,9,10,13,14,15)
+    expected=('2' if HLD<=10 else '4')+S[m]
+ elif k=='redemand-nt':
+    m=S.index(reply[1:]);assert sh[m]<=3 and sorted(sh) in ([2,3,3,5],[2,3,4,4],[3,3,3,4])
+    if o>=2:
+      assert max(sh[:2])<=3 and (sh[o]>sh[5-o] or sh[o]==sh[5-o]==4 and o==2)
+      assert 12<=H<=14 or 18<=H<=19 and max(sh)==4
+    else:assert o==1 and sh[1]==5 and 12<=H<=14
+    expected='1SA' if H<=14 else '2SA'
+ elif k=='redemand-single':
+    assert sh[o]==6 and max(sh[j] for j in range(4) if j!=o)<=3
+    assert sum(c in 'ARDV' for c in h[o])>=2 and any(c in h[o] for c in ('A','R'))
+    assert HL in (14,15,16,18,19);expected=('2' if HL<=16 else '3')+S[o]
+ elif k=='redemand-fit':
+    m=S.index(reply[1:]);assert m<2 and sh[m]==4 and sh[o]==5 and H==12 and sorted(sh)==[2,2,4,5];expected='2'+S[m]
+ elif k=='redemand-economic':
+    m=next(j for j in range(4) if sh[j]==4);assert sh[o]==5 and m>o and 12<=H<=14
+    expected='2'+S[m];assert value(expected)<value('2'+S[o]) and (reply=='1SA' or sh[S.index(reply[1:])]<=3)
+ elif k=='redemand-costly':
+    m=next(j for j in range(4) if sh[j]==4);assert o>=2 and m<o and sh[o]==5 and sorted(sh)==[1,3,4,5] and reply=='1♠' and sh[0]==1
+    assert value('2'+S[m])>value('2'+S[o]) and H in (12,13,14,17,18);expected='2'+S[m] if HL>=18 else '2'+S[o]
+ elif k=='opening-review':
+    assert not calls and 15<=H<=17 and sorted(sh)==[3,3,3,4] and max(sh[:2])<=3;expected='1SA'
+ elif k=='intervention-natural':
+    em=S.index(calls[0][1:]);m=sh.index(5);assert a[0][0]=='Est' and m<em and m<2 and 9<=H<=13
+    assert 12<=points(W['Est'])<=14 and shape(W['Est'])[em]==5;expected='1'+S[m]
+ elif k=='competitive-fit':
+    em=S.index(calls[0][1:]);m=S.index(calls[1][1:]);assert em>=2 and m<2 and sh[m]==3 and ns[m]==5 and 7<=H<=9 and 9<=nh<=14
+    E=W['Est'];assert points(E)<=7 and max(shape(E))<=5 and (points(E)<=5 or max(shape(E))<=4 and len(E[1-m])<=3 and len(E[em])<=3)
+    assert shape(W['Ouest'])[em]==4 and max(shape(W['Ouest'])[:2])<=3 and (12<=points(W['Ouest'])<=14 or 18<=points(W['Ouest'])<=19);expected='2'+S[m]
+ else:raise AssertionError(k)
+ assert q['answer']==expected,(q['id'],q['answer'],expected)
+ assert q['origin']['seed']==2912263135
+pairs=[]
+for s in new['sessions'][30:34]:
+ a,b=s['questions'][1:3];assert a['teaching']==b['teaching']=='guided'
+ A={(j,c) for j,ss in enumerate(a['hand']) for c in ss};B={(j,c) for j,ss in enumerate(b['hand']) for c in ss}
+ d=len(A-B);delta=points(b['hand'])-points(a['hand'])
+ assert a['answer']!=b['answer'] and (d,delta)=={31:(1,4),32:(1,0),33:(1,2),34:(1,4)}[s['number']]
+ pairs.append(dict(session=s['number'],cardReplacements=d,honorPointDelta=delta,fromAnswer=a['answer'],toAnswer=b['answer']))
+assert all(s['questions'][0]['teaching']=='recall' for s in new['sessions'][30:34]) and all(q['teaching']=='review' for q in new['sessions'][34]['questions'])
+assert sum(q['proof']['rule'] in ('intervention-natural','competitive-fit') for q in new['sessions'][34]['questions'])==1
+print(json.dumps(dict(oldUnchanged=448,totalDistinct=524,newDecisions=len(qs),witnesses=76,ruleCounts=categories,guidedPairs=pairs,newMain=56,newRemediation=20),ensure_ascii=False,indent=2))

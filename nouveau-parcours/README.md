@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V3.6
+# Nouveau parcours QPJB2 — candidat V3.7
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 30 des 95 séances du programme V3 (31,6 % du parcours ; contenu niveau 1 complet, niveau 2 : 5/25).
-- Séances 1–25 de V3.5 exactes ; séances 26–30 nouvelles.
-- 332 questions principales, 116 remédiations. Mode test par défaut, distinct de la progression élève.
+- 35 des 95 séances du programme V3 (36,8 % du parcours ; contenu niveau 1 complet, niveau 2 : 10/25).
+- Séances 1–30 de V3.6 exactes ; séances 31–35 nouvelles.
+- 388 questions principales, 136 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -65,3 +65,16 @@ python qa/build-standalone.py /tmp/QPJB2-V3.6.html
 CHROMIUM_BIN=/path/to/chromium node qa/standalone-v36.cjs /tmp/QPJB2-V3.6.html
 ```
 Aucune publication sans accord explicite de GC.
+
+## Lot V3.7 (S31–35)
+35/95 séances, 388 décisions principales +136 remédiations. Les 448 mains/décisions V3.6 sont intactes. L'interface et les styles V3.6 restent identiques. Voir [ACCORDS.md](ACCORDS.md) pour les domaines exacts et [RAPPORT-V37.md](RAPPORT-V37.md) pour les preuves et limites.
+Reproduire à partir du candidat V3.6 `b3f973004bd99ecc8f10ae0ea87c3ab50b0aed7c` placé en dossier voisin `candidat-v36/` :
+```sh
+python qa/generate-v37.py ../candidat-v36/data.js /tmp/data-v37-reproduction.js
+python qa/inspect-v37.py ../candidat-v36/data.js
+python qa/fingerprints-v37.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v37.cjs
+python qa/build-standalone.py /tmp/QPJB2-V3.7.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v37.cjs /tmp/QPJB2-V3.7.html
+```
+Ne pas publier sans accord explicite de GC.
