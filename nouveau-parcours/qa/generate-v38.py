@@ -363,17 +363,18 @@ def support(i,sh,pts,m,t='practice',h=None,g=''):
  q=form(i,'limitFit',h,resp('1'+suits[m]),ans,['Passe','2'+suits[m],'2SA','3'+suits[m],'4'+suits[m]],why,t,'limit-fit',major(m),range(12,15),group=g)
  q['proof']['HLD']=HLD;return q
 def trial(i,sh,pts,m,t='practice',h=None,g='',responder=False):
- h=h or unique(sh,pts);H=hp(h);L=shape(h);s=suits[m]
+ h=h or unique(sh,pts,lambda x:responder or not honors(x,shape(x).index(2)));H=hp(h);L=shape(h);s=suits[m]
  if responder:
     assert L[m]==3 and sorted(L)==[3,3,3,4] and H in (6,7,9,10)
     ans=('3' if H<=7 else '4')+s
     why=f'{H} HLD dans cette main sans courte avec trois atouts. Nord fait une invitation générale à 2SA : '+('minimum du soutien, refuse à '+ans+'.' if H<=7 else 'haut de la zone du soutien simple, accepte à '+ans+'.')
-    q=form(i,'gameTrial',h,seq('1'+s,'2'+s,'2SA'),ans,['Passe','3'+s,'4'+s,'3SA'],why,t,'trial-response',major(m),[15],group=g)
+    q=form(i,'gameTrial',h,seq('1'+s,'2'+s,'2SA'),ans,['Passe','3'+s,'4'+s,'3SA'],why,t,'trial-response',major(m),[16],group=g)
  else:
-    assert L[m]==5 and sorted(L)==[2,3,3,5] and H in (12,15,18)
-    ans='Passe' if H==12 else '2SA' if H==15 else '4'+s
-    why=f'{H} H, cinq atouts et une main sans forte plus-value distributionnelle. '+('Ouverture minimale : arrête-toi à 2'+s+'.' if H==12 else 'La manche est possible mais pas certaine : interroge le partenaire par 2SA, essai généralisé.' if H==15 else 'Avec le minimum du soutien simple, la manche est déjà en vue : conclus à 4'+s+'.')
-    q=form(i,'gameTrial',h,op('1'+s,'2'+s),ans,['Passe','2SA','3'+s,'4'+s,'3SA'],why,t,'trial-opener',[z for z in reg if z[m]==3],range(6,10),group=g)
+    assert L[m]==5 and sorted(L)==[2,3,3,5] and H in (12,13,16,19)
+    ans='Passe' if H<=13 else '2SA' if H==16 else '4'+s
+    assert not honors(h,L.index(2))
+    why=f'{H} H + 1 D = {H+1} HLD, cinq atouts et un petit doubleton. '+('Ouverture minimale : arrête-toi à 2'+s+'.' if H<=13 else 'La manche est possible mais pas certaine : interroge le partenaire par 2SA, essai généralisé.' if H==16 else 'Avec le minimum du soutien simple, la manche est déjà en vue : conclus à 4'+s+'.')
+    q=form(i,'gameTrial',h,op('1'+s,'2'+s),ans,['Passe','2SA','3'+s,'4'+s,'3SA'],why,t,'trial-opener',[z for z in reg if z[m]==3 and sorted(z)==[3,3,3,4]],range(6,10),group=g)
  return q
 def minorcontract(i,sh,pts,m,enemy,t='practice',h=None,g='',nostop=False):
  # Decision of strain, NOT a direct response or a new convention. The missing
@@ -407,7 +408,7 @@ lf1,lf2=pair([3,3,3,4],[9],lambda h:queen(h,3))
 def king(a,j):
  b=[list(s) for s in a];low=[r for r in b[j] if hv[r]==0]
  if low and 'R' not in b[j]:b[j].remove(low[-1]);b[j].append('R');return [sorted(s,key=R.index) for s in b]
-tr1,tr2=pair([5,3,3,2],[12],lambda h:king(h,3))
+tr1,tr2=pair([5,3,3,2],[13],lambda h:king(h,1),lambda h:not honors(h,3))
 mc1,mc2=pair([3,3,4,3],[14],lambda h:king(h,0),lambda h:not honors(h,0) and all(stop(h,j) for j in (1,3)) and quality(h,2)>=2)
 lesson(36,'Arrêts à Sans-Atout','Reconnaître un arrêt utile et choisir une enchère naturelle adaptée.',[
  SNT([4,3,3,3],[11],3,'1♠','1SA','recall'),
@@ -421,23 +422,23 @@ lesson(37,'Soutien limite et 2SA fitté','Distinguer le nombre d’atouts, la fo
  LF([3,3,3,4],[12],1),LF([4,3,3,3],[10],0),LF([3,4,3,3],[9],1),LF([3,3,4,3],[10],0)])
 lesson(38,'Enchères d’essai','Après un soutien simple, proposer la manche ou conclure en fonction des valeurs.',[
  LF([3,3,3,4],[8],1,'recall'),
- TR([5,3,3,2],[12],0,'guided',h=tr1,g='TR38-force'),TR([5,3,3,2],[15],0,'guided',h=tr2,g='TR38-force'),
- TR([3,5,3,2],[15],1),TR([3,5,2,3],[18],1),TR([3,3,3,4],[6],0,responder=True),TR([3,3,4,3],[10],1,responder=True),
- TR([5,3,2,3],[18],0),TR([3,5,3,2],[12],1),TR([3,3,4,3],[9],0,responder=True),TR([3,3,3,4],[7],1,responder=True)])
+ TR([5,3,3,2],[13],0,'guided',h=tr1,g='TR38-force'),TR([5,3,3,2],[16],0,'guided',h=tr2,g='TR38-force'),
+ TR([3,5,3,2],[16],1),TR([3,5,2,3],[19],1),TR([3,3,3,4],[6],0,responder=True),TR([3,3,4,3],[10],1,responder=True),
+ TR([5,3,2,3],[19],0),TR([3,5,3,2],[12],1),TR([3,3,4,3],[9],0,responder=True),TR([3,3,3,4],[7],1,responder=True)])
 lesson(39,'Fit mineur ou 3SA','Préférer la manche à Sans-Atout quand les tenues le permettent.',[
  ST([3,3,3,4],[13],1,'recall'),
  MC([3,3,4,3],[14],2,0,'guided',h=mc1,g='MC39-stop',nostop=True),MC([3,3,4,3],[17],2,0,'guided',h=mc2,g='MC39-stop'),
  MC([3,3,3,4],[15],3,1),MC([3,2,3,5],[15],3,0,nostop=True),MC([2,3,5,3],[16],2,1),MC([3,3,4,3],[15],2,0,nostop=True),
  MC([3,3,3,4],[14],3,0),MC([2,3,3,5],[16],3,1,nostop=True),MC([3,3,4,3],[15],2,1),MC([3,3,3,4],[14],3,1,nostop=True)])
 lesson(40,'Révision cumulative 8','Mélanger arrêts, soutiens, invitations, contrats de manche et fit compétitif.',[
- ST([3,3,3,4],[11],0,'review'),LF([3,3,4,3],[12],0,'review'),TR([3,5,3,2],[15],1,'review'),
+ ST([3,3,3,4],[11],0,'review'),LF([3,3,4,3],[12],0,'review'),TR([3,5,3,2],[16],1,'review'),
  MC([3,3,4,3],[15],2,1,'review',nostop=True),CF([3,4,3,3],[8],3,0,'review'),DF([4,4,3,2],[12],2,'1♥','1♠','review'),
  ST([3,2,3,5],[13],1,'review',nostop=True),LF([4,3,3,3],[9],0,'review'),TR([3,3,3,4],[10],1,'review',responder=True),
  MC([3,3,3,4],[15],3,0,'review'),SNT([4,3,3,3],[13],2,'1♠','1SA','review'),TR([5,3,3,2],[12],0,'review')])
 rem=[
  ST([3,3,3,4],[11],0,'remediation',g='ST36-zone'),ST([3,3,3,4],[13],0,'remediation',g='ST36-zone'),ST([3,3,3,4],[11],1,'remediation'),ST([2,3,3,5],[13],0,'remediation',nostop=True),ST([3,3,3,4],[14],1,'remediation'),
  LF([3,3,3,4],[9],0,'remediation',g='LF37-force'),LF([3,3,3,4],[11],0,'remediation',g='LF37-force'),LF([4,3,3,3],[9],0,'remediation'),LF([3,4,3,3],[10],1,'remediation'),LF([3,3,4,3],[12],1,'remediation'),
- TR([5,3,3,2],[12],0,'remediation',g='TR38-force'),TR([5,3,3,2],[15],0,'remediation',g='TR38-force'),TR([3,5,3,2],[18],1,'remediation'),TR([3,3,4,3],[6],1,'remediation',responder=True),TR([3,3,3,4],[10],0,'remediation',responder=True),
+ TR([5,3,3,2],[12],0,'remediation',g='TR38-force'),TR([5,3,3,2],[16],0,'remediation',g='TR38-force'),TR([3,5,3,2],[19],1,'remediation'),TR([3,3,4,3],[6],1,'remediation',responder=True),TR([3,3,3,4],[10],0,'remediation',responder=True),
  MC([3,3,4,3],[14],2,0,'remediation',g='MC39-stop',nostop=True),MC([3,3,4,3],[17],2,0,'remediation',g='MC39-stop'),MC([3,3,3,4],[15],3,1,'remediation'),MC([3,2,3,5],[15],3,0,'remediation',nostop=True),MC([2,3,5,3],[16],2,1,'remediation')]
 for i,b in enumerate(rem,1):D['remediation'].append(b(f'ORIG-CALL-V38-E99-{i:02d}'))
 rng=random.Random(2912263641)

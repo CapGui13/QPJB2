@@ -117,10 +117,10 @@ for q in qs:
     hld=H+sum(max(0,3-sh[j]) for j in range(4) if j!=m)+2*(sh[m]-3);assert p['HLD']==hld and hld in (8,9,10,11,12)
     expected='2'+S[m] if hld<=10 else '2SA' if sh[m]==3 else '3'+S[m]
  elif k=='trial-opener':
-    m=S.index(calls[0][1:]);assert a[0][0]=='Sud' and calls==['1'+S[m],'2'+S[m]] and ns[m]==3 and 6<=nh<=9 and sh[m]==5 and sorted(sh)==[2,3,3,5]
-    assert H in (12,15,18);expected='Passe' if H==12 else '2SA' if H==15 else '4'+S[m]
+    m=S.index(calls[0][1:]);assert a[0][0]=='Sud' and calls==['1'+S[m],'2'+S[m]] and ns[m]==3 and sorted(ns)==[3,3,3,4] and 6<=nh<=9 and sh[m]==5 and sorted(sh)==[2,3,3,5] and not any(c in "ARDV" for c in h[sh.index(2)])
+    assert H in (12,13,16,19);expected='Passe' if H<=13 else '2SA' if H==16 else '4'+S[m]
  elif k=='trial-response':
-    m=S.index(calls[0][1:]);assert a[0][0]=='Nord' and calls==['1'+S[m],'2'+S[m],'2SA'] and ns[m]==5 and nh==15 and sh[m]==3 and sorted(sh)==[3,3,3,4] and H in (6,7,9,10)
+    m=S.index(calls[0][1:]);assert a[0][0]=='Nord' and calls==['1'+S[m],'2'+S[m],'2SA'] and ns[m]==5 and nh==16 and sh[m]==3 and sorted(sh)==[3,3,3,4] and H in (6,7,9,10)
     expected=('3' if H<=7 else '4')+S[m]
  elif k=='minor-contract':
     m=p['minor'];em=p['danger'];assert m in (2,3) and em<2 and not calls and p['goalOnly'] and 'quel contrat viser' in q['prompt']

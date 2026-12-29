@@ -35,7 +35,7 @@ async function metrics(p,w,h,label,correction=false){const m=await p.evaluate(()
   }
   check('predecessor normal lesson '+n,await p.getByRole('heading',{name:'Séance '+n+' terminée'}).isVisible());if(n<35)await p.getByRole('button',{name:'Continuer · séance '+(n+1)}).click();
  }
- const oldNormal=await state(p,'normal','v37');check('actual predecessor normal complete',oldNormal.history.length===388&&Object.keys(oldNormal.completed).length===35&&oldNormal.history.every(x=>!x.revealed));console.log('real predecessor normal complete');
+ const oldNormal=await state(p,'normal','v37');check('actual predecessor normal complete',oldNormal.history.length===388&&Object.keys(oldNormal.completed).length===35&&oldNormal.history.every(x=>!x.revealed));console.log('real predecessor normal complete');fs.writeFileSync(path.join(__dirname,'v38-previous-state.json'),JSON.stringify({oldBeta,oldNormal,pre35}));
  await p.evaluate(()=>localStorage.removeItem('qpjb2-encheres-v38:normal'));
  await p.goto(base+'/new/?cheat=0');check('actual complete normal migration exact',JSON.stringify(await state(p,'normal'))===JSON.stringify(oldNormal));
  await p.goto(base+'/new/?cheat=1');check('actual complete beta migration exact',JSON.stringify(await state(p,'beta'))===JSON.stringify(oldBeta));
