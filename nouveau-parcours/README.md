@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V3.3
+# Nouveau parcours QPJB2 — candidat V3.4
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 15 des 95 séances du programme V3 (15,8 % du parcours ; 15/25 du niveau 1).
-- Séances 1–10 exactes de V3.2 ; séances 11–15 nouvellement construites.
-- 160 questions principales, 56 remédiations. Mode test par défaut, distinct de la progression élève.
+- 20 des 95 séances du programme V3 (21,1 % du parcours ; 20/25 du niveau 1).
+- Séances 1–15 exactes de V3.3 ; séances 16–20 nouvellement construites.
+- 216 questions principales, 76 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -21,4 +21,17 @@ Pour une **future** publication après accord, le paquet élève doit contenir e
 5. Avec Playwright local et Chromium headless, `CHROMIUM_BIN=/path/to/chromium node qa/recette.cjs`. Recette HTTP locale, sans appels externes, dont migration réelle depuis V3.2.
 6. `python qa/build-standalone.py /tmp/QPJB2-V3.3.html`, puis `CHROMIUM_BIN=/path/to/chromium node qa/standalone.cjs /tmp/QPJB2-V3.3.html`.
 
-Suite : construire S16–20 en gardant les 216 situations existantes à l'identique, clarifier le domaine du changement de couleur et des artificielles avant les nouveaux lots, avancer par blocs de cinq. Pas de QA fictive, pas de réutilisation des banques QPJB/V100, pas de PDF élèves.
+Suite : construire S21–25 en gardant les 292 situations existantes à l’identique, clarifier le domaine du changement de couleur et des artificielles avant les nouveaux lots, avancer par blocs de cinq. Pas de QA fictive, pas de réutilisation des banques QPJB/V100, pas de PDF élèves.
+
+## Lot V3.4 (S16–20)
+Le présent dossier est désormais candidat V3.4 : 20/95 séances, 216 décisions principales +76 remédiations. Les preuves et le rapport V3.3 restent conservés. [RAPPORT-V34.md](RAPPORT-V34.md) et le registre actualisé indiquent les arbitrages indispensables avant toute publication.
+Pour reproduire ce lot, récupérer un checkout exact du commit V3.3 `5ca4ad77fa5b894f241bda95fe7ed6a87da2139d` ; placer son dossier `nouveau-parcours/` dans le dossier voisin `candidat/`, puis :
+```sh
+python qa/generate-v34.py ../candidat/data.js /tmp/data-v34-reproduction.js
+python qa/inspect-v34.py ../candidat/data.js
+python qa/fingerprints-v34.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v34.cjs
+python qa/build-standalone.py /tmp/QPJB2-V3.4.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v34.cjs /tmp/QPJB2-V3.4.html
+```
+La nouvelle clé v34 reprend l'état v33, ou v32 s'il est seul présent ; les originaux ne sont pas effacés. Les tests élève et bêta restent séparés.

@@ -1,0 +1,2874 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S01Q01",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 278.625,
+      "height": 55
+    },
+    ".options": {
+      "top": 324.4375,
+      "bottom": 415.4375,
+      "height": 91
+    },
+    "#cheat-answer": {
+      "top": 419.4375,
+      "bottom": 453.4375,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S1Q1 correction",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 278.625,
+      "height": 55
+    },
+    "#next": {
+      "top": 428.359375,
+      "bottom": 474.359375,
+      "height": 46
+    },
+    ".feedback": {
+      "top": 324.4375,
+      "bottom": 424.359375,
+      "height": 99.921875
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S1Q3",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 278.625,
+      "height": 55
+    },
+    ".levels": {
+      "top": 324.4375,
+      "bottom": 366.4375,
+      "height": 42
+    },
+    ".strains": {
+      "top": 370.4375,
+      "bottom": 412.4375,
+      "height": 42
+    },
+    ".call-actions": {
+      "top": 416.4375,
+      "bottom": 458.4375,
+      "height": 42
+    },
+    "#cheat-answer": {
+      "top": 462.4375,
+      "bottom": 496.4375,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S16Q1",
+    ".hand": {
+      "top": 151,
+      "bottom": 238,
+      "height": 87
+    },
+    ".auction": {
+      "top": 242,
+      "bottom": 323,
+      "height": 81
+    },
+    ".levels": {
+      "top": 368.8125,
+      "bottom": 410.8125,
+      "height": 42
+    },
+    ".strains": {
+      "top": 414.8125,
+      "bottom": 456.8125,
+      "height": 42
+    },
+    ".call-actions": {
+      "top": 460.8125,
+      "bottom": 502.8125,
+      "height": 42
+    },
+    "#cheat-answer": {
+      "top": 506.8125,
+      "bottom": 540.8125,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S16Q2",
+    ".hand": {
+      "top": 151,
+      "bottom": 238,
+      "height": 87
+    },
+    ".auction": {
+      "top": 242,
+      "bottom": 323,
+      "height": 81
+    },
+    ".options": {
+      "top": 387.625,
+      "bottom": 430.625,
+      "height": 43
+    },
+    "#cheat-answer": {
+      "top": 434.625,
+      "bottom": 468.625,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S16Q3",
+    ".hand": {
+      "top": 151,
+      "bottom": 238,
+      "height": 87
+    },
+    ".auction": {
+      "top": 242,
+      "bottom": 323,
+      "height": 81
+    },
+    ".options": {
+      "top": 387.625,
+      "bottom": 430.625,
+      "height": 43
+    },
+    "#cheat-answer": {
+      "top": 434.625,
+      "bottom": 468.625,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S17Q1",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 304.625,
+      "height": 81
+    },
+    ".levels": {
+      "top": 350.4375,
+      "bottom": 392.4375,
+      "height": 42
+    },
+    ".strains": {
+      "top": 396.4375,
+      "bottom": 438.4375,
+      "height": 42
+    },
+    ".call-actions": {
+      "top": 442.4375,
+      "bottom": 484.4375,
+      "height": 42
+    },
+    "#cheat-answer": {
+      "top": 488.4375,
+      "bottom": 522.4375,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S17Q2",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 304.625,
+      "height": 81
+    },
+    ".options": {
+      "top": 369.25,
+      "bottom": 412.25,
+      "height": 43
+    },
+    "#cheat-answer": {
+      "top": 416.25,
+      "bottom": 450.25,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S17Q3",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 304.625,
+      "height": 81
+    },
+    ".options": {
+      "top": 369.25,
+      "bottom": 412.25,
+      "height": 43
+    },
+    "#cheat-answer": {
+      "top": 416.25,
+      "bottom": 450.25,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S18Q1",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 304.625,
+      "height": 81
+    },
+    ".levels": {
+      "top": 350.4375,
+      "bottom": 392.4375,
+      "height": 42
+    },
+    ".strains": {
+      "top": 396.4375,
+      "bottom": 438.4375,
+      "height": 42
+    },
+    ".call-actions": {
+      "top": 442.4375,
+      "bottom": 484.4375,
+      "height": 42
+    },
+    "#cheat-answer": {
+      "top": 488.4375,
+      "bottom": 522.4375,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S18Q2",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 330.625,
+      "height": 107
+    },
+    ".options": {
+      "top": 395.25,
+      "bottom": 486.25,
+      "height": 91
+    },
+    "#cheat-answer": {
+      "top": 490.25,
+      "bottom": 524.25,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S18Q2 correction",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 330.625,
+      "height": 107
+    },
+    "#next": {
+      "top": 480.59375,
+      "bottom": 526.59375,
+      "height": 46
+    },
+    ".feedback": {
+      "top": 395.25,
+      "bottom": 476.59375,
+      "height": 81.34375
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S18Q3",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 330.625,
+      "height": 107
+    },
+    ".options": {
+      "top": 395.25,
+      "bottom": 486.25,
+      "height": 91
+    },
+    "#cheat-answer": {
+      "top": 490.25,
+      "bottom": 524.25,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S19Q1",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 304.625,
+      "height": 81
+    },
+    ".levels": {
+      "top": 350.4375,
+      "bottom": 392.4375,
+      "height": 42
+    },
+    ".strains": {
+      "top": 396.4375,
+      "bottom": 438.4375,
+      "height": 42
+    },
+    ".call-actions": {
+      "top": 442.4375,
+      "bottom": 484.4375,
+      "height": 42
+    },
+    "#cheat-answer": {
+      "top": 488.4375,
+      "bottom": 522.4375,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S19Q2",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 304.625,
+      "height": 81
+    },
+    ".options": {
+      "top": 369.25,
+      "bottom": 460.25,
+      "height": 91
+    },
+    "#cheat-answer": {
+      "top": 464.25,
+      "bottom": 498.25,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S19Q3",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 304.625,
+      "height": 81
+    },
+    ".options": {
+      "top": 369.25,
+      "bottom": 460.25,
+      "height": 91
+    },
+    "#cheat-answer": {
+      "top": 464.25,
+      "bottom": 498.25,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S19Q8",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 304.625,
+      "height": 81
+    },
+    ".levels": {
+      "top": 350.4375,
+      "bottom": 392.4375,
+      "height": 42
+    },
+    ".strains": {
+      "top": 396.4375,
+      "bottom": 438.4375,
+      "height": 42
+    },
+    ".call-actions": {
+      "top": 442.4375,
+      "bottom": 484.4375,
+      "height": 42
+    },
+    "#cheat-answer": {
+      "top": 488.4375,
+      "bottom": 522.4375,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S19Q9",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 304.625,
+      "height": 81
+    },
+    ".levels": {
+      "top": 350.4375,
+      "bottom": 392.4375,
+      "height": 42
+    },
+    ".strains": {
+      "top": 396.4375,
+      "bottom": 438.4375,
+      "height": 42
+    },
+    ".call-actions": {
+      "top": 442.4375,
+      "bottom": 484.4375,
+      "height": 42
+    },
+    "#cheat-answer": {
+      "top": 488.4375,
+      "bottom": 522.4375,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S19Q10",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 330.625,
+      "height": 107
+    },
+    ".levels": {
+      "top": 376.4375,
+      "bottom": 418.4375,
+      "height": 42
+    },
+    ".strains": {
+      "top": 422.4375,
+      "bottom": 464.4375,
+      "height": 42
+    },
+    ".call-actions": {
+      "top": 468.4375,
+      "bottom": 510.4375,
+      "height": 42
+    },
+    "#cheat-answer": {
+      "top": 514.4375,
+      "bottom": 548.4375,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S19Q11",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 330.625,
+      "height": 107
+    },
+    ".levels": {
+      "top": 376.4375,
+      "bottom": 418.4375,
+      "height": 42
+    },
+    ".strains": {
+      "top": 422.4375,
+      "bottom": 464.4375,
+      "height": 42
+    },
+    ".call-actions": {
+      "top": 468.4375,
+      "bottom": 510.4375,
+      "height": 42
+    },
+    "#cheat-answer": {
+      "top": 514.4375,
+      "bottom": 548.4375,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S20Q1",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 304.625,
+      "height": 81
+    },
+    ".levels": {
+      "top": 350.4375,
+      "bottom": 392.4375,
+      "height": 42
+    },
+    ".strains": {
+      "top": 396.4375,
+      "bottom": 438.4375,
+      "height": 42
+    },
+    ".call-actions": {
+      "top": 442.4375,
+      "bottom": 484.4375,
+      "height": 42
+    },
+    "#cheat-answer": {
+      "top": 488.4375,
+      "bottom": 522.4375,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S20Q2",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 304.625,
+      "height": 81
+    },
+    ".levels": {
+      "top": 350.4375,
+      "bottom": 392.4375,
+      "height": 42
+    },
+    ".strains": {
+      "top": 396.4375,
+      "bottom": 438.4375,
+      "height": 42
+    },
+    ".call-actions": {
+      "top": 442.4375,
+      "bottom": 484.4375,
+      "height": 42
+    },
+    "#cheat-answer": {
+      "top": 488.4375,
+      "bottom": 522.4375,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "label": "S20Q3",
+    ".hand": {
+      "top": 132.625,
+      "bottom": 219.625,
+      "height": 87
+    },
+    ".auction": {
+      "top": 223.625,
+      "bottom": 304.625,
+      "height": 81
+    },
+    ".levels": {
+      "top": 350.4375,
+      "bottom": 392.4375,
+      "height": 42
+    },
+    ".strains": {
+      "top": 396.4375,
+      "bottom": 438.4375,
+      "height": 42
+    },
+    ".call-actions": {
+      "top": 442.4375,
+      "bottom": 484.4375,
+      "height": 42
+    },
+    "#cheat-answer": {
+      "top": 488.4375,
+      "bottom": 522.4375,
+      "height": 34
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S01Q01",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 332.53125,
+      "height": 59
+    },
+    ".options": {
+      "top": 392.34375,
+      "bottom": 489.34375,
+      "height": 97
+    },
+    "#cheat-answer": {
+      "top": 497.34375,
+      "bottom": 535.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S1Q1 correction",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 332.53125,
+      "height": 59
+    },
+    "#next": {
+      "top": 481.6875,
+      "bottom": 527.6875,
+      "height": 46
+    },
+    ".feedback": {
+      "top": 392.34375,
+      "bottom": 473.6875,
+      "height": 81.34375
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S1Q3",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 332.53125,
+      "height": 59
+    },
+    ".levels": {
+      "top": 392.34375,
+      "bottom": 436.34375,
+      "height": 44
+    },
+    ".strains": {
+      "top": 444.34375,
+      "bottom": 488.34375,
+      "height": 44
+    },
+    ".call-actions": {
+      "top": 496.34375,
+      "bottom": 540.34375,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 548.34375,
+      "bottom": 586.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S16Q1",
+    ".hand": {
+      "top": 177.90625,
+      "bottom": 284.90625,
+      "height": 107
+    },
+    ".auction": {
+      "top": 291.90625,
+      "bottom": 378.90625,
+      "height": 87
+    },
+    ".levels": {
+      "top": 438.71875,
+      "bottom": 482.71875,
+      "height": 44
+    },
+    ".strains": {
+      "top": 490.71875,
+      "bottom": 534.71875,
+      "height": 44
+    },
+    ".call-actions": {
+      "top": 542.71875,
+      "bottom": 586.71875,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 594.71875,
+      "bottom": 632.71875,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S16Q2",
+    ".hand": {
+      "top": 177.90625,
+      "bottom": 284.90625,
+      "height": 107
+    },
+    ".auction": {
+      "top": 291.90625,
+      "bottom": 378.90625,
+      "height": 87
+    },
+    ".options": {
+      "top": 438.71875,
+      "bottom": 484.71875,
+      "height": 46
+    },
+    "#cheat-answer": {
+      "top": 492.71875,
+      "bottom": 530.71875,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S16Q3",
+    ".hand": {
+      "top": 177.90625,
+      "bottom": 284.90625,
+      "height": 107
+    },
+    ".auction": {
+      "top": 291.90625,
+      "bottom": 378.90625,
+      "height": 87
+    },
+    ".options": {
+      "top": 438.71875,
+      "bottom": 484.71875,
+      "height": 46
+    },
+    "#cheat-answer": {
+      "top": 492.71875,
+      "bottom": 530.71875,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S17Q1",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 360.53125,
+      "height": 87
+    },
+    ".levels": {
+      "top": 420.34375,
+      "bottom": 464.34375,
+      "height": 44
+    },
+    ".strains": {
+      "top": 472.34375,
+      "bottom": 516.34375,
+      "height": 44
+    },
+    ".call-actions": {
+      "top": 524.34375,
+      "bottom": 568.34375,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 576.34375,
+      "bottom": 614.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S17Q2",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 360.53125,
+      "height": 87
+    },
+    ".options": {
+      "top": 420.34375,
+      "bottom": 466.34375,
+      "height": 46
+    },
+    "#cheat-answer": {
+      "top": 474.34375,
+      "bottom": 512.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S17Q3",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 360.53125,
+      "height": 87
+    },
+    ".options": {
+      "top": 420.34375,
+      "bottom": 466.34375,
+      "height": 46
+    },
+    "#cheat-answer": {
+      "top": 474.34375,
+      "bottom": 512.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S18Q1",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 360.53125,
+      "height": 87
+    },
+    ".levels": {
+      "top": 420.34375,
+      "bottom": 464.34375,
+      "height": 44
+    },
+    ".strains": {
+      "top": 472.34375,
+      "bottom": 516.34375,
+      "height": 44
+    },
+    ".call-actions": {
+      "top": 524.34375,
+      "bottom": 568.34375,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 576.34375,
+      "bottom": 614.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S18Q2",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 388.53125,
+      "height": 115
+    },
+    ".options": {
+      "top": 448.34375,
+      "bottom": 545.34375,
+      "height": 97
+    },
+    "#cheat-answer": {
+      "top": 553.34375,
+      "bottom": 591.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S18Q2 correction",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 388.53125,
+      "height": 115
+    },
+    "#next": {
+      "top": 537.6875,
+      "bottom": 583.6875,
+      "height": 46
+    },
+    ".feedback": {
+      "top": 448.34375,
+      "bottom": 529.6875,
+      "height": 81.34375
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S18Q3",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 388.53125,
+      "height": 115
+    },
+    ".options": {
+      "top": 448.34375,
+      "bottom": 545.34375,
+      "height": 97
+    },
+    "#cheat-answer": {
+      "top": 553.34375,
+      "bottom": 591.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S19Q1",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 360.53125,
+      "height": 87
+    },
+    ".levels": {
+      "top": 420.34375,
+      "bottom": 464.34375,
+      "height": 44
+    },
+    ".strains": {
+      "top": 472.34375,
+      "bottom": 516.34375,
+      "height": 44
+    },
+    ".call-actions": {
+      "top": 524.34375,
+      "bottom": 568.34375,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 576.34375,
+      "bottom": 614.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S19Q2",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 360.53125,
+      "height": 87
+    },
+    ".options": {
+      "top": 420.34375,
+      "bottom": 517.34375,
+      "height": 97
+    },
+    "#cheat-answer": {
+      "top": 525.34375,
+      "bottom": 563.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S19Q3",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 360.53125,
+      "height": 87
+    },
+    ".options": {
+      "top": 420.34375,
+      "bottom": 517.34375,
+      "height": 97
+    },
+    "#cheat-answer": {
+      "top": 525.34375,
+      "bottom": 563.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S19Q8",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 360.53125,
+      "height": 87
+    },
+    ".levels": {
+      "top": 420.34375,
+      "bottom": 464.34375,
+      "height": 44
+    },
+    ".strains": {
+      "top": 472.34375,
+      "bottom": 516.34375,
+      "height": 44
+    },
+    ".call-actions": {
+      "top": 524.34375,
+      "bottom": 568.34375,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 576.34375,
+      "bottom": 614.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S19Q9",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 360.53125,
+      "height": 87
+    },
+    ".levels": {
+      "top": 420.34375,
+      "bottom": 464.34375,
+      "height": 44
+    },
+    ".strains": {
+      "top": 472.34375,
+      "bottom": 516.34375,
+      "height": 44
+    },
+    ".call-actions": {
+      "top": 524.34375,
+      "bottom": 568.34375,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 576.34375,
+      "bottom": 614.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S19Q10",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 388.53125,
+      "height": 115
+    },
+    ".levels": {
+      "top": 448.34375,
+      "bottom": 492.34375,
+      "height": 44
+    },
+    ".strains": {
+      "top": 500.34375,
+      "bottom": 544.34375,
+      "height": 44
+    },
+    ".call-actions": {
+      "top": 552.34375,
+      "bottom": 596.34375,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 604.34375,
+      "bottom": 642.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S19Q11",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 388.53125,
+      "height": 115
+    },
+    ".levels": {
+      "top": 448.34375,
+      "bottom": 492.34375,
+      "height": 44
+    },
+    ".strains": {
+      "top": 500.34375,
+      "bottom": 544.34375,
+      "height": 44
+    },
+    ".call-actions": {
+      "top": 552.34375,
+      "bottom": 596.34375,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 604.34375,
+      "bottom": 642.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S20Q1",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 360.53125,
+      "height": 87
+    },
+    ".levels": {
+      "top": 420.34375,
+      "bottom": 464.34375,
+      "height": 44
+    },
+    ".strains": {
+      "top": 472.34375,
+      "bottom": 516.34375,
+      "height": 44
+    },
+    ".call-actions": {
+      "top": 524.34375,
+      "bottom": 568.34375,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 576.34375,
+      "bottom": 614.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S20Q2",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 360.53125,
+      "height": 87
+    },
+    ".levels": {
+      "top": 420.34375,
+      "bottom": 464.34375,
+      "height": 44
+    },
+    ".strains": {
+      "top": 472.34375,
+      "bottom": 516.34375,
+      "height": 44
+    },
+    ".call-actions": {
+      "top": 524.34375,
+      "bottom": 568.34375,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 576.34375,
+      "bottom": 614.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "label": "S20Q3",
+    ".hand": {
+      "top": 159.53125,
+      "bottom": 266.53125,
+      "height": 107
+    },
+    ".auction": {
+      "top": 273.53125,
+      "bottom": 360.53125,
+      "height": 87
+    },
+    ".levels": {
+      "top": 420.34375,
+      "bottom": 464.34375,
+      "height": 44
+    },
+    ".strains": {
+      "top": 472.34375,
+      "bottom": 516.34375,
+      "height": 44
+    },
+    ".call-actions": {
+      "top": 524.34375,
+      "bottom": 568.34375,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 576.34375,
+      "bottom": 614.34375,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S01Q01",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 451.59375,
+      "height": 73
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 306.40625,
+      "height": 101
+    },
+    "#cheat-answer": {
+      "top": 318.40625,
+      "bottom": 356.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S1Q1 correction",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 451.59375,
+      "height": 73
+    },
+    "#next": {
+      "top": 298.75,
+      "bottom": 344.75,
+      "height": 46
+    },
+    ".feedback": {
+      "top": 205.40625,
+      "bottom": 286.75,
+      "height": 81.34375
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S1Q3",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 451.59375,
+      "height": 73
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S16Q1",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S16Q2",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    "#cheat-answer": {
+      "top": 265.40625,
+      "bottom": 303.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S16Q3",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    "#cheat-answer": {
+      "top": 265.40625,
+      "bottom": 303.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S17Q1",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S17Q2",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    "#cheat-answer": {
+      "top": 265.40625,
+      "bottom": 303.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S17Q3",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    "#cheat-answer": {
+      "top": 265.40625,
+      "bottom": 303.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S18Q1",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S18Q2",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 521.59375,
+      "height": 143
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 306.40625,
+      "height": 101
+    },
+    "#cheat-answer": {
+      "top": 318.40625,
+      "bottom": 356.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S18Q2 correction",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 521.59375,
+      "height": 143
+    },
+    "#next": {
+      "top": 298.75,
+      "bottom": 344.75,
+      "height": 46
+    },
+    ".feedback": {
+      "top": 205.40625,
+      "bottom": 286.75,
+      "height": 81.34375
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S18Q3",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 521.59375,
+      "height": 143
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 306.40625,
+      "height": 101
+    },
+    "#cheat-answer": {
+      "top": 318.40625,
+      "bottom": 356.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S19Q1",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S19Q2",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 306.40625,
+      "height": 101
+    },
+    "#cheat-answer": {
+      "top": 318.40625,
+      "bottom": 356.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S19Q3",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 306.40625,
+      "height": 101
+    },
+    "#cheat-answer": {
+      "top": 318.40625,
+      "bottom": 356.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S19Q8",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S19Q9",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S19Q10",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 521.59375,
+      "height": 143
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S19Q11",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 521.59375,
+      "height": 143
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S20Q1",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S20Q2",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "label": "S20Q3",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S01Q01",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 451.59375,
+      "height": 73
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 306.40625,
+      "height": 101
+    },
+    "#cheat-answer": {
+      "top": 318.40625,
+      "bottom": 356.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S1Q1 correction",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 451.59375,
+      "height": 73
+    },
+    "#next": {
+      "top": 298.75,
+      "bottom": 344.75,
+      "height": 46
+    },
+    ".feedback": {
+      "top": 205.40625,
+      "bottom": 286.75,
+      "height": 81.34375
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S1Q3",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 451.59375,
+      "height": 73
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S16Q1",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S16Q2",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    "#cheat-answer": {
+      "top": 265.40625,
+      "bottom": 303.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S16Q3",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    "#cheat-answer": {
+      "top": 265.40625,
+      "bottom": 303.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S17Q1",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S17Q2",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    "#cheat-answer": {
+      "top": 265.40625,
+      "bottom": 303.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S17Q3",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    "#cheat-answer": {
+      "top": 265.40625,
+      "bottom": 303.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S18Q1",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S18Q2",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 521.59375,
+      "height": 143
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 306.40625,
+      "height": 101
+    },
+    "#cheat-answer": {
+      "top": 318.40625,
+      "bottom": 356.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S18Q2 correction",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 521.59375,
+      "height": 143
+    },
+    "#next": {
+      "top": 298.75,
+      "bottom": 344.75,
+      "height": 46
+    },
+    ".feedback": {
+      "top": 205.40625,
+      "bottom": 286.75,
+      "height": 81.34375
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S18Q3",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 521.59375,
+      "height": 143
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 306.40625,
+      "height": 101
+    },
+    "#cheat-answer": {
+      "top": 318.40625,
+      "bottom": 356.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S19Q1",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S19Q2",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 306.40625,
+      "height": 101
+    },
+    "#cheat-answer": {
+      "top": 318.40625,
+      "bottom": 356.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S19Q3",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".options": {
+      "top": 205.40625,
+      "bottom": 306.40625,
+      "height": 101
+    },
+    "#cheat-answer": {
+      "top": 318.40625,
+      "bottom": 356.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S19Q8",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S19Q9",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S19Q10",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 521.59375,
+      "height": 143
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S19Q11",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 521.59375,
+      "height": 143
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S20Q1",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S20Q2",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "label": "S20Q3",
+    ".hand": {
+      "top": 203.59375,
+      "bottom": 366.59375,
+      "height": 163
+    },
+    ".auction": {
+      "top": 378.59375,
+      "bottom": 486.59375,
+      "height": 108
+    },
+    ".levels": {
+      "top": 205.40625,
+      "bottom": 253.40625,
+      "height": 48
+    },
+    ".strains": {
+      "top": 265.40625,
+      "bottom": 313.40625,
+      "height": 48
+    },
+    ".call-actions": {
+      "top": 325.40625,
+      "bottom": 369.40625,
+      "height": 44
+    },
+    "#cheat-answer": {
+      "top": 381.40625,
+      "bottom": 419.40625,
+      "height": 38
+    },
+    "overflow": false
+  }
+]
