@@ -1,0 +1,30 @@
+# QPJB2 V3.6 — premières redemandes du niveau 2 (S26–30)
+
+**Candidat privé, non publié, non fusionné.** Départ strict V3.5, commit `ce18f27734ad92e2e360b3af35b05d76083f0cba`. QPJB original, PLAY, et production QPJB2 V100 non modifiés.
+
+## Contenu et progression
+- 30/95 séances (31,6 % du programme) ; niveau 1 préparé 25/25, niveau 2 préparé 5/25, indépendamment de la validation enseignante.
+- +56 décisions principales réparties sur quatre séances de 11 mains + un bilan de 12, +20 remédiations. Total **332 principales +116 remédiations =448 mains distinctes originales**. Les 372 objets existants sont rigoureusement inchangés.
+- S26 redemande 1SA/2SA après réponse à la couleur ; S27 répétition descriptive d'une longue couleur, sans saut ou à saut, et comparaison soutien/SA ; S28 vrai bicolore économique 5–4 ; S29 vrai bicolore cher et limite de force après réponse au palier 1 ; S30 révision avec deux situations inédites de compétition déjà enseignée (intervention et fit).
+- Rappel actif, contrastes guidés, production autonome au clavier virtuel, remédiations indépendantes. Les quatre paires guidées ne changent chacune qu'une carte : 1SA→2SA, 2♥→3♥, 2♥→2♦, 2♣→2♦. Les trois différences de force sont +4 H, la différence de forme conserve les H.
+- HL comptés explicitement (un point par carte à partir de la cinquième, en l'absence de fit). Les zones choisies sont franches : ni faux bicolores, ni bicolores chers atténués après 2/1, ni suites non attestées. Sources QPJB #116/#117/#18 et règles générales FFB dans le registre ; aucune main, aucun exercice extérieur repris.
+
+## Inspection indépendante
+- Génération déterministe `qa/generate-v36.py`, graine 2912262630, raffinement des témoins uniquement 2912262631/2632. SHA V3.5 : `5599289e3393ddaf799073e9ec54829d1ef39696e7dfd710603e110097798c6c`. SHA V3.6 : `16f771d320b0b6dc84f41f006c55c55eee11c25c4aec9e4e7a3398005fbcf51c`.
+- `qa/inspect-v36.py` sans import du générateur : **76/76** décisions, **76/76** témoins avec 52 cartes distinctes et 40 H, légalité des enchères et choix, H/HL/formes, quatre contrastes. 448 IDs/mains physiques uniques, 372 objets anciens exactement identiques.
+- Témoins de redemande resserrés pour écarter des Passes adverses manifestement douteux : chaque adversaire ≤11 H, pas de longue à partir de 10 H, ni courte dans l'ouverture à 11 H. À nouveau, témoin de plausibilité et non obligation de passer. Ce raffinage est postérieur à la création des exercices ; le fichier élève reste octet pour octet identique.
+- Dédoublonnage par empreintes seulement, après génération : 0 collision avec **3 593** empreintes historiques, vérification effectivement rejouée sur commit V100 `1859d69bcb9904da9f57fd56ac120a7d41bf7199`.
+- Incident d'environnement : ordinateur cloud redémarré et /tmp perdu ; reconstruction à partir de l'aperçu V3.5 contrôlé (blobs identiques au commit), générateur V3.6 reproduit le même SHA exact avant/après, toutes les inspections rejouées dans le workspace persistant. Le lanceur Chromium système était incomplet ; Chromium headless 158 restauré, trace d'environnement conservée.
+
+## Navigation du niveau 2
+L'accueil groupe les séances par niveau, affiche les 5 séances N2 disponibles sur 25 et ouvre le niveau actif. Toutes les lignes de séance et reprises restent les mêmes ; les séances non terminées et non suivantes ne deviennent pas des boutons de raccourci. Les anciens niveaux terminés peuvent se déplier pour réviser. L'interface d'exercice demeure identique ; uniquement un ajout CSS scoped au programme. Sauvegardes V3.6 distinctes des clés historiques, reprise exacte V3.5, maintien du traitement correctif V3.4 pour une migration directe.
+
+## Recette réelle, économie des tests et résultats
+- **1 442/1 442 assertions** Chromium 158, 1366×768, 320×568, 390×844 et 1024×768. Le prédécesseur V3.5 a d'abord été réellement déroulé dans les deux modes : 25 séances et 276 décisions chacun. Deux migrations réelles des états complets exactement identiques, et une migration réelle d'une S25 suspendue après deux réponses (palier sélectionné conservé). Autres formats : même état acquis réel transféré à des contextes isolés, sans fabriquer de progrès.
+- Passage N1→N2 : à 24 séances terminées, seul S25 est proposé, N2 reste replié et sans raccourci ; S25 réellement terminée dans la nouvelle application rend S26 disponible. N1 se replie, N2 s'ouvre. Après les 30 séances, réouverture de N1 et lancement de la première séance réelle, réponse correcte et progression des trente séances conservée.
+- Les **56 nouvelles décisions** ont été jouées dans les deux modes sur chaque format : 56 révélations bêta, aucune preuve autonome ; 60 essais élève dont quatre erreurs intentionnelles (une par nouvelle compétence) et quatre remédiations sur des mains nouvelles. Les huit décisions guidées n'ont pas donné de crédit autonome. Progression persistante, modes isolés, anciennes sauvegardes intactes.
+- 68 mesures de géométrie, aucun débordement horizontal. Sur 320×568 : choix 460,25 px, saisie 484,44 px, révélation 522,44 px, Suivant 537,75 px. Les captures sur 320 et 1366 sont relues ; le programme de niveau 1 est compact, la longue colonne des compétences pourrait ultérieurement être groupée à son tour (pas nécessaire à la recette actuelle).
+- Aucune erreur JavaScript ni requête réseau externe. Recette volontairement ciblée sur le nouveau lot et l'intégration/migration réelle, plutôt que rejouer l'ensemble des questions V3.5 inchangées sur quatre formats une seconde fois. V3.5 avait déjà été intégralement testée sur les quatre formats.
+- Aperçu HTML autonome : SHA-256 `28e78cc6ce4fe24fd7f64187c039ecfae92d8ec8a24539b734fa815d1b1b33a8`, 338 176 octets, **6/6 contrôles hors ligne**. 
+- Pas de test physique Safari/iPhone, pas de fusion, publication ni workflow GitHub Actions déclenché. Les accords réservés restent à faire valider par GC.
+- Suite : S31–35 (bicolore à saut, deuxième réponse — préférence versus fit, invitation/manche, soutien différé, bilan), ne pas supposer les conventions non attestées.

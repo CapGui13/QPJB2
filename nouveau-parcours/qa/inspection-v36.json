@@ -1,0 +1,48 @@
+{
+  "oldUnchanged": 372,
+  "totalDistinct": 448,
+  "newDecisions": 76,
+  "witnesses": 76,
+  "ruleCounts": {
+    "opening-review": 1,
+    "redemand-nt": 19,
+    "redemand-single": 17,
+    "redemand-fit": 2,
+    "redemand-economic": 17,
+    "redemand-costly": 18,
+    "intervention-natural": 1,
+    "competitive-fit": 1
+  },
+  "guidedPairs": [
+    {
+      "session": 26,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "1SA",
+      "toAnswer": "2SA"
+    },
+    {
+      "session": 27,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "2♥",
+      "toAnswer": "3♥"
+    },
+    {
+      "session": 28,
+      "cardReplacements": 1,
+      "honorPointDelta": 0,
+      "fromAnswer": "2♥",
+      "toAnswer": "2♦"
+    },
+    {
+      "session": 29,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "2♣",
+      "toAnswer": "2♦"
+    }
+  ],
+  "newMain": 56,
+  "newRemediation": 20
+}

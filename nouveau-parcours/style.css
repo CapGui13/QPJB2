@@ -80,3 +80,6 @@ body.question :is(.hand,.auction.auc,.options,.strains) .suit-club{color:#a6d7ff
  body.question .question-head{margin-bottom:6px;gap:3px}
  body.question .table-panel,.decision-panel{gap:4px;padding-top:7px;padding-bottom:7px}
 }
+
+/* Home only: expandable curriculum levels, unchanged lesson rows. */
+.course-level{margin-top:9px;border-top:1px solid var(--line)}.course-level-summary{display:flex;align-items:center;gap:7px;min-height:44px;font-size:.88rem;font-weight:750;cursor:pointer;list-style:none;padding:6px 0}.course-level-summary::-webkit-details-marker{display:none}.course-level-summary::before{content:'›';font-size:1.15rem;line-height:1;flex:0 0 11px;color:var(--muted)}.course-level[open]>.course-level-summary::before{transform:rotate(90deg)}.course-level-summary>span:first-of-type{flex:1;min-width:0}.level-count{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted);font-size:.77rem}.level-availability{margin:0 0 5px 18px;font-size:.76rem}.course-level .lesson-list{margin-top:0}

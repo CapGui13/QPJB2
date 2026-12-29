@@ -1,0 +1,5770 @@
+[
+  {
+    "label": "initial group N1 open, N2 closed",
+    "pass": true
+  },
+  {
+    "label": "N2 locked prior to completing N1",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 1",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 2",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 3",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 4",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 5",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 6",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 7",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 8",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 9",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 10",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 11",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 12",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 13",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 14",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 15",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 16",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 17",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 18",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 19",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 20",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 21",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 22",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 23",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 24",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 25",
+    "pass": true
+  },
+  {
+    "label": "actual predecessor beta complete",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 1.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 1.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 1.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 1.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 1.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 1.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 1.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 1.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 1.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 1.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 2.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 2.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 2.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 2.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 2.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 2.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 2.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 2.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 2.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 2.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 3.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 3.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 3.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 3.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 3.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 3.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 3.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 3.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 3.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 3.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 4.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 4.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 4.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 4.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 4.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 4.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 4.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 4.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 4.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 4.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 5.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 5.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 5.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 5.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 5.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 5.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 5.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 5.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 5.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 5.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 5.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 5.12",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 6.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 6.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 6.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 6.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 6.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 6.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 6.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 6.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 6.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 6.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 7.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 7.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 7.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 7.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 7.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 7.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 7.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 7.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 7.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 7.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 8.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 8.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 8.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 8.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 8.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 8.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 8.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 8.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 8.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 8.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 9.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 9.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 9.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 9.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 9.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 9.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 9.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 9.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 9.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 9.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 10.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 10.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 10.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 10.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 10.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 10.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 10.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 10.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 10.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 10.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 10.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 10.12",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 11.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 11.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 11.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 11.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 11.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 11.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 11.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 11.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 11.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 11.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 11.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 12.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 12.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 12.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 12.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 12.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 12.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 12.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 12.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 12.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 12.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 12.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 12",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 13.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 13.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 13.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 13.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 13.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 13.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 13.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 13.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 13.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 13.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 13.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 13",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 14.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 14.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 14.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 14.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 14.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 14.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 14.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 14.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 14.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 14.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 14.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 14",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 15.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 15.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 15.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 15.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 15.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 15.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 15.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 15.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 15.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 15.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 15.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 15.12",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 15",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 16.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 16.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 16.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 16.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 16.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 16.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 16.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 16.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 16.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 16.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 16.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 16",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 17.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 17.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 17.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 17.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 17.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 17.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 17.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 17.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 17.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 17.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 17.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 17",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 18.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 18.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 18.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 18.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 18.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 18.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 18.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 18.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 18.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 18.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 18.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 18",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 19.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 19.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 19.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 19.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 19.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 19.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 19.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 19.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 19.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 19.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 19.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 19",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 20.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 20.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 20.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 20.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 20.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 20.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 20.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 20.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 20.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 20.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 20.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 20.12",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 20",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 21.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 21.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 21.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 21.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 21.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 21.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 21.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 21.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 21.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 21.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 21.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 21",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 22.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 22.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 22.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 22.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 22.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 22.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 22.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 22.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 22.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 22.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 22.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 22",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 23.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 23.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 23.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 23.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 23.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 23.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 23.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 23.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 23.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 23.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 23.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 23",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 24.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 24.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 24.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 24.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 24.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 24.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 24.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 24.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 24.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 24.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 24.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 24",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.2",
+    "pass": true
+  },
+  {
+    "label": "actual active migration exact",
+    "pass": true
+  },
+  {
+    "label": "level draft preserved",
+    "pass": true
+  },
+  {
+    "label": "old active state unchanged",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.12",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.13",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.14",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.15",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 25.16",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 25",
+    "pass": true
+  },
+  {
+    "label": "actual predecessor normal complete",
+    "pass": true
+  },
+  {
+    "label": "actual complete normal migration exact",
+    "pass": true
+  },
+  {
+    "label": "actual complete beta migration exact",
+    "pass": true
+  },
+  {
+    "label": "old mode states both untouched",
+    "pass": true
+  },
+  {
+    "label": "actual 24-complete state migrates",
+    "pass": true
+  },
+  {
+    "label": "S25 gate active",
+    "pass": true
+  },
+  {
+    "label": "N2 still collapsed and no shortcut",
+    "pass": true
+  },
+  {
+    "label": "S25 final completion points S26",
+    "pass": true
+  },
+  {
+    "label": "N1 closes N2 opens after actual S25",
+    "pass": true
+  },
+  {
+    "label": "1366 30 sessions available",
+    "pass": true
+  },
+  {
+    "label": "1366 correct N2 entry",
+    "pass": true
+  },
+  {
+    "label": "1366 group N1 closed N2 open",
+    "pass": true
+  },
+  {
+    "label": "1366 5 of 25 N2 available",
+    "pass": true
+  },
+  {
+    "label": "1366 recap on entry N2",
+    "pass": true
+  },
+  {
+    "label": "1366 QPJB seat order",
+    "pass": true
+  },
+  {
+    "label": "1366 S26Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S26Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S26Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S26Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 26.1",
+    "pass": true
+  },
+  {
+    "label": "1366 S26Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S26Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S26Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S26Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 26.2",
+    "pass": true
+  },
+  {
+    "label": "1366 S26Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S26Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S26Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S26Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 26.3",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 26.4",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 26.5",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 26.6",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 26.7",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 26.8",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 26.9",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 26.10",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 26.11",
+    "pass": true
+  },
+  {
+    "label": "1366 beta summary 26",
+    "pass": true
+  },
+  {
+    "label": "1366 S27Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S27Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S27Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S27Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 27.1",
+    "pass": true
+  },
+  {
+    "label": "1366 S27Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S27Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S27Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S27Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 27.2",
+    "pass": true
+  },
+  {
+    "label": "1366 S27Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S27Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S27Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S27Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 27.3",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 27.4",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 27.5",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 27.6",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 27.7",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 27.8",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 27.9",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 27.10",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 27.11",
+    "pass": true
+  },
+  {
+    "label": "1366 beta summary 27",
+    "pass": true
+  },
+  {
+    "label": "1366 S28Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S28Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S28Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S28Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 28.1",
+    "pass": true
+  },
+  {
+    "label": "1366 S28Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S28Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S28Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S28Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 28.2",
+    "pass": true
+  },
+  {
+    "label": "1366 S28Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S28Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S28Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S28Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 28.3",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 28.4",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 28.5",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 28.6",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 28.7",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 28.8",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 28.9",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 28.10",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 28.11",
+    "pass": true
+  },
+  {
+    "label": "1366 beta summary 28",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 29.1",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 29.2",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 29.3",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q3 correction no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S29Q3 correction next visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 29.4",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 29.5",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 29.6",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 29.7",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 29.8",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 29.9",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 29.10",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 29.11",
+    "pass": true
+  },
+  {
+    "label": "1366 beta summary 29",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 30.1",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 30.2",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 30.3",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 30.4",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q5 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q5 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q5 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S30Q5 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 30.5",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 30.6",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 30.7",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 30.8",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 30.9",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 30.10",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 30.11",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 30.12",
+    "pass": true
+  },
+  {
+    "label": "1366 beta summary 30",
+    "pass": true
+  },
+  {
+    "label": "1366 all 56 beta no independent credit",
+    "pass": true
+  },
+  {
+    "label": "1366 complete persisted",
+    "pass": true
+  },
+  {
+    "label": "1366 mode isolation exact",
+    "pass": true
+  },
+  {
+    "label": "1366 student no reveal",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 26.1",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 26.2",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 26.3",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 26.4",
+    "pass": true
+  },
+  {
+    "label": "1366 fresh remediation rebidNT",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 26.5",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 26.6",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 26.7",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 26.8",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 26.9",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 26.10",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 26.11",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 26.12",
+    "pass": true
+  },
+  {
+    "label": "1366 actual remediation rebidNT",
+    "pass": true
+  },
+  {
+    "label": "1366 normal summary 26",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 27.1",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 27.2",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 27.3",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 27.4",
+    "pass": true
+  },
+  {
+    "label": "1366 fresh remediation rebidSingle",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 27.5",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 27.6",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 27.7",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 27.8",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 27.9",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 27.10",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 27.11",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 27.12",
+    "pass": true
+  },
+  {
+    "label": "1366 actual remediation rebidSingle",
+    "pass": true
+  },
+  {
+    "label": "1366 normal summary 27",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 28.1",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 28.2",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 28.3",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 28.4",
+    "pass": true
+  },
+  {
+    "label": "1366 fresh remediation rebidEco",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 28.5",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 28.6",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 28.7",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 28.8",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 28.9",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 28.10",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 28.11",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 28.12",
+    "pass": true
+  },
+  {
+    "label": "1366 actual remediation rebidEco",
+    "pass": true
+  },
+  {
+    "label": "1366 normal summary 28",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 29.1",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 29.2",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 29.3",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 29.4",
+    "pass": true
+  },
+  {
+    "label": "1366 fresh remediation rebidCostly",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 29.5",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 29.6",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 29.7",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 29.8",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 29.9",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 29.10",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 29.11",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 29.12",
+    "pass": true
+  },
+  {
+    "label": "1366 actual remediation rebidCostly",
+    "pass": true
+  },
+  {
+    "label": "1366 normal summary 29",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 30.1",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 30.2",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 30.3",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 30.4",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 30.5",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 30.6",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 30.7",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 30.8",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 30.9",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 30.10",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 30.11",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 30.12",
+    "pass": true
+  },
+  {
+    "label": "1366 normal summary 30",
+    "pass": true
+  },
+  {
+    "label": "1366 60 new student trials, 4 errors and remedies",
+    "pass": true
+  },
+  {
+    "label": "1366 8 new guided assisted",
+    "pass": true
+  },
+  {
+    "label": "1366 student history persisted",
+    "pass": true
+  },
+  {
+    "label": "1366 old data unaffected",
+    "pass": true
+  },
+  {
+    "label": "N1 opens on click",
+    "pass": true
+  },
+  {
+    "label": "older lesson 1 reachable",
+    "pass": true
+  },
+  {
+    "label": "older correction preserved in new runtime",
+    "pass": true
+  },
+  {
+    "label": "active review preserves other lessons",
+    "pass": true
+  },
+  {
+    "label": "320 30 sessions available",
+    "pass": true
+  },
+  {
+    "label": "320 correct N2 entry",
+    "pass": true
+  },
+  {
+    "label": "320 group N1 closed N2 open",
+    "pass": true
+  },
+  {
+    "label": "320 5 of 25 N2 available",
+    "pass": true
+  },
+  {
+    "label": "320 recap on entry N2",
+    "pass": true
+  },
+  {
+    "label": "320 QPJB seat order",
+    "pass": true
+  },
+  {
+    "label": "320 S26Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S26Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S26Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S26Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 26.1",
+    "pass": true
+  },
+  {
+    "label": "320 S26Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S26Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S26Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S26Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 26.2",
+    "pass": true
+  },
+  {
+    "label": "320 S26Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S26Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S26Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S26Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 26.3",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 26.4",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 26.5",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 26.6",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 26.7",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 26.8",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 26.9",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 26.10",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 26.11",
+    "pass": true
+  },
+  {
+    "label": "320 beta summary 26",
+    "pass": true
+  },
+  {
+    "label": "320 S27Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S27Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S27Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S27Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 27.1",
+    "pass": true
+  },
+  {
+    "label": "320 S27Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S27Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S27Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S27Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 27.2",
+    "pass": true
+  },
+  {
+    "label": "320 S27Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S27Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S27Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S27Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 27.3",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 27.4",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 27.5",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 27.6",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 27.7",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 27.8",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 27.9",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 27.10",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 27.11",
+    "pass": true
+  },
+  {
+    "label": "320 beta summary 27",
+    "pass": true
+  },
+  {
+    "label": "320 S28Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S28Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S28Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S28Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 28.1",
+    "pass": true
+  },
+  {
+    "label": "320 S28Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S28Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S28Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S28Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 28.2",
+    "pass": true
+  },
+  {
+    "label": "320 S28Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S28Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S28Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S28Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 28.3",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 28.4",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 28.5",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 28.6",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 28.7",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 28.8",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 28.9",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 28.10",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 28.11",
+    "pass": true
+  },
+  {
+    "label": "320 beta summary 28",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 29.1",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 29.2",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 29.3",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q3 correction no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S29Q3 correction next visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 29.4",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 29.5",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 29.6",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 29.7",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 29.8",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 29.9",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 29.10",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 29.11",
+    "pass": true
+  },
+  {
+    "label": "320 beta summary 29",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 30.1",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 30.2",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 30.3",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 30.4",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q5 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q5 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q5 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S30Q5 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 30.5",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 30.6",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 30.7",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 30.8",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 30.9",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 30.10",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 30.11",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 30.12",
+    "pass": true
+  },
+  {
+    "label": "320 beta summary 30",
+    "pass": true
+  },
+  {
+    "label": "320 all 56 beta no independent credit",
+    "pass": true
+  },
+  {
+    "label": "320 complete persisted",
+    "pass": true
+  },
+  {
+    "label": "320 mode isolation exact",
+    "pass": true
+  },
+  {
+    "label": "320 student no reveal",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "320 normal 26.1",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "320 normal 26.2",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "320 normal 26.3",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "320 normal 26.4",
+    "pass": true
+  },
+  {
+    "label": "320 fresh remediation rebidNT",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "320 normal 26.5",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "320 normal 26.6",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "320 normal 26.7",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "320 normal 26.8",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "320 normal 26.9",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "320 normal 26.10",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "320 normal 26.11",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "320 normal 26.12",
+    "pass": true
+  },
+  {
+    "label": "320 actual remediation rebidNT",
+    "pass": true
+  },
+  {
+    "label": "320 normal summary 26",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "320 normal 27.1",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "320 normal 27.2",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "320 normal 27.3",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "320 normal 27.4",
+    "pass": true
+  },
+  {
+    "label": "320 fresh remediation rebidSingle",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "320 normal 27.5",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "320 normal 27.6",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "320 normal 27.7",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "320 normal 27.8",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "320 normal 27.9",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "320 normal 27.10",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "320 normal 27.11",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "320 normal 27.12",
+    "pass": true
+  },
+  {
+    "label": "320 actual remediation rebidSingle",
+    "pass": true
+  },
+  {
+    "label": "320 normal summary 27",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "320 normal 28.1",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "320 normal 28.2",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "320 normal 28.3",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "320 normal 28.4",
+    "pass": true
+  },
+  {
+    "label": "320 fresh remediation rebidEco",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "320 normal 28.5",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "320 normal 28.6",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "320 normal 28.7",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "320 normal 28.8",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "320 normal 28.9",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "320 normal 28.10",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "320 normal 28.11",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "320 normal 28.12",
+    "pass": true
+  },
+  {
+    "label": "320 actual remediation rebidEco",
+    "pass": true
+  },
+  {
+    "label": "320 normal summary 28",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "320 normal 29.1",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "320 normal 29.2",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "320 normal 29.3",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "320 normal 29.4",
+    "pass": true
+  },
+  {
+    "label": "320 fresh remediation rebidCostly",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "320 normal 29.5",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "320 normal 29.6",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "320 normal 29.7",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "320 normal 29.8",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "320 normal 29.9",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "320 normal 29.10",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "320 normal 29.11",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "320 normal 29.12",
+    "pass": true
+  },
+  {
+    "label": "320 actual remediation rebidCostly",
+    "pass": true
+  },
+  {
+    "label": "320 normal summary 29",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "320 normal 30.1",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "320 normal 30.2",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "320 normal 30.3",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "320 normal 30.4",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "320 normal 30.5",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "320 normal 30.6",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "320 normal 30.7",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "320 normal 30.8",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "320 normal 30.9",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "320 normal 30.10",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "320 normal 30.11",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "320 normal 30.12",
+    "pass": true
+  },
+  {
+    "label": "320 normal summary 30",
+    "pass": true
+  },
+  {
+    "label": "320 60 new student trials, 4 errors and remedies",
+    "pass": true
+  },
+  {
+    "label": "320 8 new guided assisted",
+    "pass": true
+  },
+  {
+    "label": "320 student history persisted",
+    "pass": true
+  },
+  {
+    "label": "320 old data unaffected",
+    "pass": true
+  },
+  {
+    "label": "390 30 sessions available",
+    "pass": true
+  },
+  {
+    "label": "390 correct N2 entry",
+    "pass": true
+  },
+  {
+    "label": "390 group N1 closed N2 open",
+    "pass": true
+  },
+  {
+    "label": "390 5 of 25 N2 available",
+    "pass": true
+  },
+  {
+    "label": "390 recap on entry N2",
+    "pass": true
+  },
+  {
+    "label": "390 QPJB seat order",
+    "pass": true
+  },
+  {
+    "label": "390 S26Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S26Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S26Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S26Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 26.1",
+    "pass": true
+  },
+  {
+    "label": "390 S26Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S26Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S26Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S26Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 26.2",
+    "pass": true
+  },
+  {
+    "label": "390 S26Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S26Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S26Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S26Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 26.3",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 26.4",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 26.5",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 26.6",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 26.7",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 26.8",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 26.9",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 26.10",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 26.11",
+    "pass": true
+  },
+  {
+    "label": "390 beta summary 26",
+    "pass": true
+  },
+  {
+    "label": "390 S27Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S27Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S27Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S27Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 27.1",
+    "pass": true
+  },
+  {
+    "label": "390 S27Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S27Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S27Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S27Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 27.2",
+    "pass": true
+  },
+  {
+    "label": "390 S27Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S27Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S27Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S27Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 27.3",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 27.4",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 27.5",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 27.6",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 27.7",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 27.8",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 27.9",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 27.10",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 27.11",
+    "pass": true
+  },
+  {
+    "label": "390 beta summary 27",
+    "pass": true
+  },
+  {
+    "label": "390 S28Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S28Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S28Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S28Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 28.1",
+    "pass": true
+  },
+  {
+    "label": "390 S28Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S28Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S28Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S28Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 28.2",
+    "pass": true
+  },
+  {
+    "label": "390 S28Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S28Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S28Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S28Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 28.3",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 28.4",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 28.5",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 28.6",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 28.7",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 28.8",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 28.9",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 28.10",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 28.11",
+    "pass": true
+  },
+  {
+    "label": "390 beta summary 28",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 29.1",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 29.2",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 29.3",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q3 correction no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S29Q3 correction next visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 29.4",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 29.5",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 29.6",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 29.7",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 29.8",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 29.9",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 29.10",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 29.11",
+    "pass": true
+  },
+  {
+    "label": "390 beta summary 29",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 30.1",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 30.2",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 30.3",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 30.4",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q5 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q5 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q5 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S30Q5 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 30.5",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 30.6",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 30.7",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 30.8",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 30.9",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 30.10",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 30.11",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 30.12",
+    "pass": true
+  },
+  {
+    "label": "390 beta summary 30",
+    "pass": true
+  },
+  {
+    "label": "390 all 56 beta no independent credit",
+    "pass": true
+  },
+  {
+    "label": "390 complete persisted",
+    "pass": true
+  },
+  {
+    "label": "390 mode isolation exact",
+    "pass": true
+  },
+  {
+    "label": "390 student no reveal",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "390 normal 26.1",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "390 normal 26.2",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "390 normal 26.3",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "390 normal 26.4",
+    "pass": true
+  },
+  {
+    "label": "390 fresh remediation rebidNT",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "390 normal 26.5",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "390 normal 26.6",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "390 normal 26.7",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "390 normal 26.8",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "390 normal 26.9",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "390 normal 26.10",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "390 normal 26.11",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "390 normal 26.12",
+    "pass": true
+  },
+  {
+    "label": "390 actual remediation rebidNT",
+    "pass": true
+  },
+  {
+    "label": "390 normal summary 26",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "390 normal 27.1",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "390 normal 27.2",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "390 normal 27.3",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "390 normal 27.4",
+    "pass": true
+  },
+  {
+    "label": "390 fresh remediation rebidSingle",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "390 normal 27.5",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "390 normal 27.6",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "390 normal 27.7",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "390 normal 27.8",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "390 normal 27.9",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "390 normal 27.10",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "390 normal 27.11",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "390 normal 27.12",
+    "pass": true
+  },
+  {
+    "label": "390 actual remediation rebidSingle",
+    "pass": true
+  },
+  {
+    "label": "390 normal summary 27",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "390 normal 28.1",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "390 normal 28.2",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "390 normal 28.3",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "390 normal 28.4",
+    "pass": true
+  },
+  {
+    "label": "390 fresh remediation rebidEco",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "390 normal 28.5",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "390 normal 28.6",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "390 normal 28.7",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "390 normal 28.8",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "390 normal 28.9",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "390 normal 28.10",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "390 normal 28.11",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "390 normal 28.12",
+    "pass": true
+  },
+  {
+    "label": "390 actual remediation rebidEco",
+    "pass": true
+  },
+  {
+    "label": "390 normal summary 28",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "390 normal 29.1",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "390 normal 29.2",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "390 normal 29.3",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "390 normal 29.4",
+    "pass": true
+  },
+  {
+    "label": "390 fresh remediation rebidCostly",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "390 normal 29.5",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "390 normal 29.6",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "390 normal 29.7",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "390 normal 29.8",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "390 normal 29.9",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "390 normal 29.10",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "390 normal 29.11",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "390 normal 29.12",
+    "pass": true
+  },
+  {
+    "label": "390 actual remediation rebidCostly",
+    "pass": true
+  },
+  {
+    "label": "390 normal summary 29",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "390 normal 30.1",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "390 normal 30.2",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "390 normal 30.3",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "390 normal 30.4",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "390 normal 30.5",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "390 normal 30.6",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "390 normal 30.7",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "390 normal 30.8",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "390 normal 30.9",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "390 normal 30.10",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "390 normal 30.11",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "390 normal 30.12",
+    "pass": true
+  },
+  {
+    "label": "390 normal summary 30",
+    "pass": true
+  },
+  {
+    "label": "390 60 new student trials, 4 errors and remedies",
+    "pass": true
+  },
+  {
+    "label": "390 8 new guided assisted",
+    "pass": true
+  },
+  {
+    "label": "390 student history persisted",
+    "pass": true
+  },
+  {
+    "label": "390 old data unaffected",
+    "pass": true
+  },
+  {
+    "label": "1024 30 sessions available",
+    "pass": true
+  },
+  {
+    "label": "1024 correct N2 entry",
+    "pass": true
+  },
+  {
+    "label": "1024 group N1 closed N2 open",
+    "pass": true
+  },
+  {
+    "label": "1024 5 of 25 N2 available",
+    "pass": true
+  },
+  {
+    "label": "1024 recap on entry N2",
+    "pass": true
+  },
+  {
+    "label": "1024 QPJB seat order",
+    "pass": true
+  },
+  {
+    "label": "1024 S26Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S26Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S26Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S26Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 26.1",
+    "pass": true
+  },
+  {
+    "label": "1024 S26Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S26Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S26Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S26Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 26.2",
+    "pass": true
+  },
+  {
+    "label": "1024 S26Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S26Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S26Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S26Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 26.3",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 26.4",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 26.5",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 26.6",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 26.7",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 26.8",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 26.9",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 26.10",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 26.11",
+    "pass": true
+  },
+  {
+    "label": "1024 beta summary 26",
+    "pass": true
+  },
+  {
+    "label": "1024 S27Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S27Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S27Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S27Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 27.1",
+    "pass": true
+  },
+  {
+    "label": "1024 S27Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S27Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S27Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S27Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 27.2",
+    "pass": true
+  },
+  {
+    "label": "1024 S27Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S27Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S27Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S27Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 27.3",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 27.4",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 27.5",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 27.6",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 27.7",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 27.8",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 27.9",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 27.10",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 27.11",
+    "pass": true
+  },
+  {
+    "label": "1024 beta summary 27",
+    "pass": true
+  },
+  {
+    "label": "1024 S28Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S28Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S28Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S28Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 28.1",
+    "pass": true
+  },
+  {
+    "label": "1024 S28Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S28Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S28Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S28Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 28.2",
+    "pass": true
+  },
+  {
+    "label": "1024 S28Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S28Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S28Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S28Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 28.3",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 28.4",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 28.5",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 28.6",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 28.7",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 28.8",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 28.9",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 28.10",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 28.11",
+    "pass": true
+  },
+  {
+    "label": "1024 beta summary 28",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 29.1",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 29.2",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 29.3",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q3 correction no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S29Q3 correction next visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 29.4",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 29.5",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 29.6",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 29.7",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 29.8",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 29.9",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 29.10",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 29.11",
+    "pass": true
+  },
+  {
+    "label": "1024 beta summary 29",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 30.1",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 30.2",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 30.3",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 30.4",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q5 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q5 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q5 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S30Q5 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 30.5",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 30.6",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 30.7",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 30.8",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 30.9",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 30.10",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 30.11",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 30.12",
+    "pass": true
+  },
+  {
+    "label": "1024 beta summary 30",
+    "pass": true
+  },
+  {
+    "label": "1024 all 56 beta no independent credit",
+    "pass": true
+  },
+  {
+    "label": "1024 complete persisted",
+    "pass": true
+  },
+  {
+    "label": "1024 mode isolation exact",
+    "pass": true
+  },
+  {
+    "label": "1024 student no reveal",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 26.1",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 26.2",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 26.3",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 26.4",
+    "pass": true
+  },
+  {
+    "label": "1024 fresh remediation rebidNT",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 26.5",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 26.6",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 26.7",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 26.8",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 26.9",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 26.10",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 26.11",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 26",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 26.12",
+    "pass": true
+  },
+  {
+    "label": "1024 actual remediation rebidNT",
+    "pass": true
+  },
+  {
+    "label": "1024 normal summary 26",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 27.1",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 27.2",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 27.3",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 27.4",
+    "pass": true
+  },
+  {
+    "label": "1024 fresh remediation rebidSingle",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 27.5",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 27.6",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 27.7",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 27.8",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 27.9",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 27.10",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 27.11",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 27",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 27.12",
+    "pass": true
+  },
+  {
+    "label": "1024 actual remediation rebidSingle",
+    "pass": true
+  },
+  {
+    "label": "1024 normal summary 27",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 28.1",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 28.2",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 28.3",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 28.4",
+    "pass": true
+  },
+  {
+    "label": "1024 fresh remediation rebidEco",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 28.5",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 28.6",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 28.7",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 28.8",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 28.9",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 28.10",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 28.11",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 28",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 28.12",
+    "pass": true
+  },
+  {
+    "label": "1024 actual remediation rebidEco",
+    "pass": true
+  },
+  {
+    "label": "1024 normal summary 28",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 29.1",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 29.2",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 29.3",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 29.4",
+    "pass": true
+  },
+  {
+    "label": "1024 fresh remediation rebidCostly",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 29.5",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 29.6",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 29.7",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 29.8",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 29.9",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 29.10",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 29.11",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 29",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 29.12",
+    "pass": true
+  },
+  {
+    "label": "1024 actual remediation rebidCostly",
+    "pass": true
+  },
+  {
+    "label": "1024 normal summary 29",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 30.1",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 30.2",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 30.3",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 30.4",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 30.5",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 30.6",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 30.7",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 30.8",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 30.9",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 30.10",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 30.11",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 30",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 30.12",
+    "pass": true
+  },
+  {
+    "label": "1024 normal summary 30",
+    "pass": true
+  },
+  {
+    "label": "1024 60 new student trials, 4 errors and remedies",
+    "pass": true
+  },
+  {
+    "label": "1024 8 new guided assisted",
+    "pass": true
+  },
+  {
+    "label": "1024 student history persisted",
+    "pass": true
+  },
+  {
+    "label": "1024 old data unaffected",
+    "pass": true
+  },
+  {
+    "label": "zero external requests and page errors",
+    "pass": true
+  }
+]

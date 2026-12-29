@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V3.5
+# Nouveau parcours QPJB2 — candidat V3.6
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 25 des 95 séances du programme V3 (26,3 % du parcours ; niveau 1 complet).
-- Séances 1–20 de V3.4, quatre corrigés explicitement révisés ; séances 21–25 nouvelles.
-- 276 questions principales, 96 remédiations. Mode test par défaut, distinct de la progression élève.
+- 30 des 95 séances du programme V3 (31,6 % du parcours ; contenu niveau 1 complet, niveau 2 : 5/25).
+- Séances 1–25 de V3.5 exactes ; séances 26–30 nouvelles.
+- 332 questions principales, 116 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -50,3 +50,18 @@ python qa/build-standalone.py /tmp/QPJB2-V3.5.html
 CHROMIUM_BIN=/path/to/chromium node qa/standalone-v35.cjs /tmp/QPJB2-V3.5.html
 ```
 Ne pas publier sans accord explicite de GC.
+
+## Lot V3.6 (S26–30)
+30/95 séances, 332 questions principales +116 remédiations. Les 372 décisions V3.5 sont intégralement conservées. Regroupement du programme par niveau à l'accueil : le niveau actif s'ouvre automatiquement, les niveaux suivants restent non lançables tant que les précédents ne sont pas terminés ; l'ancien niveau se déplie pour revoir les séances. CSS d'exercice et design tokens préservés (seulement un ajout de style pour le programme à l'accueil).
+
+Les réserves et sources sont dans [ACCORDS.md](ACCORDS.md) ; [RAPPORT-V36.md](RAPPORT-V36.md) distingue inspection, recette, et arbitrages à valider avant diffusion.
+Reproduire à partir du dossier `nouveau-parcours/` du commit V3.5 `ce18f27734ad92e2e360b3af35b05d76083f0cba`, placé dans le dossier voisin `candidat-v35/` :
+```sh
+python qa/generate-v36.py ../candidat-v35/data.js /tmp/data-v36-reproduction.js
+python qa/inspect-v36.py ../candidat-v35/data.js
+python qa/fingerprints-v36.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v36.cjs
+python qa/build-standalone.py /tmp/QPJB2-V3.6.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v36.cjs /tmp/QPJB2-V3.6.html
+```
+Aucune publication sans accord explicite de GC.
