@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V4.7
+# Nouveau parcours QPJB2 — candidat V4.8
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 85 des 95 séances du programme V3 (89,5 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun ; niveau 3 : 20/20 ; niveau 4 : 15/25).
-- Séances 1–80 de V4.6 exactes ; séances 81–85 nouvelles.
-- 957 questions principales, 341 remédiations. Mode test par défaut, distinct de la progression élève.
+- 90 des 95 séances du programme V3 (94,7 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun ; niveau 3 : 20/20 ; niveau 4 : 20/25).
+- Séances 1–85 de V4.7 exactes ; séances 86–90 nouvelles.
+- 1013 questions principales, 361 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -171,3 +171,18 @@ CHROMIUM_BIN=/path/to/chromium node qa/standalone-v47.cjs /tmp/QPJB2-V4.7.html
 ```
 
 [Recette de livraison finale](RECETTE-FINALE.md) : exigences de la fin de cursus, à réaliser avant toute diffusion, non des contrôles déjà réussis.
+
+## V4.8 · S86–90, niveau 4
+
+Voir [RAPPORT-V48.md](RAPPORT-V48.md), les accords documentés et [INTEGRITE-TRANSPORT.md](INTEGRITE-TRANSPORT.md). Les 1298 situations précédentes sont inchangées. La recette rejoue réellement S81–85 sous V4.7 à partir de la fixture précédemment sauvegardée, puis migre vers V4.8. Pour reproduire la base de V4.7 utiliser la version locale exacte ou l'HTML autonome identifié ci-dessous, pas le blob data.js transporté de manière tronquée sur la branche historique.
+
+```sh
+python qa/generate-v48.py ../candidat-v47/data.js /tmp/data-v48-reproduction.js
+python qa/inspect-v48.py ../candidat-v47/data.js
+python qa/fingerprints-v48.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v48.cjs
+python qa/build-standalone.py /tmp/QPJB2-V4.8.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v48.cjs /tmp/QPJB2-V4.8.html
+```
+
+[Recette de livraison finale](RECETTE-FINALE.md) reste à réaliser après la dernière série S91–95.

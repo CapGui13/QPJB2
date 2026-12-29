@@ -1,0 +1,30 @@
+{
+  "oldUnchanged": 1298,
+  "totalDistinct": 1374,
+  "newDecisions": 76,
+  "witnesses": 76,
+  "ruleCounts": {
+    "ra-impossible": 4,
+    "ra-stopask": 2,
+    "ra-direct": 1,
+    "ra-strongtx": 2,
+    "ra-answer": 7,
+    "ctl-start-low": 7,
+    "ctl-start-next": 3,
+    "ctl-reply-low": 3,
+    "ctl-reply-next": 4,
+    "ctl-stop": 4,
+    "spl-short": 13,
+    "spl-natural": 3,
+    "bw-response": 19,
+    "bw-finish": 4
+  },
+  "newMain": 56,
+  "newRemediation": 20,
+  "guidedPair": {
+    "forceDelta": 2,
+    "replacedCards": 1,
+    "sameShape": true,
+    "sameKeys": 2
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "dataBytes": 964282,
+  "localSHA256": "460eab56f86dbc79dd17457eadabd5a557a40cfa62d3f3f46ace1219efa7904d",
+  "localGitBlob": "4e0c64d2b1a8394b3eff096304cb0b4152e31563",
+  "githubCreatedBlob": "4e0c64d2b1a8394b3eff096304cb0b4152e31563",
+  "chunkBytes": 45000,
+  "chunks": 22,
+  "rawBlobFetchedMatchesLocalEveryChunk": true,
+  "localNodeCheck": "pass",
+  "largestInheritedFixtures": [
+    {"name":"v45-previous-state.json", "sha":"dfc623a74c1d858b08e4fff4326554729c616ecf", "match":true},
+    {"name":"v46-previous-state.json", "sha":"d3184f265c96b24f3b49666d5b995c415f02ae3c", "match":true},
+    {"name":"v47-previous-state.json", "sha":"f95a4f20dbfeb4e059ce8439d05978447cfe14e8", "match":true}
+  ],
+  "historicDataTransport": {
+    "V44":"same",
+    "V45":"mismatch historical Git blob; local HTML exact",
+    "V46":"mismatch historical Git blob; local HTML exact",
+    "V47":"mismatch historical Git blob; local HTML exact; preview repaired separately"
+  }
+}
