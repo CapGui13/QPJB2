@@ -1,0 +1,24 @@
+{
+  "oldUnchanged": 1222,
+  "totalDistinct": 1298,
+  "newDecisions": 76,
+  "witnesses": 76,
+  "ruleCounts": {
+    "ml-direct": 19,
+    "ml-reply": 19,
+    "sa-stop": 7,
+    "sa-natural": 6,
+    "sa-pass": 2,
+    "sa-game": 4,
+    "rub-start": 9,
+    "rub-pass": 4,
+    "rub-rectify": 6
+  },
+  "newMain": 56,
+  "newRemediation": 20,
+  "guidedPair": {
+    "forceDelta": 3,
+    "replacedCards": 1,
+    "sameShape": true
+  }
+}

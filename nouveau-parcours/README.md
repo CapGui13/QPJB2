@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V4.6
+# Nouveau parcours QPJB2 — candidat V4.7
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 80 des 95 séances du programme V3 (84,2 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun ; niveau 3 : 20/20 ; niveau 4 : 10/25).
-- Séances 1–75 de V4.5 exactes ; séances 76–80 nouvelles.
-- 901 questions principales, 321 remédiations. Mode test par défaut, distinct de la progression élève.
+- 85 des 95 séances du programme V3 (89,5 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun ; niveau 3 : 20/20 ; niveau 4 : 15/25).
+- Séances 1–80 de V4.6 exactes ; séances 81–85 nouvelles.
+- 957 questions principales, 341 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -156,3 +156,18 @@ CHROMIUM_BIN=/path/to/chromium node qa/recette-v46.cjs
 python qa/build-standalone.py /tmp/QPJB2-V4.6.html
 CHROMIUM_BIN=/path/to/chromium node qa/standalone-v46.cjs /tmp/QPJB2-V4.6.html
 ```
+
+## V4.7 · S81–85, niveau 4
+
+Voir [RAPPORT-V47.md](RAPPORT-V47.md) et les accords documentés. Les 1222 situations précédentes sont inchangées. La recette rejoue réellement S76–80 sous V4.6 à partir de la fixture précédemment sauvegardée, puis migre vers V4.7.
+
+```sh
+python qa/generate-v47.py ../candidat-v46/data.js /tmp/data-v47-reproduction.js
+python qa/inspect-v47.py ../candidat-v46/data.js
+python qa/fingerprints-v47.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v47.cjs
+python qa/build-standalone.py /tmp/QPJB2-V4.7.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v47.cjs /tmp/QPJB2-V4.7.html
+```
+
+[Recette de livraison finale](RECETTE-FINALE.md) : exigences de la fin de cursus, à réaliser avant toute diffusion, non des contrôles déjà réussis.
