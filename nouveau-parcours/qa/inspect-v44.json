@@ -1,0 +1,69 @@
+{
+  "oldUnchanged": 989,
+  "totalDistinct": 1070,
+  "newDecisions": 81,
+  "witnesses": 81,
+  "ruleCounts": {
+    "overcall-nt": 1,
+    "balancing-nt": 9,
+    "balancing-suit": 3,
+    "balancing-x": 3,
+    "balancing-pass": 1,
+    "after-color-fit": 1,
+    "fit-comp-three": 5,
+    "competitive-cue-mixed": 6,
+    "competitive-cue-fitcue": 3,
+    "fit-comp-game": 3,
+    "penalty-select": 1,
+    "score-choice": 16,
+    "linked4-mixed": 4,
+    "linked4-takeout": 4,
+    "linked4-nt": 4,
+    "opening-review": 1,
+    "recall-sa": 1,
+    "stayman-response": 1,
+    "texas-response": 1,
+    "limit-fit": 1,
+    "quant-response": 1,
+    "overcall-1": 2,
+    "double-answer-jump": 1,
+    "double-rebid-min": 1,
+    "weak-open-weak": 1,
+    "after-counter-xx": 1,
+    "sputnik-general": 1,
+    "weak-defense-nt": 2,
+    "takeout-select": 1,
+    "double-answer-freecall": 1
+  },
+  "guidedPairs": [
+    {
+      "session": 66,
+      "cardReplacements": 1,
+      "honorPointDelta": 0,
+      "fromAnswer": "Passe",
+      "toAnswer": "1SA"
+    },
+    {
+      "session": 67,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "3♠",
+      "toAnswer": "2SA"
+    },
+    {
+      "session": 68,
+      "cardReplacements": 1,
+      "honorPointDelta": 0,
+      "fromAnswer": "5♦",
+      "toAnswer": "Passe"
+    }
+  ],
+  "linkedDeals": 3,
+  "linkedCalls": 12,
+  "diagnostic": {
+    "natural": 6,
+    "competitive": 10
+  },
+  "newMain": 61,
+  "newRemediation": 20
+}
