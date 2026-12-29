@@ -36,3 +36,33 @@ Références : programme d'origine V3 (S16–20) et QPJB2 V100, commit `1859d69b
 | Bilan (S20) | Situations déjà enseignées ; sans annonce du thème au niveau de la question. | Aucune nouvelle convention. |
 
 Pour ces nouveaux lots, la source de S16 précise le premier tour forcing sans prétendre qu'il est non auto-forcing. La validation enseignante avant diffusion reste requise : zones exactes du 2/1, Texas sans fit et super-acceptation, accords V3.3 en attente, en particulier le 3M propositionnel. Ces réserves sont isolées ; les solutions évaluées de S16–20 ne reposent pas sur leur arbitrage.
+
+## S21–25 — V3.5 et rectificatif nécessaire
+
+Nouvelles preuves d'accords du dépôt QPJB original (métadonnées de PR lues, aucune main ni banque d'exercices importée) :
+
+- [QPJB #164, LOT18](https://github.com/CapGui13/QPJB/pull/164) : après 1SA–2♣ Stayman–2SA deux majeures, **3♣ relais invitant à Cœur**, **4♣ transfert pour déclarer 4♥ de la main de l'ouvreur**, 3♠ direct associé à recherche de chelem. Ce dernier point interdit de traiter 3♠ comme simple invitation dans ces accords.
+- [QPJB #173, LOT25](https://github.com/CapGui13/QPJB/pull/173) : un Contre du Texas Cœur sur 1SA supprime la rectification obligatoire ; hors Contre, la rectification simple n'implique pas le fit.
+- [QPJB #759](https://github.com/CapGui13/QPJB/pull/759), référentiel GC explicitement validé : Texas **sur 2SA** rectification fittée ; distinction HLD sans L à l'atout, changement de couleur libre en compétitive forcing un tour non auto-forcing. Ne pas étendre le dernier accord à tous les deux-sur-un non compétitifs : V3.4 les a testés uniquement au premier tour.
+- [QPJB #190](https://github.com/CapGui13/QPJB/pull/190) et [#191](https://github.com/CapGui13/QPJB/pull/191) : 2SA–3♣ Stayman–3SA décrit les deux majeures ; Texas Pique sur 2SA rectifié avec trois Piques. [#193](https://github.com/CapGui13/QPJB/pull/193) : 3♥ avec quatre Cœurs seuls après 2SA–Stayman.
+- [QPJB #241](https://github.com/CapGui13/QPJB/pull/241), validation explicite du 21/11 : invitation 2SA après Texas Pique et 4♥ imposé avec 9 H et six beaux Cœurs (11 HL). Le candidat choisit des valeurs nettes, pas tous les seuils.
+
+### Rectificatif V3.4 à V3.5, exactement quatre décisions
+| ID ancien conservé | Avant | Après |
+|---|---|---|
+| ORIG-CALL-V34-E18-08 | Stayman 2SA, 4♥ | 4♣, transfert manche Cœur |
+| ORIG-CALL-V34-E18-09 | Stayman 2SA, 3♠ | Réponse de l'ouvreur changée en 2♠ (quatre Piques seuls), 3♠ proposition naturelle ; nouveau témoin |
+| ORIG-CALL-V34-E20-09 | Stayman 2SA, 3♥ | 3♣, invitation Cœur |
+| ORIG-CALL-V34-E99-14 | Stayman 2SA, 4♥ | 4♣, transfert manche Cœur |
+
+Les quatre mains de Sud et leurs identifiants sont inchangés ; les choix/contexte/explications sont corrigés et exactement 288 autres décisions sont inchangées. L'accord Pique après réponse 2SA n'est pas déduit par symétrie faute de confirmation propre : l'exemple est placé dans un contexte non ambigu attesté. V3.4 reste immuable, dans sa branche et son aperçu privé. Les anciennes réponses restent historiques, identifiées « Ancien corrigé · non comptabilisé », et ne constituent pas une preuve de compétence ; un item corrigé déjà répondu dans une séance en cours est reproposé, sans effacer les autres réponses ni l'ancienne sauvegarde.
+
+| Séance | Domaine évalué | Limites et suites |
+|---|---|---|
+| 21 — suites Texas | Après 1SA et Texas obligatoire, cinq cartes en majeure et 8 H réguliers : 2SA ; 11–12 H : 3SA, laissant l'ouvreur choisir le fit. Six cartes garantissent huit : main faible 2–4 H Passe, 7 H avec deux doubletons utiles proposition 3M, 11–12 H manche 4M. | Cas francs seulement ; les 9 H six belles cartes validés par GC orientent le périmètre, pas une règle universelle H/HL de manche. |
+| 22 — 2SA | Stayman 3♣, réponses 3♦, 3♥, 3♠, 3SA (deux majeures). Texas 3♦ pour Cœurs, 3♥ pour Piques. Rectification fittée avec trois atouts ou davantage, 3SA avec deux. | Pas de transferts au palier 4 après réponse 3SA du Stayman, ni enchères de chelem, ni conventions après Contre. |
+| 23 — première intervention | Sur 1♣, 1♦, 1♥ adverse, nouvelle majeure cinquième accessible au palier 1 et de qualité (au moins deux honneurs dont As/Roi), 9–13 H : intervention naturelle ; 3–5 H avec couleur pauvre sans As/Roi : Passe. | La vulnérabilité/qualité comptent ; pas de seuil universel, ni intervention au palier 2, ni Contre, réveil, barrage. |
+| 24 — fit compétitif | Sur une ouverture mineure adverse, partenaire intervenu 1M et adversaire suivant passé : avec trois atouts et 7–9 H dans des mains sans longueur secondaire, 2M soutien naturel ; 2–3 H sans fit, Passe. | Ni soutien à saut ni changement de couleur compétitif ; pas d'enseignement arbitraire des enchères de loi. |
+| 25 — bilan N1 | 16 décisions mixtes nouvelles, sans notion nouvelle. | 25 des 95 séances sont disponibles, le niveau 2 reste à construire. |
+
+La validation finale avant diffusion reste requise. Les exercices n'utilisent ni le système personnel, ni BRL/Creole, ni les exercices existants de QPJB.

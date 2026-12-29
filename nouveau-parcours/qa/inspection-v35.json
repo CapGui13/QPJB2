@@ -1,0 +1,55 @@
+{
+  "oldUnchanged": 288,
+  "oldCorrected": 4,
+  "totalDistinct": 372,
+  "newDecisions": 80,
+  "witnesses": 80,
+  "correctedWitnesses": 4,
+  "ruleCounts": {
+    "texas-pass": 1,
+    "texas-suite": 17,
+    "recall-sa": 2,
+    "texas2-opener": 4,
+    "stayman2-response": 3,
+    "stayman2-opener": 7,
+    "texas2-response": 4,
+    "opening-review": 4,
+    "intervention-natural": 17,
+    "competitive-fit": 17,
+    "forcing-response": 2,
+    "stayman-response": 1,
+    "stayman-suite": 1
+  },
+  "guidedPairs": [
+    {
+      "session": 21,
+      "cardReplacements": 1,
+      "honorPointDelta": 0,
+      "fromAnswer": "3SA",
+      "toAnswer": "4♠"
+    },
+    {
+      "session": 22,
+      "cardReplacements": 1,
+      "honorPointDelta": 0,
+      "fromAnswer": "3SA",
+      "toAnswer": "3♠"
+    },
+    {
+      "session": 23,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "Passe",
+      "toAnswer": "1♠"
+    },
+    {
+      "session": 24,
+      "cardReplacements": 1,
+      "honorPointDelta": -4,
+      "fromAnswer": "2♠",
+      "toAnswer": "Passe"
+    }
+  ],
+  "newMain": 60,
+  "newRemediation": 20
+}

@@ -1,0 +1,886 @@
+{
+  "ORIG-CALL-V34-E18-08": {
+    "before": {
+      "id": "ORIG-CALL-V34-E18-08",
+      "kind": "staymanSuite",
+      "prompt": "Quelle enchère choisis-tu en Sud ?",
+      "choices": [
+        "3♥",
+        "4♥",
+        "3SA",
+        "3♠",
+        "4♠"
+      ],
+      "answer": "4♥",
+      "explain": "Le fit dans la majeure est établi (quatre cartes chacun). 12 H : annonce la manche à 4♥.",
+      "hand": [
+        [
+          "A",
+          "R",
+          "9"
+        ],
+        [
+          "D",
+          "10",
+          "9",
+          "4"
+        ],
+        [
+          "D",
+          "10",
+          "2"
+        ],
+        [
+          "V",
+          "7",
+          "3"
+        ]
+      ],
+      "auction": [
+        "Nord : 1SA",
+        "Est : Passe",
+        "Sud : 2♣",
+        "Ouest : Passe",
+        "Nord : 2SA",
+        "Est : Passe"
+      ],
+      "proof": {
+        "rule": "stayman-suite",
+        "H": 12,
+        "shape": [
+          3,
+          4,
+          3,
+          3
+        ],
+        "contrast": ""
+      },
+      "origin": {
+        "method": "construction indépendante de zéro, tirage sous contraintes; aucun exercice externe",
+        "seed": 2912261620,
+        "ordinal": 30
+      },
+      "teaching": "practice"
+    },
+    "after": {
+      "id": "ORIG-CALL-V34-E18-08",
+      "kind": "staymanSuite",
+      "prompt": "Quelle enchère choisis-tu en Sud ?",
+      "choices": [
+        "3♣",
+        "3♠",
+        "3SA",
+        "4♣",
+        "4♥"
+      ],
+      "answer": "4♣",
+      "explain": "Nord a montré les deux majeures quatrièmes ; le fit Cœur est établi. Avec 12 H, 4♣ est le transfert conventionnel pour que l’ouvreur joue 4♥.",
+      "hand": [
+        [
+          "A",
+          "R",
+          "9"
+        ],
+        [
+          "D",
+          "10",
+          "9",
+          "4"
+        ],
+        [
+          "D",
+          "10",
+          "2"
+        ],
+        [
+          "V",
+          "7",
+          "3"
+        ]
+      ],
+      "auction": [
+        "Nord : 1SA",
+        "Est : Passe",
+        "Sud : 2♣",
+        "Ouest : Passe",
+        "Nord : 2SA",
+        "Est : Passe"
+      ],
+      "proof": {
+        "rule": "stayman-suite-corrige",
+        "H": 12,
+        "shape": [
+          3,
+          4,
+          3,
+          3
+        ],
+        "contrast": ""
+      },
+      "origin": {
+        "method": "construction indépendante de zéro, tirage sous contraintes; aucun exercice externe",
+        "seed": 2912261620,
+        "ordinal": 30
+      },
+      "teaching": "practice"
+    },
+    "witness": {
+      "Sud": [
+        [
+          "A",
+          "R",
+          "9"
+        ],
+        [
+          "D",
+          "10",
+          "9",
+          "4"
+        ],
+        [
+          "D",
+          "10",
+          "2"
+        ],
+        [
+          "V",
+          "7",
+          "3"
+        ]
+      ],
+      "Nord": [
+        [
+          "10",
+          "6",
+          "5",
+          "3"
+        ],
+        [
+          "A",
+          "R",
+          "7",
+          "2"
+        ],
+        [
+          "A",
+          "V",
+          "6"
+        ],
+        [
+          "A",
+          "10"
+        ]
+      ],
+      "Est": [
+        [
+          "4"
+        ],
+        [
+          "V",
+          "8",
+          "6",
+          "5",
+          "3"
+        ],
+        [
+          "R",
+          "9",
+          "7",
+          "4"
+        ],
+        [
+          "R",
+          "8",
+          "6"
+        ]
+      ],
+      "Ouest": [
+        [
+          "D",
+          "V",
+          "8",
+          "7",
+          "2"
+        ],
+        [],
+        [
+          "8",
+          "5",
+          "3"
+        ],
+        [
+          "D",
+          "9",
+          "5",
+          "4",
+          "2"
+        ]
+      ]
+    },
+    "authority": "CapGui13/QPJB PR #164, LOT18 (3♣ invitation Cœur ; 4♣ transfert manche Cœur). Cas Pique replacé dans le contexte attesté 2♠."
+  },
+  "ORIG-CALL-V34-E18-09": {
+    "before": {
+      "id": "ORIG-CALL-V34-E18-09",
+      "kind": "staymanSuite",
+      "prompt": "Quelle enchère choisis-tu en Sud ?",
+      "choices": [
+        "3♠",
+        "4♠",
+        "4♥",
+        "3♥",
+        "3SA"
+      ],
+      "answer": "3♠",
+      "explain": "Le fit dans la majeure est établi (quatre cartes chacun). 8 H : propose la manche à 3♠.",
+      "hand": [
+        [
+          "A",
+          "5",
+          "3",
+          "2"
+        ],
+        [
+          "R",
+          "8",
+          "6"
+        ],
+        [
+          "V",
+          "8",
+          "6"
+        ],
+        [
+          "6",
+          "3",
+          "2"
+        ]
+      ],
+      "auction": [
+        "Nord : 1SA",
+        "Est : Passe",
+        "Sud : 2♣",
+        "Ouest : Passe",
+        "Nord : 2SA",
+        "Est : Passe"
+      ],
+      "proof": {
+        "rule": "stayman-suite",
+        "H": 8,
+        "shape": [
+          4,
+          3,
+          3,
+          3
+        ],
+        "contrast": ""
+      },
+      "origin": {
+        "method": "construction indépendante de zéro, tirage sous contraintes; aucun exercice externe",
+        "seed": 2912261620,
+        "ordinal": 31
+      },
+      "teaching": "practice"
+    },
+    "after": {
+      "id": "ORIG-CALL-V34-E18-09",
+      "kind": "staymanSuite",
+      "prompt": "Quelle enchère choisis-tu en Sud ?",
+      "choices": [
+        "3SA",
+        "2SA",
+        "3♥",
+        "3♠",
+        "4♥",
+        "4♠"
+      ],
+      "answer": "3♠",
+      "explain": "Nord a quatre Piques, sans quatre Cœurs. Le fit est établi. Avec 8 H réguliers, propose la manche à 3♠.",
+      "hand": [
+        [
+          "A",
+          "5",
+          "3",
+          "2"
+        ],
+        [
+          "R",
+          "8",
+          "6"
+        ],
+        [
+          "V",
+          "8",
+          "6"
+        ],
+        [
+          "6",
+          "3",
+          "2"
+        ]
+      ],
+      "auction": [
+        "Nord : 1SA",
+        "Est : Passe",
+        "Sud : 2♣",
+        "Ouest : Passe",
+        "Nord : 2♠",
+        "Est : Passe"
+      ],
+      "proof": {
+        "rule": "stayman-suite-corrige",
+        "H": 8,
+        "shape": [
+          4,
+          3,
+          3,
+          3
+        ],
+        "contrast": ""
+      },
+      "origin": {
+        "method": "construction indépendante de zéro, tirage sous contraintes; aucun exercice externe",
+        "seed": 2912261620,
+        "ordinal": 31
+      },
+      "teaching": "practice"
+    },
+    "witness": {
+      "Sud": [
+        [
+          "A",
+          "5",
+          "3",
+          "2"
+        ],
+        [
+          "R",
+          "8",
+          "6"
+        ],
+        [
+          "V",
+          "8",
+          "6"
+        ],
+        [
+          "6",
+          "3",
+          "2"
+        ]
+      ],
+      "Nord": [
+        [
+          "D",
+          "8",
+          "6",
+          "4"
+        ],
+        [
+          "D",
+          "2"
+        ],
+        [
+          "A",
+          "R",
+          "10"
+        ],
+        [
+          "A",
+          "V",
+          "8",
+          "5"
+        ]
+      ],
+      "Est": [
+        [
+          "R",
+          "V",
+          "10",
+          "9"
+        ],
+        [
+          "V",
+          "5",
+          "4"
+        ],
+        [
+          "D",
+          "7",
+          "5",
+          "4",
+          "3"
+        ],
+        [
+          "D"
+        ]
+      ],
+      "Ouest": [
+        [
+          "7"
+        ],
+        [
+          "A",
+          "10",
+          "9",
+          "7",
+          "3"
+        ],
+        [
+          "9",
+          "2"
+        ],
+        [
+          "R",
+          "10",
+          "9",
+          "7",
+          "4"
+        ]
+      ]
+    },
+    "authority": "CapGui13/QPJB PR #164, LOT18 (3♣ invitation Cœur ; 4♣ transfert manche Cœur). Cas Pique replacé dans le contexte attesté 2♠."
+  },
+  "ORIG-CALL-V34-E20-09": {
+    "before": {
+      "id": "ORIG-CALL-V34-E20-09",
+      "kind": "staymanSuite",
+      "prompt": "Quelle enchère choisis-tu en Sud ?",
+      "choices": [
+        "3♥",
+        "4♥",
+        "3♠",
+        "4♠",
+        "3SA"
+      ],
+      "answer": "3♥",
+      "explain": "Le fit dans la majeure est établi (quatre cartes chacun). 9 H : propose la manche à 3♥.",
+      "hand": [
+        [
+          "9",
+          "7",
+          "2"
+        ],
+        [
+          "V",
+          "7",
+          "5",
+          "3"
+        ],
+        [
+          "R",
+          "V",
+          "10"
+        ],
+        [
+          "A",
+          "6",
+          "4"
+        ]
+      ],
+      "auction": [
+        "Nord : 1SA",
+        "Est : Passe",
+        "Sud : 2♣",
+        "Ouest : Passe",
+        "Nord : 2SA",
+        "Est : Passe"
+      ],
+      "proof": {
+        "rule": "stayman-suite",
+        "H": 9,
+        "shape": [
+          3,
+          4,
+          3,
+          3
+        ],
+        "contrast": ""
+      },
+      "origin": {
+        "method": "construction indépendante de zéro, tirage sous contraintes; aucun exercice externe",
+        "seed": 2912261620,
+        "ordinal": 53
+      },
+      "teaching": "review"
+    },
+    "after": {
+      "id": "ORIG-CALL-V34-E20-09",
+      "kind": "staymanSuite",
+      "prompt": "Quelle enchère choisis-tu en Sud ?",
+      "choices": [
+        "3♣",
+        "3♠",
+        "3SA",
+        "4♣",
+        "4♥"
+      ],
+      "answer": "3♣",
+      "explain": "Nord a montré les deux majeures quatrièmes ; le fit Cœur est établi. Avec 9 H, 3♣ est le relais conventionnel qui invite à la manche à Cœur.",
+      "hand": [
+        [
+          "9",
+          "7",
+          "2"
+        ],
+        [
+          "V",
+          "7",
+          "5",
+          "3"
+        ],
+        [
+          "R",
+          "V",
+          "10"
+        ],
+        [
+          "A",
+          "6",
+          "4"
+        ]
+      ],
+      "auction": [
+        "Nord : 1SA",
+        "Est : Passe",
+        "Sud : 2♣",
+        "Ouest : Passe",
+        "Nord : 2SA",
+        "Est : Passe"
+      ],
+      "proof": {
+        "rule": "stayman-suite-corrige",
+        "H": 9,
+        "shape": [
+          3,
+          4,
+          3,
+          3
+        ],
+        "contrast": ""
+      },
+      "origin": {
+        "method": "construction indépendante de zéro, tirage sous contraintes; aucun exercice externe",
+        "seed": 2912261620,
+        "ordinal": 53
+      },
+      "teaching": "review"
+    },
+    "witness": {
+      "Sud": [
+        [
+          "9",
+          "7",
+          "2"
+        ],
+        [
+          "V",
+          "7",
+          "5",
+          "3"
+        ],
+        [
+          "R",
+          "V",
+          "10"
+        ],
+        [
+          "A",
+          "6",
+          "4"
+        ]
+      ],
+      "Nord": [
+        [
+          "D",
+          "6",
+          "5",
+          "4"
+        ],
+        [
+          "A",
+          "R",
+          "D",
+          "2"
+        ],
+        [
+          "A",
+          "9",
+          "2"
+        ],
+        [
+          "3",
+          "2"
+        ]
+      ],
+      "Est": [
+        [
+          "R",
+          "V",
+          "10",
+          "8"
+        ],
+        [
+          "9"
+        ],
+        [
+          "D",
+          "5",
+          "3"
+        ],
+        [
+          "D",
+          "10",
+          "9",
+          "8",
+          "5"
+        ]
+      ],
+      "Ouest": [
+        [
+          "A",
+          "3"
+        ],
+        [
+          "10",
+          "8",
+          "6",
+          "4"
+        ],
+        [
+          "8",
+          "7",
+          "6",
+          "4"
+        ],
+        [
+          "R",
+          "V",
+          "7"
+        ]
+      ]
+    },
+    "authority": "CapGui13/QPJB PR #164, LOT18 (3♣ invitation Cœur ; 4♣ transfert manche Cœur). Cas Pique replacé dans le contexte attesté 2♠."
+  },
+  "ORIG-CALL-V34-E99-14": {
+    "before": {
+      "id": "ORIG-CALL-V34-E99-14",
+      "kind": "staymanSuite",
+      "prompt": "Quelle enchère choisis-tu en Sud ?",
+      "choices": [
+        "4♥",
+        "3♥",
+        "3SA",
+        "4♠",
+        "3♠"
+      ],
+      "answer": "4♥",
+      "explain": "Le fit dans la majeure est établi (quatre cartes chacun). 11 H : annonce la manche à 4♥.",
+      "hand": [
+        [
+          "D",
+          "6",
+          "4"
+        ],
+        [
+          "A",
+          "V",
+          "6",
+          "4"
+        ],
+        [
+          "R",
+          "V",
+          "5"
+        ],
+        [
+          "10",
+          "7",
+          "4"
+        ]
+      ],
+      "auction": [
+        "Nord : 1SA",
+        "Est : Passe",
+        "Sud : 2♣",
+        "Ouest : Passe",
+        "Nord : 2SA",
+        "Est : Passe"
+      ],
+      "proof": {
+        "rule": "stayman-suite",
+        "H": 11,
+        "shape": [
+          3,
+          4,
+          3,
+          3
+        ],
+        "contrast": ""
+      },
+      "origin": {
+        "method": "construction indépendante de zéro, tirage sous contraintes; aucun exercice externe",
+        "seed": 2912261620,
+        "ordinal": 70
+      },
+      "teaching": "remediation"
+    },
+    "after": {
+      "id": "ORIG-CALL-V34-E99-14",
+      "kind": "staymanSuite",
+      "prompt": "Quelle enchère choisis-tu en Sud ?",
+      "choices": [
+        "3♣",
+        "3♠",
+        "3SA",
+        "4♣",
+        "4♥"
+      ],
+      "answer": "4♣",
+      "explain": "Nord a montré les deux majeures quatrièmes ; le fit Cœur est établi. Avec 11 H, 4♣ est le transfert conventionnel pour que l’ouvreur joue 4♥.",
+      "hand": [
+        [
+          "D",
+          "6",
+          "4"
+        ],
+        [
+          "A",
+          "V",
+          "6",
+          "4"
+        ],
+        [
+          "R",
+          "V",
+          "5"
+        ],
+        [
+          "10",
+          "7",
+          "4"
+        ]
+      ],
+      "auction": [
+        "Nord : 1SA",
+        "Est : Passe",
+        "Sud : 2♣",
+        "Ouest : Passe",
+        "Nord : 2SA",
+        "Est : Passe"
+      ],
+      "proof": {
+        "rule": "stayman-suite-corrige",
+        "H": 11,
+        "shape": [
+          3,
+          4,
+          3,
+          3
+        ],
+        "contrast": ""
+      },
+      "origin": {
+        "method": "construction indépendante de zéro, tirage sous contraintes; aucun exercice externe",
+        "seed": 2912261620,
+        "ordinal": 70
+      },
+      "teaching": "remediation"
+    },
+    "witness": {
+      "Sud": [
+        [
+          "D",
+          "6",
+          "4"
+        ],
+        [
+          "A",
+          "V",
+          "6",
+          "4"
+        ],
+        [
+          "R",
+          "V",
+          "5"
+        ],
+        [
+          "10",
+          "7",
+          "4"
+        ]
+      ],
+      "Nord": [
+        [
+          "A",
+          "R",
+          "10",
+          "9"
+        ],
+        [
+          "D",
+          "8",
+          "7",
+          "3"
+        ],
+        [
+          "A",
+          "8"
+        ],
+        [
+          "A",
+          "9",
+          "6"
+        ]
+      ],
+      "Est": [
+        [
+          "V",
+          "8",
+          "7",
+          "5"
+        ],
+        [
+          "R",
+          "10",
+          "2"
+        ],
+        [
+          "10",
+          "9",
+          "4",
+          "3"
+        ],
+        [
+          "R",
+          "D"
+        ]
+      ],
+      "Ouest": [
+        [
+          "3",
+          "2"
+        ],
+        [
+          "9",
+          "5"
+        ],
+        [
+          "D",
+          "7",
+          "6",
+          "2"
+        ],
+        [
+          "V",
+          "8",
+          "5",
+          "3",
+          "2"
+        ]
+      ]
+    },
+    "authority": "CapGui13/QPJB PR #164, LOT18 (3♣ invitation Cœur ; 4♣ transfert manche Cœur). Cas Pique replacé dans le contexte attesté 2♠."
+  }
+}

@@ -1,0 +1,4 @@
+assertions 396 / 397
+Error: 320 normal isolated {}
+    at check (/tmp/qpjb2-cursus/candidat-v35/qa/recette-v35.cjs:5:90)
+    at /tmp/qpjb2-cursus/candidat-v35/qa/recette-v35.cjs:29:231

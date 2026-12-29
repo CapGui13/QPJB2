@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V3.4
+# Nouveau parcours QPJB2 — candidat V3.5
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 20 des 95 séances du programme V3 (21,1 % du parcours ; 20/25 du niveau 1).
-- Séances 1–15 exactes de V3.3 ; séances 16–20 nouvellement construites.
-- 216 questions principales, 76 remédiations. Mode test par défaut, distinct de la progression élève.
+- 25 des 95 séances du programme V3 (26,3 % du parcours ; niveau 1 complet).
+- Séances 1–20 de V3.4, quatre corrigés explicitement révisés ; séances 21–25 nouvelles.
+- 276 questions principales, 96 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -21,10 +21,10 @@ Pour une **future** publication après accord, le paquet élève doit contenir e
 5. Avec Playwright local et Chromium headless, `CHROMIUM_BIN=/path/to/chromium node qa/recette.cjs`. Recette HTTP locale, sans appels externes, dont migration réelle depuis V3.2.
 6. `python qa/build-standalone.py /tmp/QPJB2-V3.3.html`, puis `CHROMIUM_BIN=/path/to/chromium node qa/standalone.cjs /tmp/QPJB2-V3.3.html`.
 
-Suite : construire S21–25 en gardant les 292 situations existantes à l’identique, clarifier le domaine du changement de couleur et des artificielles avant les nouveaux lots, avancer par blocs de cinq. Pas de QA fictive, pas de réutilisation des banques QPJB/V100, pas de PDF élèves.
+Suite : construire le niveau 2 à partir de S26, en gardant les 372 mains et les décisions de V3.5, poursuivre les accords attestés avant chaque lot, avancer par blocs de cinq. Pas de QA fictive, pas de réutilisation des banques QPJB/V100, pas de PDF élèves.
 
 ## Lot V3.4 (S16–20)
-Le présent dossier est désormais candidat V3.4 : 20/95 séances, 216 décisions principales +76 remédiations. Les preuves et le rapport V3.3 restent conservés. [RAPPORT-V34.md](RAPPORT-V34.md) et le registre actualisé indiquent les arbitrages indispensables avant toute publication.
+Le lot précédent V3.4 comptait 20/95 séances, 216 décisions principales +76 remédiations. Les preuves et le rapport V3.3 restent conservés. [RAPPORT-V34.md](RAPPORT-V34.md) et le registre actualisé indiquent les arbitrages indispensables avant toute publication.
 Pour reproduire ce lot, récupérer un checkout exact du commit V3.3 `5ca4ad77fa5b894f241bda95fe7ed6a87da2139d` ; placer son dossier `nouveau-parcours/` dans le dossier voisin `candidat/`, puis :
 ```sh
 python qa/generate-v34.py ../candidat/data.js /tmp/data-v34-reproduction.js
@@ -34,4 +34,19 @@ CHROMIUM_BIN=/path/to/chromium node qa/recette-v34.cjs
 python qa/build-standalone.py /tmp/QPJB2-V3.4.html
 CHROMIUM_BIN=/path/to/chromium node qa/standalone-v34.cjs /tmp/QPJB2-V3.4.html
 ```
-La nouvelle clé v34 reprend l'état v33, ou v32 s'il est seul présent ; les originaux ne sont pas effacés. Les tests élève et bêta restent séparés.
+La clé de V3.4 reprenait l'état v33, ou v32 s'il était seul présent ; les originaux ne sont pas effacés. Les tests élève et bêta restent séparés.
+
+## Lot V3.5 (S21–25)
+Niveau 1 complet, 25/95 séances, 276 décisions principales et 96 remédiations. Les 292 anciennes mains sont intactes ; quatre corrigés S18/S20 ont un delta traçable, les 288 autres objets restant strictement identiques. Voir [RAPPORT-V35.md](RAPPORT-V35.md) et [ACCORDS.md](ACCORDS.md). Le nouveau stockage V3.5 archive sans crédit les anciennes décisions corrigées ; le stockage V3.4 reste inchangé.
+
+Pour reproduire, placer le dossier `nouveau-parcours/` du commit V3.4 `5be8e3ae854b977e3faadf312b8e71edab410f27` dans le dossier voisin `candidat-v34/`, puis :
+```sh
+python qa/generate-v35.py ../candidat-v34/data.js /tmp/data-v35-reproduction.js
+python qa/inspect-v35.py ../candidat-v34/data.js
+python qa/fingerprints-v35.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v35.cjs
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v35-remediation.cjs
+python qa/build-standalone.py /tmp/QPJB2-V3.5.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v35.cjs /tmp/QPJB2-V3.5.html
+```
+Ne pas publier sans accord explicite de GC.
