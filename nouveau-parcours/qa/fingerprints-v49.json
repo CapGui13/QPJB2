@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "quiz-libre": {
+      "records": 3097,
+      "valid_13_card_hands": 3097
+    },
+    "fundamentals": {
+      "records": 648,
+      "valid_13_card_hands": 502
+    },
+    "monolith-exercises": {
+      "records": 3000,
+      "valid_13_card_hands": 3000
+    },
+    "monolith-cards": {
+      "records": 1738,
+      "valid_13_card_hands": 1738
+    }
+  },
+  "unique_historical_fingerprints": 3593,
+  "new_decisions": 83,
+  "exact_collisions": [],
+  "published_main": "1859d69bcb9904da9f57fd56ac120a7d41bf7199"
+}

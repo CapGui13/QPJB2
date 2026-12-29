@@ -15,3 +15,6 @@ Les références des HTML autonomes exacts :
 - V4.7 : libfile_cdb3e6408dc481919e6a663c302b1571, SHA e296ed26c925a9cef064a4326701f3f68ec5e80551dfce357e069058c6e696a7.
 
 Méthode V4.8 : pour **tous** les nouveaux fichiers, transporter base64 par blocs de 45000 octets (multiples de 3), vérifier longueur exacte de chaque bloc, taille totale et SHA Git du blob créé contre git hash-object local avant création de l'arbre. Après création du candidat, récupérer sur GitHub les fichiers runtime et vérifier les octets et la syntaxe JS avant de déclarer le candidat sauvegardé. Aucun coût de CI ni modification des branches précédentes.
+
+V4.8 correctement préservée : e24292dd5b7f4779d246185fdc635154bbe95992, data.js 964282 octets, SHA256 460eab56f86dbc79dd17457eadabd5a557a40cfa62d3f3f46ace1219efa7904d, SHA Git 4e0c64d2b1a8394b3eff096304cb0b4152e31563, récupération brute et syntaxe validées. 
+V4.9 : nouveau data.js 1026699 octets, SHA256 7165a662415b68dbf900260e867b7d311db14f0b7af911003ae388cb829144d0, SHA Git 99aff4350b6f6ef4179a0fac5b1092dcc286cf68. Même procédure, taille et hash exacts de chaque blob avant écriture du commit ; preuve après-push archivée avec le paquet source, hors historique pour ne pas modifier la référence testée.

@@ -1,0 +1,70 @@
+[
+  {
+    "label": "normal no parameter overrides previous test route",
+    "pass": true
+  },
+  {
+    "label": "real hand and controls",
+    "pass": true
+  },
+  {
+    "label": "real correction",
+    "pass": true
+  },
+  {
+    "label": "real page close reopen normal exact",
+    "pass": true
+  },
+  {
+    "label": "export normal exact",
+    "pass": true
+  },
+  {
+    "label": "real page close reopen test exact",
+    "pass": true
+  },
+  {
+    "label": "export beta exact",
+    "pass": true
+  },
+  {
+    "label": "normal independent after beta",
+    "pass": true
+  },
+  {
+    "label": "cross-mode beta→normal refused",
+    "pass": true
+  },
+  {
+    "label": "legacy export refused",
+    "pass": true
+  },
+  {
+    "label": "pending import not yet written",
+    "pass": true
+  },
+  {
+    "label": "normal original restored",
+    "pass": true
+  },
+  {
+    "label": "cross-mode normal→test refused",
+    "pass": true
+  },
+  {
+    "label": "pending test not written",
+    "pass": true
+  },
+  {
+    "label": "test original restored",
+    "pass": true
+  },
+  {
+    "label": "actual legacy storage keys preserved",
+    "pass": true
+  },
+  {
+    "label": "no external or page errors",
+    "pass": true
+  }
+]
