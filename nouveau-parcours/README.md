@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V4.5
+# Nouveau parcours QPJB2 — candidat V4.6
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 75 des 95 séances du programme V3 (78,9 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun ; niveau 3 : 20/20 ; niveau 4 : 5/25).
-- Séances 1–70 de V4.4 exactes ; séances 71–75 nouvelles.
-- 845 questions principales, 301 remédiations. Mode test par défaut, distinct de la progression élève.
+- 80 des 95 séances du programme V3 (84,2 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun ; niveau 3 : 20/20 ; niveau 4 : 10/25).
+- Séances 1–75 de V4.5 exactes ; séances 76–80 nouvelles.
+- 901 questions principales, 321 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -142,4 +142,17 @@ python qa/fingerprints-v45.py /path/to/checkout-QPJB2-V100
 CHROMIUM_BIN=/path/to/chromium node qa/recette-v45.cjs
 python qa/build-standalone.py /tmp/QPJB2-V4.5.html
 CHROMIUM_BIN=/path/to/chromium node qa/standalone-v45.cjs /tmp/QPJB2-V4.5.html
+```
+
+## V4.6 · S76–80, niveau 4
+
+Voir [RAPPORT-V46.md](RAPPORT-V46.md) et les accords documentés. Les 1146 situations précédentes sont inchangées. La recette rejoue réellement S71–75 sous V4.5 à partir de la fixture précédemment sauvegardée, puis migre vers V4.6.
+
+```sh
+python qa/generate-v46.py ../candidat-v45/data.js /tmp/data-v46-reproduction.js
+python qa/inspect-v46.py ../candidat-v45/data.js
+python qa/fingerprints-v46.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v46.cjs
+python qa/build-standalone.py /tmp/QPJB2-V4.6.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v46.cjs /tmp/QPJB2-V4.6.html
 ```

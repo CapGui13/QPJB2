@@ -1,0 +1,5722 @@
+[
+  {
+    "label": "initial group N1 open, N2 closed",
+    "pass": true
+  },
+  {
+    "label": "N3 locked prior to completing N1/N2",
+    "pass": true
+  },
+  {
+    "label": "authentic predecessor fixture from V45 browser test",
+    "pass": true
+  },
+  {
+    "label": "real V45 migration of authenticated beta snapshot",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 71",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 72",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 73",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 74",
+    "pass": true
+  },
+  {
+    "label": "predecessor beta lesson 75",
+    "pass": true
+  },
+  {
+    "label": "actual predecessor beta complete",
+    "pass": true
+  },
+  {
+    "label": "real V45 migration of authenticated normal snapshot",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 71.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 71.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 71.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 71.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 71.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 71.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 71.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 71.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 71.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 71.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 71.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 71",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 72.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 72.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 72.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 72.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 72.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 72.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 72.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 72.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 72.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 72.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 72.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 72",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 73.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 73.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 73.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 73.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 73.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 73.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 73.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 73.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 73.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 73.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 73.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 73",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 74.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 74.2",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 74.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 74.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 74.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 74.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 74.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 74.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 74.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 74.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 74.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 74",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 75.1",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 75.2",
+    "pass": true
+  },
+  {
+    "label": "actual active migration exact",
+    "pass": true
+  },
+  {
+    "label": "level draft preserved",
+    "pass": true
+  },
+  {
+    "label": "old active state unchanged",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 75.3",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 75.4",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 75.5",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 75.6",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 75.7",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 75.8",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 75.9",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 75.10",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 75.11",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal 75.12",
+    "pass": true
+  },
+  {
+    "label": "predecessor normal lesson 75",
+    "pass": true
+  },
+  {
+    "label": "actual predecessor normal complete",
+    "pass": true
+  },
+  {
+    "label": "actual complete normal migration exact",
+    "pass": true
+  },
+  {
+    "label": "actual complete beta migration exact",
+    "pass": true
+  },
+  {
+    "label": "old mode states both untouched",
+    "pass": true
+  },
+  {
+    "label": "actual 74-complete state migrates",
+    "pass": true
+  },
+  {
+    "label": "S75 gate active",
+    "pass": true
+  },
+  {
+    "label": "S76 not yet launchable",
+    "pass": true
+  },
+  {
+    "label": "S75 completion points S76",
+    "pass": true
+  },
+  {
+    "label": "N4 active after actual S75",
+    "pass": true
+  },
+  {
+    "label": "1366 80 sessions available",
+    "pass": true
+  },
+  {
+    "label": "1366 correct N4 entry",
+    "pass": true
+  },
+  {
+    "label": "1366 N1/N2/N3 closed N4 open",
+    "pass": true
+  },
+  {
+    "label": "1366 N2 finished, N3 complete availability",
+    "pass": true
+  },
+  {
+    "label": "1366 guided on entry N4",
+    "pass": true
+  },
+  {
+    "label": "1366 QPJB seat order",
+    "pass": true
+  },
+  {
+    "label": "1366 S76Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S76Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S76Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S76Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 76.1",
+    "pass": true
+  },
+  {
+    "label": "1366 S76Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S76Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S76Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S76Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 76.2",
+    "pass": true
+  },
+  {
+    "label": "1366 S76Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S76Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S76Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S76Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 76.3",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 76.4",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 76.5",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 76.6",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 76.7",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 76.8",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 76.9",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 76.10",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 76.11",
+    "pass": true
+  },
+  {
+    "label": "1366 beta summary 76",
+    "pass": true
+  },
+  {
+    "label": "1366 S77Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S77Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S77Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S77Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 77.1",
+    "pass": true
+  },
+  {
+    "label": "1366 S77Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S77Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S77Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S77Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 77.2",
+    "pass": true
+  },
+  {
+    "label": "1366 S77Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S77Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S77Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S77Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 77.3",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 77.4",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 77.5",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 77.6",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 77.7",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 77.8",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 77.9",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 77.10",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 77.11",
+    "pass": true
+  },
+  {
+    "label": "1366 beta summary 77",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 78.1",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 78.2",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 78.3",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 78.4",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q4 correction no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S78Q4 correction next visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 78.5",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 78.6",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 78.7",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 78.8",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 78.9",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 78.10",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 78.11",
+    "pass": true
+  },
+  {
+    "label": "1366 beta summary 78",
+    "pass": true
+  },
+  {
+    "label": "1366 S79Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S79Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S79Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S79Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 79.1",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 79.1",
+    "pass": true
+  },
+  {
+    "label": "1366 S79Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S79Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S79Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S79Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 79.2",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 79.2",
+    "pass": true
+  },
+  {
+    "label": "1366 S79Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S79Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S79Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S79Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 79.3",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 79.3",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 79.4",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 79.4",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 79.5",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 79.5",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 79.6",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 79.6",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 79.7",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 79.7",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 79.8",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 79.8",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 79.9",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 79.9",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 79.10",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 79.10",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 79.11",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 79.11",
+    "pass": true
+  },
+  {
+    "label": "1366 beta summary 79",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 80.1",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 80.2",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 80.3",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 80.4",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q5 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q5 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q5 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1366 S80Q5 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 80.5",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 80.6",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 80.7",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 80.8",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 80.9",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 80.10",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 80.10",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 80.11",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 80.11",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability test 80.12",
+    "pass": true
+  },
+  {
+    "label": "1366 beta reveal 80.12",
+    "pass": true
+  },
+  {
+    "label": "1366 beta summary 80",
+    "pass": true
+  },
+  {
+    "label": "1366 all 56 beta no independent credit",
+    "pass": true
+  },
+  {
+    "label": "1366 complete persisted",
+    "pass": true
+  },
+  {
+    "label": "1366 mode isolation exact",
+    "pass": true
+  },
+  {
+    "label": "1366 student no reveal",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 76.1",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 76.2",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 76.3",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 76.4",
+    "pass": true
+  },
+  {
+    "label": "1366 fresh remediation drury",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 76.5",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 76.6",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 76.7",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 76.8",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 76.9",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 76.10",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 76.11",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 76.12",
+    "pass": true
+  },
+  {
+    "label": "1366 actual remediation drury",
+    "pass": true
+  },
+  {
+    "label": "1366 normal summary 76",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 77.1",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 77.2",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 77.3",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 77.4",
+    "pass": true
+  },
+  {
+    "label": "1366 fresh remediation crossMajor",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 77.5",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 77.6",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 77.7",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 77.8",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 77.9",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 77.10",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 77.11",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 77.12",
+    "pass": true
+  },
+  {
+    "label": "1366 actual remediation crossMajor",
+    "pass": true
+  },
+  {
+    "label": "1366 normal summary 77",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 78.1",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 78.2",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 78.3",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 78.4",
+    "pass": true
+  },
+  {
+    "label": "1366 fresh remediation minorTexas",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 78.5",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 78.6",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 78.7",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 78.8",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 78.9",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 78.10",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 78.11",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 78.12",
+    "pass": true
+  },
+  {
+    "label": "1366 actual remediation minorTexas",
+    "pass": true
+  },
+  {
+    "label": "1366 normal summary 78",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 79.1",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 79.1",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 79.1",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 79.1",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 79.2",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 79.2",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 79.2",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 79.2",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 79.3",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 79.3",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 79.3",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 79.3",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 79.4",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 79.4",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 79.4",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 79.4",
+    "pass": true
+  },
+  {
+    "label": "1366 fresh remediation michaels",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 79.5",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 79.5",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 79.5",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 79.5",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 79.6",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 79.6",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 79.6",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 79.6",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 79.7",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 79.7",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 79.7",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 79.7",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 79.8",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 79.8",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 79.8",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 79.8",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 79.9",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 79.9",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 79.9",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 79.9",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 79.10",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 79.10",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 79.10",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 79.10",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 79.11",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 79.11",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 79.11",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 79.11",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 79.12",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 79.12",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 79.12",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 79.12",
+    "pass": true
+  },
+  {
+    "label": "1366 actual remediation michaels",
+    "pass": true
+  },
+  {
+    "label": "1366 normal summary 79",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 80.1",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 80.2",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 80.3",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 80.4",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 80.5",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 80.6",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 80.7",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 80.8",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 80.9",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 80.10",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 80.10",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 80.10",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 80.10",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 80.11",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 80.11",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 80.11",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 80.11",
+    "pass": true
+  },
+  {
+    "label": "1366 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1366 vulnerability student 80.12",
+    "pass": true
+  },
+  {
+    "label": "1366 legal X context 80.12",
+    "pass": true
+  },
+  {
+    "label": "1366 legal XX context 80.12",
+    "pass": true
+  },
+  {
+    "label": "1366 normal 80.12",
+    "pass": true
+  },
+  {
+    "label": "1366 normal summary 80",
+    "pass": true
+  },
+  {
+    "label": "1366 60 new student trials, 4 errors and remedies",
+    "pass": true
+  },
+  {
+    "label": "1366 12 new guided assisted",
+    "pass": true
+  },
+  {
+    "label": "1366 four conventions solved",
+    "pass": true
+  },
+  {
+    "label": "1366 student history persisted",
+    "pass": true
+  },
+  {
+    "label": "1366 both levels complete",
+    "pass": true
+  },
+  {
+    "label": "1366 old data unaffected",
+    "pass": true
+  },
+  {
+    "label": "N1 opens on click",
+    "pass": true
+  },
+  {
+    "label": "older lesson 1 reachable",
+    "pass": true
+  },
+  {
+    "label": "no Contre on legacy first question",
+    "pass": true
+  },
+  {
+    "label": "older correction preserved in new runtime",
+    "pass": true
+  },
+  {
+    "label": "active review preserves other lessons",
+    "pass": true
+  },
+  {
+    "label": "320 80 sessions available",
+    "pass": true
+  },
+  {
+    "label": "320 correct N4 entry",
+    "pass": true
+  },
+  {
+    "label": "320 N1/N2/N3 closed N4 open",
+    "pass": true
+  },
+  {
+    "label": "320 N2 finished, N3 complete availability",
+    "pass": true
+  },
+  {
+    "label": "320 guided on entry N4",
+    "pass": true
+  },
+  {
+    "label": "320 QPJB seat order",
+    "pass": true
+  },
+  {
+    "label": "320 S76Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S76Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S76Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S76Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 76.1",
+    "pass": true
+  },
+  {
+    "label": "320 S76Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S76Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S76Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S76Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 76.2",
+    "pass": true
+  },
+  {
+    "label": "320 S76Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S76Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S76Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S76Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 76.3",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 76.4",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 76.5",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 76.6",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 76.7",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 76.8",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 76.9",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 76.10",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 76.11",
+    "pass": true
+  },
+  {
+    "label": "320 beta summary 76",
+    "pass": true
+  },
+  {
+    "label": "320 S77Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S77Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S77Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S77Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 77.1",
+    "pass": true
+  },
+  {
+    "label": "320 S77Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S77Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S77Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S77Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 77.2",
+    "pass": true
+  },
+  {
+    "label": "320 S77Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S77Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S77Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S77Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 77.3",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 77.4",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 77.5",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 77.6",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 77.7",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 77.8",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 77.9",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 77.10",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 77.11",
+    "pass": true
+  },
+  {
+    "label": "320 beta summary 77",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 78.1",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 78.2",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 78.3",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 78.4",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q4 correction no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S78Q4 correction next visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 78.5",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 78.6",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 78.7",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 78.8",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 78.9",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 78.10",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 78.11",
+    "pass": true
+  },
+  {
+    "label": "320 beta summary 78",
+    "pass": true
+  },
+  {
+    "label": "320 S79Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S79Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S79Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S79Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 79.1",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 79.1",
+    "pass": true
+  },
+  {
+    "label": "320 S79Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S79Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S79Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S79Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 79.2",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 79.2",
+    "pass": true
+  },
+  {
+    "label": "320 S79Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S79Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S79Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S79Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 79.3",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 79.3",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 79.4",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 79.4",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 79.5",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 79.5",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 79.6",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 79.6",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 79.7",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 79.7",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 79.8",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 79.8",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 79.9",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 79.9",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 79.10",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 79.10",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 79.11",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 79.11",
+    "pass": true
+  },
+  {
+    "label": "320 beta summary 79",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 80.1",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 80.2",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 80.3",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 80.4",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q5 no overflow",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q5 hand visible",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q5 decision visible",
+    "pass": true
+  },
+  {
+    "label": "320 S80Q5 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 80.5",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 80.6",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 80.7",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 80.8",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 80.9",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 80.10",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 80.10",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 80.11",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 80.11",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability test 80.12",
+    "pass": true
+  },
+  {
+    "label": "320 beta reveal 80.12",
+    "pass": true
+  },
+  {
+    "label": "320 beta summary 80",
+    "pass": true
+  },
+  {
+    "label": "320 all 56 beta no independent credit",
+    "pass": true
+  },
+  {
+    "label": "320 complete persisted",
+    "pass": true
+  },
+  {
+    "label": "320 mode isolation exact",
+    "pass": true
+  },
+  {
+    "label": "320 student no reveal",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "320 normal 76.1",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "320 normal 76.2",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "320 normal 76.3",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "320 normal 76.4",
+    "pass": true
+  },
+  {
+    "label": "320 fresh remediation drury",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "320 normal 76.5",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "320 normal 76.6",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "320 normal 76.7",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "320 normal 76.8",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "320 normal 76.9",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "320 normal 76.10",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "320 normal 76.11",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "320 normal 76.12",
+    "pass": true
+  },
+  {
+    "label": "320 actual remediation drury",
+    "pass": true
+  },
+  {
+    "label": "320 normal summary 76",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "320 normal 77.1",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "320 normal 77.2",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "320 normal 77.3",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "320 normal 77.4",
+    "pass": true
+  },
+  {
+    "label": "320 fresh remediation crossMajor",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "320 normal 77.5",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "320 normal 77.6",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "320 normal 77.7",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "320 normal 77.8",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "320 normal 77.9",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "320 normal 77.10",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "320 normal 77.11",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "320 normal 77.12",
+    "pass": true
+  },
+  {
+    "label": "320 actual remediation crossMajor",
+    "pass": true
+  },
+  {
+    "label": "320 normal summary 77",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "320 normal 78.1",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "320 normal 78.2",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "320 normal 78.3",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "320 normal 78.4",
+    "pass": true
+  },
+  {
+    "label": "320 fresh remediation minorTexas",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "320 normal 78.5",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "320 normal 78.6",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "320 normal 78.7",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "320 normal 78.8",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "320 normal 78.9",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "320 normal 78.10",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "320 normal 78.11",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "320 normal 78.12",
+    "pass": true
+  },
+  {
+    "label": "320 actual remediation minorTexas",
+    "pass": true
+  },
+  {
+    "label": "320 normal summary 78",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 79.1",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 79.1",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 79.1",
+    "pass": true
+  },
+  {
+    "label": "320 normal 79.1",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 79.2",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 79.2",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 79.2",
+    "pass": true
+  },
+  {
+    "label": "320 normal 79.2",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 79.3",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 79.3",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 79.3",
+    "pass": true
+  },
+  {
+    "label": "320 normal 79.3",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 79.4",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 79.4",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 79.4",
+    "pass": true
+  },
+  {
+    "label": "320 normal 79.4",
+    "pass": true
+  },
+  {
+    "label": "320 fresh remediation michaels",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 79.5",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 79.5",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 79.5",
+    "pass": true
+  },
+  {
+    "label": "320 normal 79.5",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 79.6",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 79.6",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 79.6",
+    "pass": true
+  },
+  {
+    "label": "320 normal 79.6",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 79.7",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 79.7",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 79.7",
+    "pass": true
+  },
+  {
+    "label": "320 normal 79.7",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 79.8",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 79.8",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 79.8",
+    "pass": true
+  },
+  {
+    "label": "320 normal 79.8",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 79.9",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 79.9",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 79.9",
+    "pass": true
+  },
+  {
+    "label": "320 normal 79.9",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 79.10",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 79.10",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 79.10",
+    "pass": true
+  },
+  {
+    "label": "320 normal 79.10",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 79.11",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 79.11",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 79.11",
+    "pass": true
+  },
+  {
+    "label": "320 normal 79.11",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 79.12",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 79.12",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 79.12",
+    "pass": true
+  },
+  {
+    "label": "320 normal 79.12",
+    "pass": true
+  },
+  {
+    "label": "320 actual remediation michaels",
+    "pass": true
+  },
+  {
+    "label": "320 normal summary 79",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "320 normal 80.1",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "320 normal 80.2",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "320 normal 80.3",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "320 normal 80.4",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "320 normal 80.5",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "320 normal 80.6",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "320 normal 80.7",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "320 normal 80.8",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "320 normal 80.9",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 80.10",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 80.10",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 80.10",
+    "pass": true
+  },
+  {
+    "label": "320 normal 80.10",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 80.11",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 80.11",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 80.11",
+    "pass": true
+  },
+  {
+    "label": "320 normal 80.11",
+    "pass": true
+  },
+  {
+    "label": "320 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "320 vulnerability student 80.12",
+    "pass": true
+  },
+  {
+    "label": "320 legal X context 80.12",
+    "pass": true
+  },
+  {
+    "label": "320 legal XX context 80.12",
+    "pass": true
+  },
+  {
+    "label": "320 normal 80.12",
+    "pass": true
+  },
+  {
+    "label": "320 normal summary 80",
+    "pass": true
+  },
+  {
+    "label": "320 60 new student trials, 4 errors and remedies",
+    "pass": true
+  },
+  {
+    "label": "320 12 new guided assisted",
+    "pass": true
+  },
+  {
+    "label": "320 four conventions solved",
+    "pass": true
+  },
+  {
+    "label": "320 student history persisted",
+    "pass": true
+  },
+  {
+    "label": "320 both levels complete",
+    "pass": true
+  },
+  {
+    "label": "320 old data unaffected",
+    "pass": true
+  },
+  {
+    "label": "390 80 sessions available",
+    "pass": true
+  },
+  {
+    "label": "390 correct N4 entry",
+    "pass": true
+  },
+  {
+    "label": "390 N1/N2/N3 closed N4 open",
+    "pass": true
+  },
+  {
+    "label": "390 N2 finished, N3 complete availability",
+    "pass": true
+  },
+  {
+    "label": "390 guided on entry N4",
+    "pass": true
+  },
+  {
+    "label": "390 QPJB seat order",
+    "pass": true
+  },
+  {
+    "label": "390 S76Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S76Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S76Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S76Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 76.1",
+    "pass": true
+  },
+  {
+    "label": "390 S76Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S76Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S76Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S76Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 76.2",
+    "pass": true
+  },
+  {
+    "label": "390 S76Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S76Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S76Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S76Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 76.3",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 76.4",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 76.5",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 76.6",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 76.7",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 76.8",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 76.9",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 76.10",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 76.11",
+    "pass": true
+  },
+  {
+    "label": "390 beta summary 76",
+    "pass": true
+  },
+  {
+    "label": "390 S77Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S77Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S77Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S77Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 77.1",
+    "pass": true
+  },
+  {
+    "label": "390 S77Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S77Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S77Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S77Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 77.2",
+    "pass": true
+  },
+  {
+    "label": "390 S77Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S77Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S77Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S77Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 77.3",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 77.4",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 77.5",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 77.6",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 77.7",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 77.8",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 77.9",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 77.10",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 77.11",
+    "pass": true
+  },
+  {
+    "label": "390 beta summary 77",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 78.1",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 78.2",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 78.3",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 78.4",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q4 correction no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S78Q4 correction next visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 78.5",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 78.6",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 78.7",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 78.8",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 78.9",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 78.10",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 78.11",
+    "pass": true
+  },
+  {
+    "label": "390 beta summary 78",
+    "pass": true
+  },
+  {
+    "label": "390 S79Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S79Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S79Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S79Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 79.1",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 79.1",
+    "pass": true
+  },
+  {
+    "label": "390 S79Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S79Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S79Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S79Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 79.2",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 79.2",
+    "pass": true
+  },
+  {
+    "label": "390 S79Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S79Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S79Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S79Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 79.3",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 79.3",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 79.4",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 79.4",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 79.5",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 79.5",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 79.6",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 79.6",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 79.7",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 79.7",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 79.8",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 79.8",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 79.9",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 79.9",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 79.10",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 79.10",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 79.11",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 79.11",
+    "pass": true
+  },
+  {
+    "label": "390 beta summary 79",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 80.1",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 80.2",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 80.3",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 80.4",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q5 no overflow",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q5 hand visible",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q5 decision visible",
+    "pass": true
+  },
+  {
+    "label": "390 S80Q5 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 80.5",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 80.6",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 80.7",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 80.8",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 80.9",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 80.10",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 80.10",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 80.11",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 80.11",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability test 80.12",
+    "pass": true
+  },
+  {
+    "label": "390 beta reveal 80.12",
+    "pass": true
+  },
+  {
+    "label": "390 beta summary 80",
+    "pass": true
+  },
+  {
+    "label": "390 all 56 beta no independent credit",
+    "pass": true
+  },
+  {
+    "label": "390 complete persisted",
+    "pass": true
+  },
+  {
+    "label": "390 mode isolation exact",
+    "pass": true
+  },
+  {
+    "label": "390 student no reveal",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "390 normal 76.1",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "390 normal 76.2",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "390 normal 76.3",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "390 normal 76.4",
+    "pass": true
+  },
+  {
+    "label": "390 fresh remediation drury",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "390 normal 76.5",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "390 normal 76.6",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "390 normal 76.7",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "390 normal 76.8",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "390 normal 76.9",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "390 normal 76.10",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "390 normal 76.11",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "390 normal 76.12",
+    "pass": true
+  },
+  {
+    "label": "390 actual remediation drury",
+    "pass": true
+  },
+  {
+    "label": "390 normal summary 76",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "390 normal 77.1",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "390 normal 77.2",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "390 normal 77.3",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "390 normal 77.4",
+    "pass": true
+  },
+  {
+    "label": "390 fresh remediation crossMajor",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "390 normal 77.5",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "390 normal 77.6",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "390 normal 77.7",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "390 normal 77.8",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "390 normal 77.9",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "390 normal 77.10",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "390 normal 77.11",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "390 normal 77.12",
+    "pass": true
+  },
+  {
+    "label": "390 actual remediation crossMajor",
+    "pass": true
+  },
+  {
+    "label": "390 normal summary 77",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "390 normal 78.1",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "390 normal 78.2",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "390 normal 78.3",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "390 normal 78.4",
+    "pass": true
+  },
+  {
+    "label": "390 fresh remediation minorTexas",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "390 normal 78.5",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "390 normal 78.6",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "390 normal 78.7",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "390 normal 78.8",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "390 normal 78.9",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "390 normal 78.10",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "390 normal 78.11",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "390 normal 78.12",
+    "pass": true
+  },
+  {
+    "label": "390 actual remediation minorTexas",
+    "pass": true
+  },
+  {
+    "label": "390 normal summary 78",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 79.1",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 79.1",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 79.1",
+    "pass": true
+  },
+  {
+    "label": "390 normal 79.1",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 79.2",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 79.2",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 79.2",
+    "pass": true
+  },
+  {
+    "label": "390 normal 79.2",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 79.3",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 79.3",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 79.3",
+    "pass": true
+  },
+  {
+    "label": "390 normal 79.3",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 79.4",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 79.4",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 79.4",
+    "pass": true
+  },
+  {
+    "label": "390 normal 79.4",
+    "pass": true
+  },
+  {
+    "label": "390 fresh remediation michaels",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 79.5",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 79.5",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 79.5",
+    "pass": true
+  },
+  {
+    "label": "390 normal 79.5",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 79.6",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 79.6",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 79.6",
+    "pass": true
+  },
+  {
+    "label": "390 normal 79.6",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 79.7",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 79.7",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 79.7",
+    "pass": true
+  },
+  {
+    "label": "390 normal 79.7",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 79.8",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 79.8",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 79.8",
+    "pass": true
+  },
+  {
+    "label": "390 normal 79.8",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 79.9",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 79.9",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 79.9",
+    "pass": true
+  },
+  {
+    "label": "390 normal 79.9",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 79.10",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 79.10",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 79.10",
+    "pass": true
+  },
+  {
+    "label": "390 normal 79.10",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 79.11",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 79.11",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 79.11",
+    "pass": true
+  },
+  {
+    "label": "390 normal 79.11",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 79.12",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 79.12",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 79.12",
+    "pass": true
+  },
+  {
+    "label": "390 normal 79.12",
+    "pass": true
+  },
+  {
+    "label": "390 actual remediation michaels",
+    "pass": true
+  },
+  {
+    "label": "390 normal summary 79",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "390 normal 80.1",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "390 normal 80.2",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "390 normal 80.3",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "390 normal 80.4",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "390 normal 80.5",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "390 normal 80.6",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "390 normal 80.7",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "390 normal 80.8",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "390 normal 80.9",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 80.10",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 80.10",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 80.10",
+    "pass": true
+  },
+  {
+    "label": "390 normal 80.10",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 80.11",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 80.11",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 80.11",
+    "pass": true
+  },
+  {
+    "label": "390 normal 80.11",
+    "pass": true
+  },
+  {
+    "label": "390 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "390 vulnerability student 80.12",
+    "pass": true
+  },
+  {
+    "label": "390 legal X context 80.12",
+    "pass": true
+  },
+  {
+    "label": "390 legal XX context 80.12",
+    "pass": true
+  },
+  {
+    "label": "390 normal 80.12",
+    "pass": true
+  },
+  {
+    "label": "390 normal summary 80",
+    "pass": true
+  },
+  {
+    "label": "390 60 new student trials, 4 errors and remedies",
+    "pass": true
+  },
+  {
+    "label": "390 12 new guided assisted",
+    "pass": true
+  },
+  {
+    "label": "390 four conventions solved",
+    "pass": true
+  },
+  {
+    "label": "390 student history persisted",
+    "pass": true
+  },
+  {
+    "label": "390 both levels complete",
+    "pass": true
+  },
+  {
+    "label": "390 old data unaffected",
+    "pass": true
+  },
+  {
+    "label": "1024 80 sessions available",
+    "pass": true
+  },
+  {
+    "label": "1024 correct N4 entry",
+    "pass": true
+  },
+  {
+    "label": "1024 N1/N2/N3 closed N4 open",
+    "pass": true
+  },
+  {
+    "label": "1024 N2 finished, N3 complete availability",
+    "pass": true
+  },
+  {
+    "label": "1024 guided on entry N4",
+    "pass": true
+  },
+  {
+    "label": "1024 QPJB seat order",
+    "pass": true
+  },
+  {
+    "label": "1024 S76Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S76Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S76Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S76Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 76.1",
+    "pass": true
+  },
+  {
+    "label": "1024 S76Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S76Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S76Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S76Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 76.2",
+    "pass": true
+  },
+  {
+    "label": "1024 S76Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S76Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S76Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S76Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 76.3",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 76.4",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 76.5",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 76.6",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 76.7",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 76.8",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 76.9",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 76.10",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 76.11",
+    "pass": true
+  },
+  {
+    "label": "1024 beta summary 76",
+    "pass": true
+  },
+  {
+    "label": "1024 S77Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S77Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S77Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S77Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 77.1",
+    "pass": true
+  },
+  {
+    "label": "1024 S77Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S77Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S77Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S77Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 77.2",
+    "pass": true
+  },
+  {
+    "label": "1024 S77Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S77Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S77Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S77Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 77.3",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 77.4",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 77.5",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 77.6",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 77.7",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 77.8",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 77.9",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 77.10",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 77.11",
+    "pass": true
+  },
+  {
+    "label": "1024 beta summary 77",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 78.1",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 78.2",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 78.3",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 78.4",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q4 correction no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S78Q4 correction next visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 78.5",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 78.6",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 78.7",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 78.8",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 78.9",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 78.10",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 78.11",
+    "pass": true
+  },
+  {
+    "label": "1024 beta summary 78",
+    "pass": true
+  },
+  {
+    "label": "1024 S79Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S79Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S79Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S79Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 79.1",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 79.1",
+    "pass": true
+  },
+  {
+    "label": "1024 S79Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S79Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S79Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S79Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 79.2",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 79.2",
+    "pass": true
+  },
+  {
+    "label": "1024 S79Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S79Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S79Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S79Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 79.3",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 79.3",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 79.4",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 79.4",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 79.5",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 79.5",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 79.6",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 79.6",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 79.7",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 79.7",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 79.8",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 79.8",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 79.9",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 79.9",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 79.10",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 79.10",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 79.11",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 79.11",
+    "pass": true
+  },
+  {
+    "label": "1024 beta summary 79",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q1 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q1 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q1 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q1 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 80.1",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q2 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q2 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q2 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q2 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 80.2",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q3 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q3 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q3 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q3 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 80.3",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 80.4",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q5 no overflow",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q5 hand visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q5 decision visible",
+    "pass": true
+  },
+  {
+    "label": "1024 S80Q5 reveal visible",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 80.5",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 80.6",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 80.7",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 80.8",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 80.9",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 80.10",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 80.10",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 80.11",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 80.11",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability test 80.12",
+    "pass": true
+  },
+  {
+    "label": "1024 beta reveal 80.12",
+    "pass": true
+  },
+  {
+    "label": "1024 beta summary 80",
+    "pass": true
+  },
+  {
+    "label": "1024 all 56 beta no independent credit",
+    "pass": true
+  },
+  {
+    "label": "1024 complete persisted",
+    "pass": true
+  },
+  {
+    "label": "1024 mode isolation exact",
+    "pass": true
+  },
+  {
+    "label": "1024 student no reveal",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 76.1",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 76.2",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 76.3",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 76.4",
+    "pass": true
+  },
+  {
+    "label": "1024 fresh remediation drury",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 76.5",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 76.6",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 76.7",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 76.8",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 76.9",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 76.10",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 76.11",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 76",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 76.12",
+    "pass": true
+  },
+  {
+    "label": "1024 actual remediation drury",
+    "pass": true
+  },
+  {
+    "label": "1024 normal summary 76",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 77.1",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 77.2",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 77.3",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 77.4",
+    "pass": true
+  },
+  {
+    "label": "1024 fresh remediation crossMajor",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 77.5",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 77.6",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 77.7",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 77.8",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 77.9",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 77.10",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 77.11",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 77",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 77.12",
+    "pass": true
+  },
+  {
+    "label": "1024 actual remediation crossMajor",
+    "pass": true
+  },
+  {
+    "label": "1024 normal summary 77",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 78.1",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 78.2",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 78.3",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 78.4",
+    "pass": true
+  },
+  {
+    "label": "1024 fresh remediation minorTexas",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 78.5",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 78.6",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 78.7",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 78.8",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 78.9",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 78.10",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 78.11",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 78",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 78.12",
+    "pass": true
+  },
+  {
+    "label": "1024 actual remediation minorTexas",
+    "pass": true
+  },
+  {
+    "label": "1024 normal summary 78",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 79.1",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 79.1",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 79.1",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 79.1",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 79.2",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 79.2",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 79.2",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 79.2",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 79.3",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 79.3",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 79.3",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 79.3",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 79.4",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 79.4",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 79.4",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 79.4",
+    "pass": true
+  },
+  {
+    "label": "1024 fresh remediation michaels",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 79.5",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 79.5",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 79.5",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 79.5",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 79.6",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 79.6",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 79.6",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 79.6",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 79.7",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 79.7",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 79.7",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 79.7",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 79.8",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 79.8",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 79.8",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 79.8",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 79.9",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 79.9",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 79.9",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 79.9",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 79.10",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 79.10",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 79.10",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 79.10",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 79.11",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 79.11",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 79.11",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 79.11",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 79",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 79.12",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 79.12",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 79.12",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 79.12",
+    "pass": true
+  },
+  {
+    "label": "1024 actual remediation michaels",
+    "pass": true
+  },
+  {
+    "label": "1024 normal summary 79",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 80.1",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 80.2",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 80.3",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 80.4",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 80.5",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 80.6",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 80.7",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 80.8",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 80.9",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 80.10",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 80.10",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 80.10",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 80.10",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 80.11",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 80.11",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 80.11",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 80.11",
+    "pass": true
+  },
+  {
+    "label": "1024 active new lesson 80",
+    "pass": true
+  },
+  {
+    "label": "1024 vulnerability student 80.12",
+    "pass": true
+  },
+  {
+    "label": "1024 legal X context 80.12",
+    "pass": true
+  },
+  {
+    "label": "1024 legal XX context 80.12",
+    "pass": true
+  },
+  {
+    "label": "1024 normal 80.12",
+    "pass": true
+  },
+  {
+    "label": "1024 normal summary 80",
+    "pass": true
+  },
+  {
+    "label": "1024 60 new student trials, 4 errors and remedies",
+    "pass": true
+  },
+  {
+    "label": "1024 12 new guided assisted",
+    "pass": true
+  },
+  {
+    "label": "1024 four conventions solved",
+    "pass": true
+  },
+  {
+    "label": "1024 student history persisted",
+    "pass": true
+  },
+  {
+    "label": "1024 both levels complete",
+    "pass": true
+  },
+  {
+    "label": "1024 old data unaffected",
+    "pass": true
+  },
+  {
+    "label": "zero external requests and page errors",
+    "pass": true
+  }
+]

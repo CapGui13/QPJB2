@@ -1,0 +1,30 @@
+{
+  "oldUnchanged": 1146,
+  "totalDistinct": 1222,
+  "newDecisions": 76,
+  "witnesses": 76,
+  "ruleCounts": {
+    "drury-simple": 3,
+    "drury-ask": 6,
+    "drury-natural": 3,
+    "drury-suite": 4,
+    "drury-short": 3,
+    "cross-start": 3,
+    "cross-ask": 6,
+    "cross-finish": 6,
+    "cross-55": 4,
+    "mt-start": 5,
+    "mt-rectify": 10,
+    "mt-pass": 2,
+    "mt-weakPositive": 2,
+    "michael-precis": 16,
+    "michael-natural": 3
+  },
+  "newMain": 56,
+  "newRemediation": 20,
+  "guidedPair": {
+    "forceDelta": 3,
+    "replacedCards": 1,
+    "sameShape": true
+  }
+}
