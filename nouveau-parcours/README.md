@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V4.4
+# Nouveau parcours QPJB2 — candidat V4.5
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 70 des 95 séances du programme V3 (73,7 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun ; niveau 3 : 20/20).
-- Séances 1–65 de V4.3 exactes ; séances 66–70 nouvelles.
-- 789 questions principales, 281 remédiations. Mode test par défaut, distinct de la progression élève.
+- 75 des 95 séances du programme V3 (78,9 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun ; niveau 3 : 20/20 ; niveau 4 : 5/25).
+- Séances 1–70 de V4.4 exactes ; séances 71–75 nouvelles.
+- 845 questions principales, 301 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -118,7 +118,7 @@ python qa/build-standalone.py /tmp/QPJB2-V4.0.html
 CHROMIUM_BIN=/path/to/chromium node qa/standalone-v40.cjs /tmp/QPJB2-V4.0.html
 ```
 
-## V4.4 · S51–55, ouverture du niveau 3
+## V4.4 · S66–70, fin du niveau 3
 
 Voir [RAPPORT-V44.md](RAPPORT-V44.md). La recette réutilise l’état authentique créé par V4.3 puis joue réellement S61–65 avant la migration V4.4.
 
@@ -129,4 +129,17 @@ python qa/fingerprints-v44.py /path/to/checkout-QPJB2-V100
 CHROMIUM_BIN=/path/to/chromium node qa/recette-v44.cjs
 python qa/build-standalone.py /tmp/QPJB2-V4.4.html
 CHROMIUM_BIN=/path/to/chromium node qa/standalone-v44.cjs /tmp/QPJB2-V4.4.html
+```
+
+## V4.5 · S71–75, ouverture du niveau 4
+
+Voir [RAPPORT-V45.md](RAPPORT-V45.md) et les accords documentés. Les 1070 situations précédentes sont inchangées. La recette rejoue réellement S66–70 sous V4.4 à partir de la fixture précédemment sauvegardée, puis migre vers V4.5 et teste le niveau 4.
+
+```sh
+python qa/generate-v45.py ../candidat-v44/data.js /tmp/data-v45-reproduction.js
+python qa/inspect-v45.py ../candidat-v44/data.js
+python qa/fingerprints-v45.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v45.cjs
+python qa/build-standalone.py /tmp/QPJB2-V4.5.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v45.cjs /tmp/QPJB2-V4.5.html
 ```

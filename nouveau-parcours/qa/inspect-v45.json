@@ -1,0 +1,24 @@
+{
+  "oldUnchanged": 1070,
+  "totalDistinct": 1146,
+  "newDecisions": 76,
+  "witnesses": 76,
+  "ruleCounts": {
+    "roudi-ask": 7,
+    "roudi-answer": 12,
+    "cb-ask": 7,
+    "cb-answer": 10,
+    "third-ask": 7,
+    "third-answer": 12,
+    "fourth-ask": 7,
+    "fourth-answer": 12,
+    "natural-contrast": 2
+  },
+  "newMain": 56,
+  "newRemediation": 20,
+  "guidedPair": {
+    "forceDelta": 2,
+    "replacedCards": 1,
+    "sameShape": true
+  }
+}
