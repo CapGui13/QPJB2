@@ -1,0 +1,20 @@
+{
+  "new_decisions": 76,
+  "valid_answers": 76,
+  "witnesses": 71,
+  "contrasts_single_card": 4,
+  "curriculum_sessions": 15,
+  "old_identical": 140,
+  "fingerprints_unique": 216,
+  "new_by_kind": {
+    "oneNT": 2,
+    "fitBasic": 16,
+    "response1SA": 2,
+    "supportRaise": 11,
+    "supportGame": 10,
+    "major": 2,
+    "responseMajor": 16,
+    "openNT": 1,
+    "responseMinor": 16
+  }
+}
