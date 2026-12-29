@@ -1,6 +1,6 @@
 # QPJB2 V3.7 — deuxième partie du niveau 2 (S31–35)
 
-**Candidat privé, non publié, non fusionné. Sauvegarde anticipée de la source inspectée ; recette navigateur en cours.** Départ strict V3.6, commit `b3f973004bd99ecc8f10ae0ea87c3ab50b0aed7c`. Production QPJB2 V100, QPJB original, PLAY non modifiés.
+**Candidat privé, non publié, non fusionné. Sauvegarde anticipée de la source inspectée puis recette navigateur terminée et vérifiée.** Départ strict V3.6, commit `b3f973004bd99ecc8f10ae0ea87c3ab50b0aed7c`. Production QPJB2 V100, QPJB original, PLAY non modifiés.
 
 ## Contenu et progression
 - 35/95 séances (36,8 % du contenu du cursus), niveau 1 préparé 25/25, niveau 2 préparé 10/25. +56 décisions principales et +20 remédiations, soit **388 principales +136 remédiations =524 mains originales distinctes**. 448 objets V3.6 rigoureusement inchangés.
@@ -16,4 +16,11 @@
 - Le cloud a redémarré pendant l'initialisation du lot : V3.6 était conservée dans le workspace persistant et sur GitHub ; le générateur V3.7 et toutes les preuves sont à présent persistants. Sauvegarde précoce de source et résultats indépendants avant fin de recette navigateur.
 
 ## Recette
-Lancée à partir de la vraie V3.6, sur Chromium 158, quatre tailles. Résultats à ajouter à la suite ; aucun résultat navigateur n'est revendiqué à ce stade. Ne pas publier sans validation enseignante et accord explicite de GC.
+**1 508/1 508 assertions** Chromium 158, 1366×768, 320×568, 390×844 et 1024×768. Le prédécesseur V3.6 a d'abord été réellement parcouru intégralement dans les deux modes : 30 séances et 332 décisions chacun. Deux migrations réelles des états complets exactement identiques, et une migration réelle d'une S30 suspendue après deux réponses (palier sélectionné conservé). Autres formats : même état acquis réel transféré à des contextes isolés, sans fabriquer de progrès.
+- Passage S30→S31 : à 29 séances terminées, seul S30 est proposé, S31 ne dispose pas d'un raccourci ; S30 réellement terminée dans la nouvelle application rend S31 disponible. Le niveau 2 reste ouvert. Après 35 séances, réouverture de N1 et lancement de la première séance réelle : réponse correcte, progression des 35 séances conservée.
+- Les **56 nouvelles décisions** ont été jouées dans les deux modes sur chaque format : 56 révélations bêta sans crédit autonome ; 60 essais élève dont quatre erreurs intentionnelles (une par nouvelle compétence) et quatre remédiations sur des mains nouvelles. Huit décisions guidées sans crédit autonome, modes isolés, progression persistante et sauvegardes V3.6 intactes.
+- 68 mesures géométriques sans débordement horizontal. Sur 320×568 : choix 504,63 px, clavier d'enchères 528,81 px, révélation 566,81 px, Suivant 563,55 px. Captures relues 320/1366 ; les commandes principales restent visibles, marge verticale faible sur les plus longues séquences du petit écran. Compacter les intitulés des futures questions longues avant d'ajouter davantage de tours d'enchères.
+- Aucune erreur JavaScript ni requête réseau externe. Recette ciblée sur le nouveau lot et l'intégration/migration réelle, plutôt que rejouer l'ensemble des questions anciennes inchangées sur quatre formats une seconde fois.
+- Aperçu HTML autonome : SHA-256 `aaa8594fcb0e5440b8a143d3971321c1d0f3a3186f6797e91b68032ae42c29ea`, 400 509 octets, **6/6 contrôles hors ligne**.
+- Sauvegarde anticipée de la source inspectée sur branche candidate, puis commit distinct de preuve finale, justifiés par les déconnexions répétées du cloud. Aucune fusion, publication ni workflow GitHub Actions déclenché. Pas de test physique Safari/iPhone ; validation enseignante et accord explicite de GC requis.
+- Prochain lot : S36–40 (arrêts à SA, soutien limite/2SA fitté, enchères d'essai, fit mineur ou 3SA, révision). Vérifier précisément les accords de soutien avant de noter des décisions.
