@@ -1,0 +1,57 @@
+{
+  "oldUnchanged": 837,
+  "totalDistinct": 913,
+  "newDecisions": 76,
+  "witnesses": 76,
+  "ruleCounts": {
+    "competitive-fit": 1,
+    "overcall-answer-pass": 5,
+    "overcall-answer-fit": 7,
+    "overcall-answer-new": 5,
+    "takeout-select": 1,
+    "double-answer-weak": 7,
+    "double-answer-jump": 6,
+    "double-answer-freepass": 4,
+    "double-answer-freecall": 3,
+    "double-rebid-min": 7,
+    "double-rebid-raise": 6,
+    "double-rebid-new": 5,
+    "competitive-cue-mixed": 7,
+    "competitive-cue-fitcue": 6,
+    "competitive-cue-ask": 5,
+    "overcall-1": 1
+  },
+  "guidedPairs": [
+    {
+      "session": 56,
+      "cardReplacements": 9,
+      "honorPointDelta": 5,
+      "fromAnswer": "Passe",
+      "toAnswer": "2♠"
+    },
+    {
+      "session": 57,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "1♠",
+      "toAnswer": "2♠"
+    },
+    {
+      "session": 58,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "Passe",
+      "toAnswer": "2♠"
+    },
+    {
+      "session": 59,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "2SA",
+      "toAnswer": "3♦"
+    }
+  ],
+  "linked": true,
+  "newMain": 56,
+  "newRemediation": 20
+}
