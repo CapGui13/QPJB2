@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V3.7
+# Nouveau parcours QPJB2 — candidat V3.8
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 35 des 95 séances du programme V3 (36,8 % du parcours ; contenu niveau 1 complet, niveau 2 : 10/25).
-- Séances 1–30 de V3.6 exactes ; séances 31–35 nouvelles.
-- 388 questions principales, 136 remédiations. Mode test par défaut, distinct de la progression élève.
+- 40 des 95 séances du programme V3 (42,1 % du parcours ; contenu niveau 1 complet, niveau 2 : 15/25).
+- Séances 1–35 de V3.7 exactes ; séances 36–40 nouvelles.
+- 444 questions principales, 156 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -78,3 +78,16 @@ python qa/build-standalone.py /tmp/QPJB2-V3.7.html
 CHROMIUM_BIN=/path/to/chromium node qa/standalone-v37.cjs /tmp/QPJB2-V3.7.html
 ```
 Ne pas publier sans accord explicite de GC.
+
+## V3.8 · S36–40
+
+Voir [RAPPORT-V38.md](RAPPORT-V38.md).
+
+```sh
+python qa/generate-v38.py ../candidat-v37/data.js /tmp/data-v38-reproduction.js
+python qa/inspect-v38.py ../candidat-v37/data.js
+python qa/fingerprints-v38.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v38.cjs
+python qa/build-standalone.py /tmp/QPJB2-V3.8.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v38.cjs /tmp/QPJB2-V3.8.html
+```
