@@ -1,0 +1,61 @@
+{
+  "oldUnchanged": 676,
+  "totalDistinct": 761,
+  "newDecisions": 85,
+  "witnesses": 85,
+  "ruleCounts": {
+    "second-nt": 1,
+    "strong-nt-suite": 16,
+    "recall-sa": 2,
+    "quant-opener": 7,
+    "quant-response": 9,
+    "minor-contract": 2,
+    "strain-texas": 9,
+    "strain-relay": 6,
+    "limit-fit": 2,
+    "linked-ntopen": 4,
+    "linked-majorfit": 4,
+    "linked-ntrebid": 4,
+    "linked-strongrebid": 4,
+    "linked-economic": 4,
+    "opening-review": 1,
+    "texas-response": 1,
+    "stayman-response": 1,
+    "competitive-fit": 1,
+    "redemand-jump": 1,
+    "fm-response": 1,
+    "forcing-status-auto": 1,
+    "strong-opening": 1,
+    "second-preference": 1,
+    "second-fit": 1,
+    "trial-opener": 1
+  },
+  "guidedPairs": [
+    {
+      "session": 46,
+      "cardReplacements": 1,
+      "honorPointDelta": 0,
+      "fromAnswer": "3SA",
+      "toAnswer": "3♣"
+    },
+    {
+      "session": 47,
+      "cardReplacements": 1,
+      "honorPointDelta": 1,
+      "fromAnswer": "Passe",
+      "toAnswer": "6SA"
+    },
+    {
+      "session": 48,
+      "cardReplacements": 1,
+      "honorPointDelta": 0,
+      "fromAnswer": "Passe",
+      "toAnswer": "4♠"
+    }
+  ],
+  "linkedPhysicalDeals": 10,
+  "linkedMainDeals": 5,
+  "level1Recalls": 6,
+  "newMain": 60,
+  "newRemediation": 25
+}

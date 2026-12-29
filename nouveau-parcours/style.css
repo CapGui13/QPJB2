@@ -86,3 +86,5 @@ body.question :is(.hand,.auction.auc,.options,.strains) .suit-club{color:#a6d7ff
 
 /* Statuts d’enchère uniquement : deux lignes, pas d’aide artificielle ni de clavier d’enchères. */
 .options.status-options{grid-template-columns:repeat(2,minmax(0,1fr))}.options.status-options button{font-size:.92rem;padding:5px 3px;min-height:43px}
+
+.level-diagnostic{margin:12px 0;padding:10px 12px;border:1px solid var(--border,#695877);border-radius:8px}.level-diagnostic h3{margin:0 0 5px;font-size:1rem}.level-diagnostic p{margin:0}.level-diagnostic ul{margin:6px 0 0;padding-left:1.2rem}

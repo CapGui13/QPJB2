@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V3.9
+# Nouveau parcours QPJB2 — candidat V4.0
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 45 des 95 séances du programme V3 (47,4 % du parcours ; contenu niveau 1 complet, niveau 2 : 20/25).
-- Séances 1–40 de V3.8 exactes ; séances 41–45 nouvelles.
-- 500 questions principales, 176 remédiations. Mode test par défaut, distinct de la progression élève.
+- 50 des 95 séances du programme V3 (52,6 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun).
+- Séances 1–45 de V3.9 exactes ; séances 46–50 nouvelles.
+- 560 questions principales, 201 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -103,4 +103,17 @@ python qa/fingerprints-v39.py /path/to/checkout-QPJB2-V100
 CHROMIUM_BIN=/path/to/chromium node qa/recette-v39.cjs
 python qa/build-standalone.py /tmp/QPJB2-V3.9.html
 CHROMIUM_BIN=/path/to/chromium node qa/standalone-v39.cjs /tmp/QPJB2-V3.9.html
+```
+
+## V4.0 · S46–50, fin du niveau 2
+
+Voir [RAPPORT-V40.md](RAPPORT-V40.md). La recette réutilise l’état authentique de V3.8 issu de la vraie recette V3.9, joue réellement S41–45 puis migre vers V4.0.
+
+```sh
+python qa/generate-v40.py ../candidat-v39/data.js /tmp/data-v40-reproduction.js
+python qa/inspect-v40.py ../candidat-v39/data.js
+python qa/fingerprints-v40.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v40.cjs
+python qa/build-standalone.py /tmp/QPJB2-V4.0.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v40.cjs /tmp/QPJB2-V4.0.html
 ```

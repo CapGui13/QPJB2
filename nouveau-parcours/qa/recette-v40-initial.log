@@ -1,0 +1,6 @@
+real predecessor beta complete
+real predecessor normal complete
+assertions 391 / 392
+Error: 1366 actual remediation response1SA {}
+    at check (/workspace/scratch/bbc7d3119725/qpjb2-v36-work/candidat-v40/qa/recette-v40.cjs:5:90)
+    at /workspace/scratch/bbc7d3119725/qpjb2-v36-work/candidat-v40/qa/recette-v40.cjs:77:91
