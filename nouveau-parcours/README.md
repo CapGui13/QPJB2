@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V4.2
+# Nouveau parcours QPJB2 — candidat V4.3
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 60 des 95 séances du programme V3 (63,2 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun ; niveau 3 : 10/20).
-- Séances 1–55 de V4.1 exactes ; séances 56–60 nouvelles.
-- 672 questions principales, 241 remédiations. Mode test par défaut, distinct de la progression élève.
+- 65 des 95 séances du programme V3 (68,4 % du parcours ; niveaux 1 et 2 complets : 25/25 chacun ; niveau 3 : 15/20).
+- Séances 1–60 de V4.2 exactes ; séances 61–65 nouvelles.
+- 728 questions principales, 261 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -118,15 +118,15 @@ python qa/build-standalone.py /tmp/QPJB2-V4.0.html
 CHROMIUM_BIN=/path/to/chromium node qa/standalone-v40.cjs /tmp/QPJB2-V4.0.html
 ```
 
-## V4.2 · S51–55, ouverture du niveau 3
+## V4.3 · S51–55, ouverture du niveau 3
 
-Voir [RAPPORT-V42.md](RAPPORT-V42.md). La recette réutilise l’état authentique créé par V4.1 puis joue réellement S51–55 avant la migration V4.2.
+Voir [RAPPORT-V43.md](RAPPORT-V43.md). La recette réutilise l’état authentique créé par V4.2 puis joue réellement S56–60 avant la migration V4.3.
 
 ```sh
-python qa/generate-v42.py ../candidat-v41/data.js /tmp/data-v42-reproduction.js
-python qa/inspect-v42.py ../candidat-v41/data.js
-python qa/fingerprints-v42.py /path/to/checkout-QPJB2-V100
-CHROMIUM_BIN=/path/to/chromium node qa/recette-v42.cjs
-python qa/build-standalone.py /tmp/QPJB2-V4.2.html
-CHROMIUM_BIN=/path/to/chromium node qa/standalone-v42.cjs /tmp/QPJB2-V4.2.html
+python qa/generate-v43.py ../candidat-v42/data.js /tmp/data-v43-reproduction.js
+python qa/inspect-v43.py ../candidat-v42/data.js
+python qa/fingerprints-v43.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v43.cjs
+python qa/build-standalone.py /tmp/QPJB2-V4.3.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v43.cjs /tmp/QPJB2-V4.3.html
 ```

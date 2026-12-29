@@ -1,0 +1,65 @@
+{
+  "oldUnchanged": 913,
+  "totalDistinct": 989,
+  "newDecisions": 76,
+  "witnesses": 76,
+  "ruleCounts": {
+    "opening-review": 1,
+    "weak-open-poor": 3,
+    "weak-open-weak": 7,
+    "weak-open-three": 4,
+    "weak-open-one": 2,
+    "weak-open-fourth": 3,
+    "weak-reply-raise": 3,
+    "weak-defense-x": 3,
+    "weak-reply-pass": 2,
+    "weak-reply-game": 1,
+    "weak-reply-relay": 3,
+    "weak-rebid-min": 3,
+    "weak-rebid-max": 1,
+    "weak-defense-nt": 3,
+    "weak-defense-pass": 1,
+    "double-answer-weak": 1,
+    "after-counter-free": 4,
+    "after-counter-xx": 5,
+    "after-color-color": 3,
+    "after-color-fit": 4,
+    "sputnik-x": 5,
+    "sputnik-free": 7,
+    "sputnik-general": 5,
+    "free-status": 1,
+    "competitive-cue-fitcue": 1
+  },
+  "guidedPairs": [
+    {
+      "session": 61,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "Passe",
+      "toAnswer": "2♠"
+    },
+    {
+      "session": 62,
+      "cardReplacements": 10,
+      "honorPointDelta": 10,
+      "fromAnswer": "3♠",
+      "toAnswer": "X"
+    },
+    {
+      "session": 63,
+      "cardReplacements": 10,
+      "honorPointDelta": 4,
+      "fromAnswer": "1♠",
+      "toAnswer": "XX"
+    },
+    {
+      "session": 64,
+      "cardReplacements": 1,
+      "honorPointDelta": 0,
+      "fromAnswer": "X",
+      "toAnswer": "1♠"
+    }
+  ],
+  "newMain": 56,
+  "newRemediation": 20
+}
