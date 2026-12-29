@@ -1,0 +1,52 @@
+{
+  "oldUnchanged": 600,
+  "totalDistinct": 676,
+  "newDecisions": 76,
+  "witnesses": 76,
+  "ruleCounts": {
+    "redemand-jump": 1,
+    "forcing-status-auto": 6,
+    "forcing-status-one": 5,
+    "forcing-status-nf": 3,
+    "forcing-status-game": 4,
+    "opening-review": 1,
+    "strong-opening": 20,
+    "relay-response": 6,
+    "fm-response": 19,
+    "relay-rebid": 7,
+    "relay-end": 3,
+    "limit-fit": 1
+  },
+  "guidedPairs": [
+    {
+      "session": 41,
+      "cardReplacements": 1,
+      "honorPointDelta": 0,
+      "fromAnswer": "Auto-forcing",
+      "toAnswer": "Forcing un tour"
+    },
+    {
+      "session": 42,
+      "cardReplacements": 1,
+      "honorPointDelta": 2,
+      "fromAnswer": "2SA",
+      "toAnswer": "2♣"
+    },
+    {
+      "session": 43,
+      "cardReplacements": 1,
+      "honorPointDelta": 0,
+      "fromAnswer": "2♦",
+      "toAnswer": "2♥"
+    },
+    {
+      "session": 44,
+      "cardReplacements": 1,
+      "honorPointDelta": 4,
+      "fromAnswer": "2♥",
+      "toAnswer": "2♠"
+    }
+  ],
+  "newMain": 56,
+  "newRemediation": 20
+}

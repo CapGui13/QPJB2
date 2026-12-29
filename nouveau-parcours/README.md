@@ -1,10 +1,10 @@
-# Nouveau parcours QPJB2 — candidat V3.8
+# Nouveau parcours QPJB2 — candidat V3.9
 
 **Ne pas publier ce dossier ni fusionner la branche sans validation explicite de GC.** V100 reste la production ; V107 reste en réserve. La racine V100 est conservée à l'identique sur cette branche. Le nouveau programme ne dépend pas de l'ancien monolithe ni de ses banques.
 
-- 40 des 95 séances du programme V3 (42,1 % du parcours ; contenu niveau 1 complet, niveau 2 : 15/25).
-- Séances 1–35 de V3.7 exactes ; séances 36–40 nouvelles.
-- 444 questions principales, 156 remédiations. Mode test par défaut, distinct de la progression élève.
+- 45 des 95 séances du programme V3 (47,4 % du parcours ; contenu niveau 1 complet, niveau 2 : 20/25).
+- Séances 1–40 de V3.8 exactes ; séances 41–45 nouvelles.
+- 500 questions principales, 176 remédiations. Mode test par défaut, distinct de la progression élève.
 - Interface reprise des valeurs QPJB actuelles (tokens, table S/O/N/E, axes, typographie avec polices locales de repli).
 - Registre des accords et réserves : [ACCORDS.md](ACCORDS.md). Programme complet : [PROGRAMME.md](PROGRAMME.md). Preuves : [RAPPORT.md](RAPPORT.md), [qa](qa).
 
@@ -90,4 +90,17 @@ python qa/fingerprints-v38.py /path/to/checkout-QPJB2-V100
 CHROMIUM_BIN=/path/to/chromium node qa/recette-v38.cjs
 python qa/build-standalone.py /tmp/QPJB2-V3.8.html
 CHROMIUM_BIN=/path/to/chromium node qa/standalone-v38.cjs /tmp/QPJB2-V3.8.html
+```
+
+## V3.9 · S41–45
+
+Voir [RAPPORT-V39.md](RAPPORT-V39.md). La recette réutilise le véritable état de V3.7 créé par la recette complète V3.8, puis joue réellement S36–40 avant la migration V3.9.
+
+```sh
+python qa/generate-v39.py ../candidat-v38/data.js /tmp/data-v39-reproduction.js
+python qa/inspect-v39.py ../candidat-v38/data.js
+python qa/fingerprints-v39.py /path/to/checkout-QPJB2-V100
+CHROMIUM_BIN=/path/to/chromium node qa/recette-v39.cjs
+python qa/build-standalone.py /tmp/QPJB2-V3.9.html
+CHROMIUM_BIN=/path/to/chromium node qa/standalone-v39.cjs /tmp/QPJB2-V3.9.html
 ```
